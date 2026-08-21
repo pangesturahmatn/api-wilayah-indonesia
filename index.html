@@ -7,6 +7,18 @@
   <meta name="description" content="Database administratif wilayah Indonesia terlengkap per tahun 2026. Tersedia dalam format JSON API, SQL, dan CSV gratis bebas limitasi.">
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Konfigurasi Dark Mode Tailwind berbasis class
+    tailwind.config = {
+      darkMode: 'class',
+    }
+    // Anti-Flicker Script: Terapkan tema sebelum halaman selesai merender
+    if (localStorage.getItem('color-theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  </script>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,39 +31,58 @@
     }
   </style>
 </head>
-<body class="bg-slate-900 text-slate-100 min-h-screen selection:bg-indigo-500 selection:text-white">
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-screen selection:bg-indigo-500 selection:text-white transition-colors duration-300">
+
+  <!-- Sticky Top Navigation Bar -->
+  <nav class="border-b border-slate-200 bg-white/80 dark:border-slate-800 dark:bg-slate-950/80 backdrop-blur-md sticky top-0 z-50 transition-colors duration-300">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2 font-bold text-lg text-slate-900 dark:text-white">
+        <i data-lucide="map-pin" class="text-indigo-600 dark:text-indigo-400 w-5 h-5"></i>
+        <span>API Wilayah</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/pangesturahmatn/api-wilayah-indonesia" target="_blank" class="text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200 transition-colors">
+          <i data-lucide="github" class="w-5 h-5"></i>
+        </a>
+        <!-- Button Toggle Theme -->
+        <button id="theme-toggle" class="p-2 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 transition-all focus:outline-none" aria-label="Toggle Theme">
+          <i id="theme-toggle-icon" data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
 
   <!-- Header Section -->
-  <header class="relative overflow-hidden border-b border-slate-800 bg-slate-950 py-16 sm:py-24">
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-900/40 via-slate-950 to-slate-950"></div>
+  <header class="relative overflow-hidden border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-16 sm:py-24 transition-colors duration-300">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-50/50 via-white to-white dark:from-indigo-900/40 dark:via-slate-950 dark:to-slate-950"></div>
     <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
-      <span class="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-400 ring-1 ring-inset ring-indigo-500/20">
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 text-indigo-600 dark:bg-indigo-500/10 px-3 py-1 text-xs font-medium dark:text-indigo-400 ring-1 ring-inset ring-indigo-500/10 dark:ring-indigo-500/20">
         <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Data Resmi BPS & Kemendagri 2026
       </span>
-      <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-6xl bg-gradient-to-r from-white via-slate-100 to-indigo-200 bg-clip-text text-transparent">
+      <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-6xl bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-900 dark:from-white dark:via-slate-100 dark:to-indigo-200 bg-clip-text text-transparent">
         API Wilayah Indonesia
       </h1>
-      <p class="mx-auto mt-6 max-w-2xl text-lg text-slate-400">
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-slate-600 dark:text-slate-400">
         Database administratif Indonesia terlengkap (Provinsi, Kabupaten/Kota, Kecamatan, & Desa) yang disajikan sebagai <strong>API Statis (CDN) Gratis</strong> siap pakai tanpa setup database.
       </p>
       
       <!-- Stats Grid -->
       <div class="mx-auto mt-12 grid max-w-4xl grid-cols-2 gap-4 sm:grid-cols-4">
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 backdrop-blur-sm">
-          <p class="text-3xl font-bold text-indigo-400">38</p>
-          <p class="mt-1 text-sm text-slate-400">Provinsi</p>
+        <div class="rounded-2xl border border-slate-200 bg-white/70 dark:border-slate-800 dark:bg-slate-900/50 p-6 backdrop-blur-sm transition-colors">
+          <p class="text-3xl font-bold text-indigo-600 dark:text-indigo-400">38</p>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Provinsi</p>
         </div>
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 backdrop-blur-sm">
-          <p class="text-3xl font-bold text-indigo-400">514</p>
-          <p class="mt-1 text-sm text-slate-400">Kabupaten / Kota</p>
+        <div class="rounded-2xl border border-slate-200 bg-white/70 dark:border-slate-800 dark:bg-slate-900/50 p-6 backdrop-blur-sm transition-colors">
+          <p class="text-3xl font-bold text-indigo-600 dark:text-indigo-400">514</p>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Kabupaten / Kota</p>
         </div>
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 backdrop-blur-sm">
-          <p class="text-3xl font-bold text-indigo-400">7.265</p>
-          <p class="mt-1 text-sm text-slate-400">Kecamatan</p>
+        <div class="rounded-2xl border border-slate-200 bg-white/70 dark:border-slate-800 dark:bg-slate-900/50 p-6 backdrop-blur-sm transition-colors">
+          <p class="text-3xl font-bold text-indigo-600 dark:text-indigo-400">7.265</p>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Kecamatan</p>
         </div>
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 backdrop-blur-sm">
-          <p class="text-3xl font-bold text-indigo-400">83.346</p>
-          <p class="mt-1 text-sm text-slate-400">Desa / Kelurahan</p>
+        <div class="rounded-2xl border border-slate-200 bg-white/70 dark:border-slate-800 dark:bg-slate-900/50 p-6 backdrop-blur-sm transition-colors">
+          <p class="text-3xl font-bold text-indigo-600 dark:text-indigo-400">83.346</p>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Desa / Kelurahan</p>
         </div>
       </div>
     </div>
@@ -60,49 +91,49 @@
   <main class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 space-y-24">
 
     <!-- Section 1: Live Interactive Playground -->
-    <section class="scroll-mt-10">
+    <section class="scroll-mt-20">
       <div class="md:flex md:items-center md:justify-between mb-8">
         <div class="min-w-0 flex-1">
-          <h2 class="text-2xl font-bold text-white sm:text-3xl flex items-center gap-2">
-            <i data-lucide="play" class="text-indigo-400 w-8 h-8"></i> Live Playground API
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl flex items-center gap-2">
+            <i data-lucide="play" class="text-indigo-600 dark:text-indigo-400 w-8 h-8"></i> Live Playground API
           </h2>
-          <p class="mt-2 text-slate-400">Cobalah memilih wilayah di bawah untuk melihat bagaimana API bekerja secara real-time.</p>
+          <p class="mt-2 text-slate-500 dark:text-slate-400">Cobalah memilih wilayah di bawah untuk melihat bagaimana API bekerja secara real-time.</p>
         </div>
       </div>
 
       <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
         <!-- Interactive Selectors -->
         <div class="lg:col-span-5 space-y-6">
-          <div class="rounded-2xl border border-slate-800 bg-slate-950 p-6 space-y-5">
+          <div class="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950 p-6 space-y-5 transition-colors duration-300">
             
             <!-- Select Provinsi -->
             <div>
-              <label for="select-prov" class="block text-sm font-semibold text-slate-300 mb-2">1. Pilih Provinsi</label>
-              <select id="select-prov" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500">
+              <label for="select-prov" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">1. Pilih Provinsi</label>
+              <select id="select-prov" class="w-full rounded-lg border border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-900 px-3 py-2 text-slate-800 dark:text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-colors">
                 <option value="">Memuat provinsi...</option>
               </select>
             </div>
 
             <!-- Select Kabupaten -->
             <div>
-              <label for="select-kab" class="block text-sm font-semibold text-slate-300 mb-2">2. Pilih Kabupaten / Kota</label>
-              <select id="select-kab" disabled class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed">
+              <label for="select-kab" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">2. Pilih Kabupaten / Kota</label>
+              <select id="select-kab" disabled class="w-full rounded-lg border border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-900 px-3 py-2 text-slate-800 dark:text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors">
                 <option value="">Pilih provinsi terlebih dahulu</option>
               </select>
             </div>
 
             <!-- Select Kecamatan -->
             <div>
-              <label for="select-kec" class="block text-sm font-semibold text-slate-300 mb-2">3. Pilih Kecamatan</label>
-              <select id="select-kec" disabled class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed">
+              <label for="select-kec" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">3. Pilih Kecamatan</label>
+              <select id="select-kec" disabled class="w-full rounded-lg border border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-900 px-3 py-2 text-slate-800 dark:text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors">
                 <option value="">Pilih kabupaten terlebih dahulu</option>
               </select>
             </div>
 
             <!-- Select Desa -->
             <div>
-              <label for="select-desa" class="block text-sm font-semibold text-slate-300 mb-2">4. Pilih Desa / Kelurahan</label>
-              <select id="select-desa" disabled class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed">
+              <label for="select-desa" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">4. Pilih Desa / Kelurahan</label>
+              <select id="select-desa" disabled class="w-full rounded-lg border border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-900 px-3 py-2 text-slate-800 dark:text-slate-200 outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors">
                 <option value="">Pilih kecamatan terlebih dahulu</option>
               </select>
             </div>
@@ -112,7 +143,7 @@
 
         <!-- Live API Logger & Response -->
         <div class="lg:col-span-7 flex flex-col">
-          <div class="flex-1 rounded-2xl border border-slate-800 bg-slate-950 overflow-hidden flex flex-col">
+          <div class="flex-1 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-950 overflow-hidden flex flex-col shadow-sm">
             <!-- Header Panel -->
             <div class="flex items-center justify-between border-b border-slate-800 bg-slate-900 px-4 py-3">
               <div class="flex items-center gap-2">
@@ -142,51 +173,51 @@
     </section>
 
     <!-- Section 2: Limitasi & Penjelasan Teknis (FAQ) -->
-    <section class="scroll-mt-10">
+    <section class="scroll-mt-20">
       <div class="mb-8">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl flex items-center gap-2">
-          <i data-lucide="help-circle" class="text-indigo-400 w-8 h-8"></i> Pertanyaan Umum & Limitasi (FAQ)
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl flex items-center gap-2">
+          <i data-lucide="help-circle" class="text-indigo-600 dark:text-indigo-400 w-8 h-8"></i> Pertanyaan Umum & Limitasi (FAQ)
         </h2>
-        <p class="mt-2 text-slate-400">Penjelasan ramah orang awam mengenai batasan dan kelebihan layanan API statis ini.</p>
+        <p class="mt-2 text-slate-500 dark:text-slate-400">Penjelasan ramah orang awam mengenai batasan dan kelebihan layanan API statis ini.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <!-- FAQ 1: Limitasi API -->
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
-          <h3 class="text-lg font-semibold text-white flex items-center gap-2">
-            <i data-lucide="zap" class="text-amber-400 w-5 h-5 flex-shrink-0"></i> Apakah ada batasan limit (Rate Limit) pemanggilan API?
+        <div class="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/40 p-6 transition-colors duration-300">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="zap" class="text-amber-500 w-5 h-5 flex-shrink-0"></i> Apakah ada batasan limit (Rate Limit) pemanggilan API?
           </h3>
-          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+          <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
             <strong>Tidak ada batasan (No Rate Limit)!</strong> Karena API ini dilayani langsung menggunakan <strong>GitHub Pages CDN</strong>, tidak ada batasan server backend. Anda dapat memanggilnya jutaan kali tanpa takut diblokir. Sangat cocok digunakan untuk aplikasi skala produksi yang membutuhkan keandalan tinggi secara gratis.
           </p>
         </div>
 
         <!-- FAQ 2: Cara Kerja API Statis -->
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
-          <h3 class="text-lg font-semibold text-white flex items-center gap-2">
-            <i data-lucide="server" class="text-blue-400 w-5 h-5 flex-shrink-0"></i> Bagaimana API gratis ini bisa hidup selamanya tanpa server?
+        <div class="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/40 p-6 transition-colors duration-300">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="server" class="text-blue-500 w-5 h-5 flex-shrink-0"></i> Bagaimana API gratis ini bisa hidup selamanya tanpa server?
           </h3>
-          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+          <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
             API ini dirancang sebagai <strong>API Statis (CDN)</strong>. Data wilayah Indonesia yang jarang sekali berubah disimpan dalam file-file JSON kecil di dalam repositori ini. Ketika aplikasi Anda melakukan fetch, GitHub Pages bertindak sebagai server super cepat yang langsung mengirim file tersebut. Tanpa server database dinamis, 0% risiko crash.
           </p>
         </div>
 
         <!-- FAQ 3: Kelengkapan Data -->
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
-          <h3 class="text-lg font-semibold text-white flex items-center gap-2">
-            <i data-lucide="check-circle" class="text-emerald-400 w-5 h-5 flex-shrink-0"></i> Seberapa lengkap data wilayah yang disediakan?
+        <div class="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/40 p-6 transition-colors duration-300">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="check-circle" class="text-emerald-500 w-5 h-5 flex-shrink-0"></i> Seberapa lengkap data wilayah yang disediakan?
           </h3>
-          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+          <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
             <strong>100% Lengkap & Akurat.</strong> Data di dalam repositori ini disinkronkan langsung dari data administratif resmi terbaru BPS dan Kemendagri. Kami menjamin wilayah terkecil (seperti <em>Desa Ledug di Banyumas</em>) terdata secara sempurna dan tidak terpotong seperti pada beberapa API publik lainnya.
           </p>
         </div>
 
         <!-- FAQ 4: Format Offline Database -->
-        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
-          <h3 class="text-lg font-semibold text-white flex items-center gap-2">
-            <i data-lucide="download" class="text-indigo-400 w-5 h-5 flex-shrink-0"></i> Bisakah saya mendownload datanya untuk server lokal saya?
+        <div class="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/40 p-6 transition-colors duration-300">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="download" class="text-indigo-600 dark:text-indigo-400 w-5 h-5 flex-shrink-0"></i> Bisakah saya mendownload datanya untuk server lokal saya?
           </h3>
-          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+          <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
             <strong>Sangat bisa.</strong> Jika Anda ingin membangun sistem offline atau tidak ingin bergantung pada CDN eksternal, Anda dapat mengunduh database mentahnya di bagian bawah halaman ini dalam format JSON datar, file CSV, maupun script SQL siap import.
           </p>
         </div>
@@ -194,25 +225,29 @@
     </section>
 
     <!-- Section 3: Code Generator (Developer Integration) -->
-    <section class="scroll-mt-10">
+    <section class="scroll-mt-20">
       <div class="mb-8">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl flex items-center gap-2">
-          <i data-lucide="code" class="text-indigo-400 w-8 h-8"></i> Integrasi Kode
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl flex items-center gap-2">
+          <i data-lucide="code" class="text-indigo-600 dark:text-indigo-400 w-8 h-8"></i> Integrasi Kode
         </h2>
-        <p class="mt-2 text-slate-400">Salin potongan kode berikut untuk mengintegrasikannya ke proyek Anda dengan mudah.</p>
+        <p class="mt-2 text-slate-500 dark:text-slate-400">Salin potongan kode berikut untuk mengintegrasikannya ke proyek Anda dengan mudah.</p>
       </div>
 
       <!-- Tab Layout -->
-      <div class="rounded-2xl border border-slate-800 bg-slate-950 overflow-hidden">
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-950 overflow-hidden shadow-sm">
         <!-- Tab Headers -->
-        <div class="flex border-b border-slate-800 bg-slate-900 text-sm font-semibold overflow-x-auto">
-          <button onclick="switchTab('js')" id="tab-btn-js" class="px-6 py-3 text-indigo-400 border-b-2 border-indigo-500 focus:outline-none">JavaScript (Fetch)</button>
-          <button onclick="switchTab('php')" id="tab-btn-php" class="px-6 py-3 text-slate-400 hover:text-slate-200 focus:outline-none">PHP (Laravel)</button>
-          <button onclick="switchTab('py')" id="tab-btn-py" class="px-6 py-3 text-slate-400 hover:text-slate-200 focus:outline-none">Python</button>
+        <div class="flex border-b border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-sm font-semibold overflow-x-auto transition-colors">
+          <button onclick="switchTab('js')" id="tab-btn-js" class="px-5 py-3 text-indigo-600 dark:text-indigo-400 border-b-2 border-indigo-500 focus:outline-none whitespace-nowrap">JavaScript (Fetch)</button>
+          <button onclick="switchTab('php')" id="tab-btn-php" class="px-5 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 focus:outline-none whitespace-nowrap">PHP (Laravel)</button>
+          <button onclick="switchTab('py')" id="tab-btn-py" class="px-5 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 focus:outline-none whitespace-nowrap">Python</button>
+          <button onclick="switchTab('go')" id="tab-btn-go" class="px-5 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 focus:outline-none whitespace-nowrap">Go (Golang)</button>
+          <button onclick="switchTab('dart')" id="tab-btn-dart" class="px-5 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 focus:outline-none whitespace-nowrap">Dart (Flutter)</button>
+          <button onclick="switchTab('java')" id="tab-btn-java" class="px-5 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 focus:outline-none whitespace-nowrap">Java</button>
+          <button onclick="switchTab('curl')" id="tab-btn-curl" class="px-5 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 focus:outline-none whitespace-nowrap">cURL</button>
         </div>
 
-        <!-- Tab Body -->
-        <div class="p-6 font-mono text-xs text-indigo-300">
+        <!-- Tab Body (Selalu bertema gelap agar code blocks nyaman dibaca) -->
+        <div class="p-6 font-mono text-xs text-indigo-300 bg-slate-950">
           <!-- JS Code Block -->
           <div id="code-js" class="block">
 <pre class="whitespace-pre-wrap"><span class="text-slate-500">// Mengambil daftar provinsi dari API Statis</span>
@@ -240,65 +275,132 @@ response = requests.get(url)
 kecamatan = response.json()
 print(kecamatan)</pre>
           </div>
+
+          <!-- Go Code Block -->
+          <div id="code-go" class="hidden">
+<pre class="whitespace-pre-wrap"><span class="text-amber-400">package</span> main
+
+<span class="text-amber-400">import</span> (
+    <span class="text-emerald-400">"fmt"</span>
+    <span class="text-emerald-400">"io"</span>
+    <span class="text-emerald-400">"net/http"</span>
+)
+
+<span class="text-amber-400">func</span> main() {
+    <span class="text-slate-500">// Mengambil daftar provinsi dari API Statis</span>
+    resp, err := http.Get(<span class="text-emerald-400">"https://pangesturahmatn.github.io/api-wilayah-indonesia/api/provinces.json"</span>)
+    <span class="text-amber-400">if</span> err != nil {
+        panic(err)
+    }
+    <span class="text-amber-400">defer</span> resp.Body.Close()
+
+    body, _ := io.ReadAll(resp.Body)
+    fmt.Println(string(body))
+}</pre>
+          </div>
+
+          <!-- Dart Code Block -->
+          <div id="code-dart" class="hidden">
+<pre class="whitespace-pre-wrap"><span class="text-amber-400">import</span> <span class="text-emerald-400">'dart:convert'</span>;
+<span class="text-amber-400">import</span> <span class="text-emerald-400">'package:http/http.dart'</span> <span class="text-amber-400">as</span> http;
+
+<span class="text-amber-400">void</span> fetchProvinsi() <span class="text-amber-400">async</span> {
+  <span class="text-slate-500">// Mengambil daftar provinsi dari API Statis</span>
+  <span class="text-amber-400">final</span> url = Uri.parse(<span class="text-emerald-400">'https://pangesturahmatn.github.io/api-wilayah-indonesia/api/provinces.json'</span>);
+  <span class="text-amber-400">final</span> response = <span class="text-amber-400">await</span> http.get(url);
+
+  <span class="text-amber-400">if</span> (response.statusCode == 200) {
+    List&lt;dynamic&gt; provinsi = json.decode(response.body);
+    print(provinsi);
+  }
+}</pre>
+          </div>
+
+          <!-- Java Code Block -->
+          <div id="code-java" class="hidden">
+<pre class="whitespace-pre-wrap"><span class="text-amber-400">import</span> java.net.URI;
+<span class="text-amber-400">import</span> java.net.http.HttpClient;
+<span class="text-amber-400">import</span> java.net.http.HttpRequest;
+<span class="text-amber-400">import</span> java.net.http.HttpResponse;
+
+<span class="text-amber-400">public class</span> Main {
+    <span class="text-amber-400">public static void</span> main(String[] args) <span class="text-amber-400">throws</span> Exception {
+        HttpClient client = HttpClient.newHttpClient();
+        HttpRequest request = HttpRequest.newBuilder()
+                .uri(URI.create(<span class="text-emerald-400">"https://pangesturahmatn.github.io/api-wilayah-indonesia/api/provinces.json"</span>))
+                .build();
+
+        HttpResponse&lt;String&gt; response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        System.out.println(response.body());
+    }
+}</pre>
+          </div>
+
+          <!-- cURL Code Block -->
+          <div id="code-curl" class="hidden">
+<pre class="whitespace-pre-wrap"><span class="text-slate-500"># Mengambil daftar provinsi dari API Statis menggunakan cURL</span>
+curl -X GET <span class="text-emerald-400">"https://pangesturahmatn.github.io/api-wilayah-indonesia/api/provinces.json"</span></pre>
+          </div>
+
         </div>
       </div>
     </section>
 
     <!-- Section 4: Downloads Mentah -->
-    <section class="scroll-mt-10">
+    <section class="scroll-mt-20">
       <div class="mb-8">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl flex items-center gap-2">
-          <i data-lucide="database" class="text-indigo-400 w-8 h-8"></i> Berkas Mentah Database (Offline Dump)
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl flex items-center gap-2">
+          <i data-lucide="database" class="text-indigo-600 dark:text-indigo-400 w-8 h-8"></i> Berkas Mentah Database (Offline Dump)
         </h2>
-        <p class="mt-2 text-slate-400">Unduh data wilayah lengkap untuk ditanam langsung ke database lokal sistem Anda.</p>
+        <p class="mt-2 text-slate-500 dark:text-slate-400">Unduh data wilayah lengkap untuk ditanam langsung ke database lokal sistem Anda.</p>
       </div>
 
       <div class="grid grid-cols-1 gap-6 sm:grid-cols-3">
         <!-- SQL Dump -->
-        <a href="https://raw.githubusercontent.com/pangesturahmatn/api-wilayah-indonesia/main/indonesian_regions.sql" target="_blank" class="group relative rounded-2xl border border-slate-800 bg-slate-950 p-6 hover:border-indigo-500/50 transition-all duration-300">
+        <a href="https://raw.githubusercontent.com/pangesturahmatn/api-wilayah-indonesia/main/indonesian_regions.sql" target="_blank" class="group relative rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-6 hover:border-indigo-500 hover:shadow-lg dark:hover:border-indigo-500/50 dark:hover:shadow-none transition-all duration-300">
           <div class="flex items-center justify-between">
-            <span class="p-3 rounded-lg bg-indigo-500/10 text-indigo-400 group-hover:bg-indigo-500 group-hover:text-white transition-all">
+            <span class="p-3 rounded-lg bg-indigo-50 dark:bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white dark:group-hover:bg-indigo-500 dark:group-hover:text-white transition-all">
               <i data-lucide="file-text" class="w-6 h-6"></i>
             </span>
-            <span class="text-xs text-slate-500">DML / INSERT INTO</span>
+            <span class="text-xs text-slate-400 dark:text-slate-500 font-semibold">DML / INSERT INTO</span>
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white group-hover:text-indigo-300 transition-colors">SQL Dump File</h3>
-          <p class="mt-2 text-sm text-slate-400">Skema DDL & kueri INSERT siap impor untuk PostgreSQL, MySQL, MariaDB, SQLite.</p>
+          <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition-colors">SQL Dump File</h3>
+          <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Skema DDL & kueri INSERT siap impor untuk PostgreSQL, MySQL, MariaDB, SQLite.</p>
         </a>
 
         <!-- CSV Format -->
-        <a href="https://raw.githubusercontent.com/pangesturahmatn/api-wilayah-indonesia/main/indonesian_regions.csv" target="_blank" class="group relative rounded-2xl border border-slate-800 bg-slate-950 p-6 hover:border-emerald-500/50 transition-all duration-300">
+        <a href="https://raw.githubusercontent.com/pangesturahmatn/api-wilayah-indonesia/main/indonesian_regions.csv" target="_blank" class="group relative rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-6 hover:border-emerald-500 hover:shadow-lg dark:hover:border-emerald-500/50 dark:hover:shadow-none transition-all duration-300">
           <div class="flex items-center justify-between">
-            <span class="p-3 rounded-lg bg-emerald-500/10 text-emerald-400 group-hover:bg-emerald-500 group-hover:text-white transition-all">
+            <span class="p-3 rounded-lg bg-emerald-50 dark:bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 group-hover:bg-emerald-500 group-hover:text-white dark:group-hover:bg-emerald-500 dark:group-hover:text-white transition-all">
               <i data-lucide="table" class="w-6 h-6"></i>
             </span>
-            <span class="text-xs text-slate-500">Excel / Google Sheets</span>
+            <span class="text-xs text-slate-400 dark:text-slate-500 font-semibold">Excel / Google Sheets</span>
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white group-hover:text-emerald-300 transition-colors">CSV Format</h3>
-          <p class="mt-2 text-sm text-slate-400">Data flat terstruktur, mudah dianalisis menggunakan Microsoft Excel atau Google Sheets.</p>
+          <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-300 transition-colors">CSV Format</h3>
+          <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Data flat terstruktur, mudah dianalisis menggunakan Microsoft Excel atau Google Sheets.</p>
         </a>
 
         <!-- JSON Format -->
-        <a href="https://raw.githubusercontent.com/pangesturahmatn/api-wilayah-indonesia/main/indonesian_regions.json" target="_blank" class="group relative rounded-2xl border border-slate-800 bg-slate-950 p-6 hover:border-amber-500/50 transition-all duration-300">
+        <a href="https://raw.githubusercontent.com/pangesturahmatn/api-wilayah-indonesia/main/indonesian_regions.json" target="_blank" class="group relative rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-6 hover:border-amber-500 hover:shadow-lg dark:hover:border-amber-500/50 dark:hover:shadow-none transition-all duration-300">
           <div class="flex items-center justify-between">
-            <span class="p-3 rounded-lg bg-amber-500/10 text-amber-400 group-hover:bg-amber-500 group-hover:text-white transition-all">
+            <span class="p-3 rounded-lg bg-amber-50 dark:bg-amber-500/10 text-amber-400 group-hover:bg-amber-500 group-hover:text-white dark:group-hover:bg-amber-500 dark:group-hover:text-white transition-all">
               <i data-lucide="file-json" class="w-6 h-6"></i>
             </span>
-            <span class="text-xs text-slate-500">Raw JSON List</span>
+            <span class="text-xs text-slate-400 dark:text-slate-500 font-semibold">Raw JSON List</span>
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white group-hover:text-amber-300 transition-colors">JSON Format</h3>
-          <p class="mt-2 text-sm text-slate-400">Seluruh 83.346 baris data lengkap terstruktur dalam satu berkas berkuran ringkas.</p>
+          <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-300 transition-colors">JSON Format</h3>
+          <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Seluruh 83.346 baris data lengkap terstruktur dalam satu berkas berkuran ringkas.</p>
         </a>
       </div>
     </section>
 
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-950 py-12 text-center text-sm text-slate-500">
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-12 text-center text-sm text-slate-500 transition-colors duration-300">
     <div class="mx-auto max-w-6xl px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>© 2026 API Wilayah Indonesia. Dikelola oleh <a href="https://github.com/pangesturahmatn" class="text-indigo-400 hover:underline">Pangestu Rahmat N.</a></p>
+      <p>© 2026 API Wilayah Indonesia. Dikelola oleh <a href="https://github.com/pangesturahmatn" class="text-indigo-600 dark:text-indigo-400 hover:underline">Pangestu Rahmat N.</a></p>
       <div class="flex gap-4">
-        <a href="https://github.com/pangesturahmatn/api-wilayah-indonesia" class="hover:text-slate-300 flex items-center gap-1">
+        <a href="https://github.com/pangesturahmatn/api-wilayah-indonesia" class="hover:text-slate-700 dark:hover:text-slate-300 flex items-center gap-1">
           <i data-lucide="github" class="w-4 h-4"></i> GitHub Repository
         </a>
       </div>
@@ -308,6 +410,33 @@ print(kecamatan)</pre>
   <script>
     // Inisialisasi ikon Lucide
     lucide.createIcons();
+
+    // Theme Toggle Elements
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeToggleIcon = document.getElementById('theme-toggle-icon');
+
+    // Cek status tema awal dan sesuaikan ikon
+    function updateToggleIcon() {
+      if (document.documentElement.classList.contains('dark')) {
+        themeToggleIcon.setAttribute('data-lucide', 'sun');
+      } else {
+        themeToggleIcon.setAttribute('data-lucide', 'moon');
+      }
+      lucide.createIcons();
+    }
+    updateToggleIcon();
+
+    // Event Listener Klik Toggle Tema
+    themeToggleBtn.addEventListener('click', () => {
+      if (document.documentElement.classList.contains('dark')) {
+        document.documentElement.classList.remove('dark');
+        localStorage.setItem('color-theme', 'light');
+      } else {
+        document.documentElement.classList.add('dark');
+        localStorage.setItem('color-theme', 'dark');
+      }
+      updateToggleIcon();
+    });
 
     // DOM Selectors
     const selectProv = document.getElementById('select-prov');
@@ -375,14 +504,14 @@ print(kecamatan)</pre>
 
     // Event Handler saat Kabupaten dipilih
     selectKab.addEventListener('change', async () => {
-      const kabId = selectKab.value;
+      const dbId = selectKab.value;
       resetDropdown(selectKec, 'Pilih kabupaten terlebih dahulu');
       resetDropdown(selectDesa, 'Pilih kecamatan terlebih dahulu');
 
-      if (!kabId) return;
+      if (!dbId) return;
 
       try {
-        const url = `${BASE_URL}/districts/${kabId}.json`;
+        const url = `${BASE_URL}/districts/${dbId}.json`;
         updateLogger(url, '// Mengambil data Kecamatan...');
         selectKec.disabled = false;
         selectKec.innerHTML = '<option value="">Memuat...</option>';
@@ -453,6 +582,7 @@ print(kecamatan)</pre>
       selectElement.innerHTML = `<option value="">${defaultText}</option>`;
     }
 
+    // Logger update
     function updateLogger(url, logMsg) {
       apiUrlText.textContent = url;
       jsonOutput.textContent = logMsg;
@@ -474,17 +604,17 @@ print(kecamatan)</pre>
 
     // Tab Switcher
     function switchTab(lang) {
-      const tabs = ['js', 'php', 'py'];
+      const tabs = ['js', 'php', 'py', 'go', 'dart', 'java', 'curl'];
       tabs.forEach(item => {
         const btn = document.getElementById(`tab-btn-${item}`);
         const block = document.getElementById(`code-${item}`);
         if (item === lang) {
-          btn.classList.add('text-indigo-400', 'border-b-2', 'border-indigo-500');
-          btn.classList.remove('text-slate-400');
+          btn.classList.add('text-indigo-600', 'dark:text-indigo-400', 'border-b-2', 'border-indigo-500');
+          btn.classList.remove('text-slate-500', 'dark:text-slate-400');
           block.classList.replace('hidden', 'block');
         } else {
-          btn.classList.remove('text-indigo-400', 'border-b-2', 'border-indigo-500');
-          btn.classList.add('text-slate-400');
+          btn.classList.remove('text-indigo-600', 'dark:text-indigo-400', 'border-b-2', 'border-indigo-500');
+          btn.classList.add('text-slate-500', 'dark:text-slate-400');
           block.classList.replace('block', 'hidden');
         }
       });
@@ -492,4 +622,3 @@ print(kecamatan)</pre>
   </script>
 </body>
 </html>
-  
