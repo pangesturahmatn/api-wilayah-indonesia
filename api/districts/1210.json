@@ -1,0 +1,47 @@
+[
+  {
+    "id": "121001",
+    "name": "RANTAU UTARA",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121002",
+    "name": "RANTAU SELATAN",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121007",
+    "name": "BILAH BARAT",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121008",
+    "name": "BILAH HILIR",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121009",
+    "name": "BILAH HULU",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121014",
+    "name": "PANGKATAN",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121018",
+    "name": "PANAI TENGAH",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121019",
+    "name": "PANAI HILIR",
+    "regencyId": "1210"
+  },
+  {
+    "id": "121020",
+    "name": "PANAI HULU",
+    "regencyId": "1210"
+  }
+]

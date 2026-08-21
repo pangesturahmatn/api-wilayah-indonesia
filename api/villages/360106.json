@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3601062001",
+    "name": "PANIMBANGJAYA",
+    "districtId": "360106"
+  },
+  {
+    "id": "3601062002",
+    "name": "MEKARJAYA",
+    "districtId": "360106"
+  },
+  {
+    "id": "3601062004",
+    "name": "GOMBONG",
+    "districtId": "360106"
+  },
+  {
+    "id": "3601062009",
+    "name": "MEKARSARI",
+    "districtId": "360106"
+  },
+  {
+    "id": "3601062011",
+    "name": "CITEUREUP",
+    "districtId": "360106"
+  },
+  {
+    "id": "3601062012",
+    "name": "TANJUNGJAYA",
+    "districtId": "360106"
+  }
+]

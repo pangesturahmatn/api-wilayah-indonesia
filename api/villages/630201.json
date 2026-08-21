@@ -1,0 +1,27 @@
+[
+  {
+    "id": "6302012001",
+    "name": "LABUAN BARAT",
+    "districtId": "630201"
+  },
+  {
+    "id": "6302012002",
+    "name": "TELUK SUNGAI",
+    "districtId": "630201"
+  },
+  {
+    "id": "6302012003",
+    "name": "MARADAPAN",
+    "districtId": "630201"
+  },
+  {
+    "id": "6302012004",
+    "name": "TENGAH",
+    "districtId": "630201"
+  },
+  {
+    "id": "6302012005",
+    "name": "TANJUNG NYIUR",
+    "districtId": "630201"
+  }
+]

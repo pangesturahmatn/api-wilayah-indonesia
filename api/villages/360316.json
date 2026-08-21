@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3603161001",
+    "name": "SEPATAN",
+    "districtId": "360316"
+  },
+  {
+    "id": "3603162002",
+    "name": "KARET",
+    "districtId": "360316"
+  },
+  {
+    "id": "3603162003",
+    "name": "KAYU AGUNG",
+    "districtId": "360316"
+  },
+  {
+    "id": "3603162004",
+    "name": "KAYU BONGKOK",
+    "districtId": "360316"
+  },
+  {
+    "id": "3603162008",
+    "name": "PONDOK JAYA",
+    "districtId": "360316"
+  },
+  {
+    "id": "3603162011",
+    "name": "PISANGAN JAYA",
+    "districtId": "360316"
+  },
+  {
+    "id": "3603162012",
+    "name": "MEKAR JAYA",
+    "districtId": "360316"
+  },
+  {
+    "id": "3603162015",
+    "name": "SARAKAN",
+    "districtId": "360316"
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "8201022001",
+    "name": "KEDI",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022002",
+    "name": "SOASIO",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022003",
+    "name": "TOTALA",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022004",
+    "name": "TOLOFUO",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022005",
+    "name": "TUGUIS",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022006",
+    "name": "TASYE",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022007",
+    "name": "LABA BESAR",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022008",
+    "name": "LABA KECIL",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022010",
+    "name": "BAKUN",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022011",
+    "name": "BUO",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022018",
+    "name": "KAHATOLA",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022019",
+    "name": "BOSALA",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022020",
+    "name": "SALU",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022023",
+    "name": "BANTOLI",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022024",
+    "name": "LINGGUA",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022025",
+    "name": "TOMODO",
+    "districtId": "820102"
+  },
+  {
+    "id": "8201022026",
+    "name": "TOTALA JAYA",
+    "districtId": "820102"
+  }
+]

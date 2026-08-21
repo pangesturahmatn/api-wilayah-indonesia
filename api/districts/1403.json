@@ -1,0 +1,57 @@
+[
+  {
+    "id": "140301",
+    "name": "BENGKALIS",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140302",
+    "name": "BANTAN",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140303",
+    "name": "BUKIT BATU",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140309",
+    "name": "MANDAU",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140310",
+    "name": "RUPAT",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140311",
+    "name": "RUPAT UTARA",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140312",
+    "name": "SIAK KECIL",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140313",
+    "name": "PINGGIR",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140314",
+    "name": "BANDAR LAKSAMANA",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140315",
+    "name": "TALANG MUANDAU",
+    "regencyId": "1403"
+  },
+  {
+    "id": "140316",
+    "name": "BATHIN SOLAPAN",
+    "regencyId": "1403"
+  }
+]

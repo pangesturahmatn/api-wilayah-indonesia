@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9601202001",
+    "name": "SALUK",
+    "districtId": "960120"
+  },
+  {
+    "id": "9601202002",
+    "name": "KLAWAREN",
+    "districtId": "960120"
+  },
+  {
+    "id": "9601202003",
+    "name": "WOLOIN",
+    "districtId": "960120"
+  },
+  {
+    "id": "9601202004",
+    "name": "KLALIN MOS",
+    "districtId": "960120"
+  },
+  {
+    "id": "9601202005",
+    "name": "KWARI",
+    "districtId": "960120"
+  },
+  {
+    "id": "9601202006",
+    "name": "KAMLIN",
+    "districtId": "960120"
+  }
+]

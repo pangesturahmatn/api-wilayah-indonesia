@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1407021011",
+    "name": "BAGAN PUNAK",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407021012",
+    "name": "BAGAN KOTA",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407021015",
+    "name": "BAGAN HULU",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407021016",
+    "name": "BAGAN BARAT",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407021017",
+    "name": "BAGAN TIMUR",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022009",
+    "name": "LABUHAN TANGGA KECIL",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022010",
+    "name": "LABUHAN TANGGA BESAR",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022013",
+    "name": "BAGAN JAWA",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022014",
+    "name": "PARIT AMAN",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022019",
+    "name": "LABUHAN TANGGA BARU",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022021",
+    "name": "BAGAN JAWA PESISIR",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022022",
+    "name": "SERUSA",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022023",
+    "name": "LABUHAN TANGGA HILIR",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022024",
+    "name": "BAGAN PUNAK MERANTI",
+    "districtId": "140702"
+  },
+  {
+    "id": "1407022025",
+    "name": "BAGAN PUNAK PESISIR",
+    "districtId": "140702"
+  }
+]

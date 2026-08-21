@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3206302001",
+    "name": "SARIWANGI",
+    "districtId": "320630"
+  },
+  {
+    "id": "3206302002",
+    "name": "SUKAHARJA",
+    "districtId": "320630"
+  },
+  {
+    "id": "3206302003",
+    "name": "JAYARATU",
+    "districtId": "320630"
+  },
+  {
+    "id": "3206302004",
+    "name": "LINGGASIRNA",
+    "districtId": "320630"
+  },
+  {
+    "id": "3206302005",
+    "name": "SIRNASARI",
+    "districtId": "320630"
+  },
+  {
+    "id": "3206302006",
+    "name": "SUKAMULIH",
+    "districtId": "320630"
+  },
+  {
+    "id": "3206302007",
+    "name": "SELAWANGI",
+    "districtId": "320630"
+  },
+  {
+    "id": "3206302008",
+    "name": "JAYAPUTRA",
+    "districtId": "320630"
+  }
+]

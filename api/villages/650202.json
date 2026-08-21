@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6502022001",
+    "name": "BATU LIDUNG",
+    "districtId": "650202"
+  },
+  {
+    "id": "6502022002",
+    "name": "MALINAU KOTA",
+    "districtId": "650202"
+  },
+  {
+    "id": "6502022003",
+    "name": "PELITA KANAAN",
+    "districtId": "650202"
+  },
+  {
+    "id": "6502022004",
+    "name": "MALINAU HULU",
+    "districtId": "650202"
+  },
+  {
+    "id": "6502022005",
+    "name": "MALINAU HILIR",
+    "districtId": "650202"
+  },
+  {
+    "id": "6502022006",
+    "name": "TANJUNG KERANJANG",
+    "districtId": "650202"
+  }
+]

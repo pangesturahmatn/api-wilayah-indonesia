@@ -1,0 +1,32 @@
+[
+  {
+    "id": "8203122001",
+    "name": "YARO",
+    "districtId": "820312"
+  },
+  {
+    "id": "8203122002",
+    "name": "MAWEA",
+    "districtId": "820312"
+  },
+  {
+    "id": "8203122003",
+    "name": "METI",
+    "districtId": "820312"
+  },
+  {
+    "id": "8203122004",
+    "name": "KATANA",
+    "districtId": "820312"
+  },
+  {
+    "id": "8203122005",
+    "name": "GONGA",
+    "districtId": "820312"
+  },
+  {
+    "id": "8203122006",
+    "name": "TODOKUIHA",
+    "districtId": "820312"
+  }
+]

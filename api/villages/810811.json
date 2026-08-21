@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8108112001",
+    "name": "HERLEY",
+    "districtId": "810811"
+  },
+  {
+    "id": "8108112002",
+    "name": "UPUHUPUN",
+    "districtId": "810811"
+  },
+  {
+    "id": "8108112003",
+    "name": "POTA BESAR",
+    "districtId": "810811"
+  },
+  {
+    "id": "8108112004",
+    "name": "POTA KECIL",
+    "districtId": "810811"
+  },
+  {
+    "id": "8108112005",
+    "name": "WASARILI",
+    "districtId": "810811"
+  },
+  {
+    "id": "8108112006",
+    "name": "RUMAHLEWANG KECIL",
+    "districtId": "810811"
+  },
+  {
+    "id": "8108112007",
+    "name": "RUMAHLEWANG BESAR",
+    "districtId": "810811"
+  },
+  {
+    "id": "8108112008",
+    "name": "NUSIATA",
+    "districtId": "810811"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "8203112001",
+    "name": "UPA",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112002",
+    "name": "PITU",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112003",
+    "name": "WOSIA",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112004",
+    "name": "WKO",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112005",
+    "name": "KALIPITU",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112006",
+    "name": "KALI UPA",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112007",
+    "name": "LINA INO",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112008",
+    "name": "MAHIA (WOSIA TENGAH)",
+    "districtId": "820311"
+  },
+  {
+    "id": "8203112009",
+    "name": "TANJUNG NIARA (WOSIA SELATAN)",
+    "districtId": "820311"
+  }
+]

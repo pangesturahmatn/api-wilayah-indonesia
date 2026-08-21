@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1805292001",
+    "name": "PANCA MULIA",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292002",
+    "name": "PANCA KARSA PURNA JAYA",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292003",
+    "name": "KAHURIPAN JAYA",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292004",
+    "name": "BAWANG SAKTI JAYA",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292005",
+    "name": "MEKAR JAYA",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292006",
+    "name": "BALAI MURNI JAYA",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292007",
+    "name": "MEKAR INDAH JAYA",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292008",
+    "name": "JAYA MAKMUR",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292009",
+    "name": "BAWANG TIRTO MULYO",
+    "districtId": "180529"
+  },
+  {
+    "id": "1805292010",
+    "name": "KARYA MURNI JAYA",
+    "districtId": "180529"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "5309011002",
+    "name": "AIMERE",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309011003",
+    "name": "FOA",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012001",
+    "name": "KELIGEJO",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012014",
+    "name": "AIMERE TIMUR",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012018",
+    "name": "HEAWEA",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012019",
+    "name": "LEGELAPU",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012020",
+    "name": "LEKOGOKO",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012021",
+    "name": "BINAWALI",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012022",
+    "name": "KILA",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012023",
+    "name": "WAESAE",
+    "districtId": "530901"
+  },
+  {
+    "id": "5309012024",
+    "name": "MAWWO KISA",
+    "districtId": "530901"
+  }
+]

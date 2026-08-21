@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1274011001",
+    "name": "TANJUNGBALAI KOTA I",
+    "districtId": "127401"
+  },
+  {
+    "id": "1274011002",
+    "name": "TANJUNGBALAI KOTA II",
+    "districtId": "127401"
+  },
+  {
+    "id": "1274011003",
+    "name": "PERWIRA",
+    "districtId": "127401"
+  },
+  {
+    "id": "1274011004",
+    "name": "KARYA",
+    "districtId": "127401"
+  },
+  {
+    "id": "1274011005",
+    "name": "PANTAI BURUNG",
+    "districtId": "127401"
+  },
+  {
+    "id": "1274011006",
+    "name": "INDRA SAKTI",
+    "districtId": "127401"
+  }
+]

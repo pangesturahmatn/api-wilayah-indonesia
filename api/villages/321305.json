@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3213052001",
+    "name": "CIHAMBULU",
+    "districtId": "321305"
+  },
+  {
+    "id": "3213052002",
+    "name": "SILUMAN",
+    "districtId": "321305"
+  },
+  {
+    "id": "3213052003",
+    "name": "PRINGKASAP",
+    "districtId": "321305"
+  },
+  {
+    "id": "3213052004",
+    "name": "PABUARAN",
+    "districtId": "321305"
+  },
+  {
+    "id": "3213052005",
+    "name": "KARANGHEGAR",
+    "districtId": "321305"
+  },
+  {
+    "id": "3213052006",
+    "name": "SALAMJAYA",
+    "districtId": "321305"
+  },
+  {
+    "id": "3213052007",
+    "name": "KADAWUNG",
+    "districtId": "321305"
+  },
+  {
+    "id": "3213052008",
+    "name": "BALEBANDUNG JAYA",
+    "districtId": "321305"
+  }
+]

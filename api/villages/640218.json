@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6402182001",
+    "name": "MUARA WIS",
+    "districtId": "640218"
+  },
+  {
+    "id": "6402182002",
+    "name": "SEBEMBAN",
+    "districtId": "640218"
+  },
+  {
+    "id": "6402182003",
+    "name": "MELINTANG",
+    "districtId": "640218"
+  },
+  {
+    "id": "6402182004",
+    "name": "ENGGELAM",
+    "districtId": "640218"
+  },
+  {
+    "id": "6402182005",
+    "name": "LEBAK MANTAN",
+    "districtId": "640218"
+  },
+  {
+    "id": "6402182006",
+    "name": "LEBAK CILONG",
+    "districtId": "640218"
+  },
+  {
+    "id": "6402182007",
+    "name": "MUARA ENGGELAM",
+    "districtId": "640218"
+  }
+]

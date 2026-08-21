@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1110102001",
+    "name": "GOSONG TELAGA UTARA",
+    "districtId": "111010"
+  },
+  {
+    "id": "1110102002",
+    "name": "GOSONG TELAGA SELATAN",
+    "districtId": "111010"
+  },
+  {
+    "id": "1110102003",
+    "name": "KAMPUNG BARU",
+    "districtId": "111010"
+  },
+  {
+    "id": "1110102004",
+    "name": "KETAPANG INDAH",
+    "districtId": "111010"
+  },
+  {
+    "id": "1110102005",
+    "name": "GOSONG TELAGA TIMUR",
+    "districtId": "111010"
+  },
+  {
+    "id": "1110102006",
+    "name": "GOSONG TELAGA BARAT",
+    "districtId": "111010"
+  },
+  {
+    "id": "1110102007",
+    "name": "TELAGA BAKTI",
+    "districtId": "111010"
+  }
+]

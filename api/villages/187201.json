@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1872011001",
+    "name": "METRO",
+    "districtId": "187201"
+  },
+  {
+    "id": "1872011002",
+    "name": "HADIMULYO TIMUR",
+    "districtId": "187201"
+  },
+  {
+    "id": "1872011003",
+    "name": "IMOPURO",
+    "districtId": "187201"
+  },
+  {
+    "id": "1872011004",
+    "name": "HADIMULYO BARAT",
+    "districtId": "187201"
+  },
+  {
+    "id": "1872011005",
+    "name": "YOSOMULYO",
+    "districtId": "187201"
+  }
+]

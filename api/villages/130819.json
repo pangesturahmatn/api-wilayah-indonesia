@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1308192001",
+    "name": "LANSEK KADOK",
+    "districtId": "130819"
+  },
+  {
+    "id": "1308192002",
+    "name": "LUBUAK LAYANG",
+    "districtId": "130819"
+  },
+  {
+    "id": "1308192003",
+    "name": "TANJUNG BETUNG",
+    "districtId": "130819"
+  },
+  {
+    "id": "1308192004",
+    "name": "LANSEK KADOK BARAT",
+    "districtId": "130819"
+  },
+  {
+    "id": "1308192005",
+    "name": "TANJUNG BETUNG UTARA",
+    "districtId": "130819"
+  },
+  {
+    "id": "1308192006",
+    "name": "TANJUNG BETUNG TIMUR",
+    "districtId": "130819"
+  }
+]

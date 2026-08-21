@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7301021001",
+    "name": "PUTABANGUN",
+    "districtId": "730102"
+  },
+  {
+    "id": "7301021002",
+    "name": "BONTOBANGUN",
+    "districtId": "730102"
+  },
+  {
+    "id": "7301022003",
+    "name": "BONTOSUNGGU",
+    "districtId": "730102"
+  },
+  {
+    "id": "7301022004",
+    "name": "BONTOBORUSU",
+    "districtId": "730102"
+  },
+  {
+    "id": "7301022005",
+    "name": "BONTOLEBANG",
+    "districtId": "730102"
+  },
+  {
+    "id": "7301022006",
+    "name": "BONTOTANGNGA",
+    "districtId": "730102"
+  },
+  {
+    "id": "7301022007",
+    "name": "KAHU-KAHU",
+    "districtId": "730102"
+  },
+  {
+    "id": "7301022008",
+    "name": "KALEPADANG",
+    "districtId": "730102"
+  }
+]

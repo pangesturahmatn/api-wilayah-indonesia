@@ -1,0 +1,52 @@
+[
+  {
+    "id": "2104051007",
+    "name": "PANCUR",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052001",
+    "name": "BUKIT HARAPAN",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052002",
+    "name": "DUARA",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052003",
+    "name": "LIMBUNG",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052004",
+    "name": "RESUN",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052005",
+    "name": "SEKANAH",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052008",
+    "name": "LINAU",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052009",
+    "name": "SUNGAIBESAR",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052010",
+    "name": "RANTAU PANJANG",
+    "districtId": "210405"
+  },
+  {
+    "id": "2104052012",
+    "name": "RESUN PESISIR",
+    "districtId": "210405"
+  }
+]

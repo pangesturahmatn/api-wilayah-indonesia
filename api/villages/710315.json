@@ -1,0 +1,72 @@
+[
+  {
+    "id": "7103152001",
+    "name": "SIMUENG",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152002",
+    "name": "BENTUNG",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152003",
+    "name": "LESABE",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152004",
+    "name": "MALAMMENGGU",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152005",
+    "name": "PALARENG",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152007",
+    "name": "BINEBAS",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152008",
+    "name": "MANDOI",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152015",
+    "name": "BATUWINGKUNG",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152016",
+    "name": "BIRAHI",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152017",
+    "name": "LAOTONGAN",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152018",
+    "name": "BUKIDE",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152019",
+    "name": "KALAGHENG",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152020",
+    "name": "LESABE I",
+    "districtId": "710315"
+  },
+  {
+    "id": "7103152021",
+    "name": "BULO",
+    "districtId": "710315"
+  }
+]

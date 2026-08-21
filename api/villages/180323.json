@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1803232001",
+    "name": "PAGAR",
+    "districtId": "180323"
+  },
+  {
+    "id": "1803232002",
+    "name": "BLAMBANGAN",
+    "districtId": "180323"
+  },
+  {
+    "id": "1803232003",
+    "name": "JAGANG",
+    "districtId": "180323"
+  },
+  {
+    "id": "1803232004",
+    "name": "TANJUNG IMAN",
+    "districtId": "180323"
+  },
+  {
+    "id": "1803232005",
+    "name": "TULUNG SINGKIP",
+    "districtId": "180323"
+  },
+  {
+    "id": "1803232006",
+    "name": "PAGAR GADING",
+    "districtId": "180323"
+  },
+  {
+    "id": "1803232007",
+    "name": "BURING KENCANA",
+    "districtId": "180323"
+  }
+]

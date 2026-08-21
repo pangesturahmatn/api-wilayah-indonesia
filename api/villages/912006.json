@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9120062001",
+    "name": "NADOFOAI",
+    "districtId": "912006"
+  },
+  {
+    "id": "9120062002",
+    "name": "BARAPASI",
+    "districtId": "912006"
+  },
+  {
+    "id": "9120062003",
+    "name": "SIPISI",
+    "districtId": "912006"
+  },
+  {
+    "id": "9120062004",
+    "name": "BARIWARO",
+    "districtId": "912006"
+  },
+  {
+    "id": "9120062005",
+    "name": "BENSOR",
+    "districtId": "912006"
+  },
+  {
+    "id": "9120062006",
+    "name": "RAWIWA",
+    "districtId": "912006"
+  },
+  {
+    "id": "9120062007",
+    "name": "MARIKAI",
+    "districtId": "912006"
+  }
+]

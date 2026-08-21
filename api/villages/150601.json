@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1506011005",
+    "name": "PELABUHAN DAGANG",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012001",
+    "name": "BADANG",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012002",
+    "name": "TANJUNG TAYAS",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012003",
+    "name": "KUALA DASAL",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012004",
+    "name": "PEMATANG PAUH",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012006",
+    "name": "TAMAN RAJA",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012017",
+    "name": "BRASAU",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012019",
+    "name": "GEMURUH",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012020",
+    "name": "PEMATANG TEMBESU",
+    "districtId": "150601"
+  },
+  {
+    "id": "1506012021",
+    "name": "BADANG SEPAKAT",
+    "districtId": "150601"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9603212001",
+    "name": "KALOBO",
+    "districtId": "960321"
+  },
+  {
+    "id": "9603212002",
+    "name": "SAKABU",
+    "districtId": "960321"
+  },
+  {
+    "id": "9603212003",
+    "name": "WAIBU",
+    "districtId": "960321"
+  },
+  {
+    "id": "9603212004",
+    "name": "WAIJAN",
+    "districtId": "960321"
+  },
+  {
+    "id": "9603212005",
+    "name": "WAIMECI",
+    "districtId": "960321"
+  },
+  {
+    "id": "9603212006",
+    "name": "WAILABU",
+    "districtId": "960321"
+  },
+  {
+    "id": "9603212007",
+    "name": "WAILEN",
+    "districtId": "960321"
+  }
+]

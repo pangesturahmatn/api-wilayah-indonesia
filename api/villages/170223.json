@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1702232001",
+    "name": "MERANTAU",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232002",
+    "name": "PERIANG",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232003",
+    "name": "BALAI BUNTAR",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232004",
+    "name": "LUBUKTUNJUNG",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232005",
+    "name": "LB. BELIMBING I",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232006",
+    "name": "LB BELIMBING II",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232007",
+    "name": "LB. BINGIN BARU",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232008",
+    "name": "SARI PULAU",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232009",
+    "name": "SUKA MERINDU",
+    "districtId": "170223"
+  },
+  {
+    "id": "1702232010",
+    "name": "SUKA KARYA",
+    "districtId": "170223"
+  }
+]

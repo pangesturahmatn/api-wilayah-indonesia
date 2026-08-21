@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9303112001",
+    "name": "HOMLIKIA",
+    "districtId": "930311"
+  },
+  {
+    "id": "9303112002",
+    "name": "KOBETA",
+    "districtId": "930311"
+  },
+  {
+    "id": "9303112003",
+    "name": "ASSET",
+    "districtId": "930311"
+  },
+  {
+    "id": "9303112004",
+    "name": "OSSO",
+    "districtId": "930311"
+  },
+  {
+    "id": "9303112005",
+    "name": "BOSMA",
+    "districtId": "930311"
+  },
+  {
+    "id": "9303112006",
+    "name": "OGHOTO",
+    "districtId": "930311"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3203062001",
+    "name": "HEGARMANAH",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062002",
+    "name": "BOJONGPICUNG",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062004",
+    "name": "CIBARENGKOK",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062006",
+    "name": "KEMANG",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062007",
+    "name": "SUKAJAYA",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062008",
+    "name": "JATI",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062009",
+    "name": "CIKONDANG",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062010",
+    "name": "SUKARAMA",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062012",
+    "name": "SUKARATU",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062013",
+    "name": "NEGLASARI",
+    "districtId": "320306"
+  },
+  {
+    "id": "3203062014",
+    "name": "JATISARI",
+    "districtId": "320306"
+  }
+]

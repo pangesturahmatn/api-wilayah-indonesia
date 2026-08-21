@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1603021006",
+    "name": "TUNGKAL",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603021007",
+    "name": "PASAR II MUARA ENIM",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603021008",
+    "name": "PASAR III MUARA ENIM",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603021009",
+    "name": "PASAR I MUARA ENIM",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603021010",
+    "name": "MUARA ENIM",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603021016",
+    "name": "AIR LINTANG",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022001",
+    "name": "TANJUNG RAJA",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022002",
+    "name": "KARANG RAJA",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022003",
+    "name": "MUARA LAWAI",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022004",
+    "name": "TANJUNG JATI",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022005",
+    "name": "LUBUK EMPLAS",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022011",
+    "name": "KEPUR",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022012",
+    "name": "TANJUNG SERIAN",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022013",
+    "name": "MUARA HARAPAN",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022014",
+    "name": "SAKA JAYA",
+    "districtId": "160302"
+  },
+  {
+    "id": "1603022015",
+    "name": "HARAPAN JAYA",
+    "districtId": "160302"
+  }
+]

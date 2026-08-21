@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1301",
+    "name": "KABUPATEN PESISIR SELATAN",
+    "provinceId": "13"
+  },
+  {
+    "id": "1302",
+    "name": "KABUPATEN SOLOK",
+    "provinceId": "13"
+  },
+  {
+    "id": "1303",
+    "name": "KABUPATEN SIJUNJUNG",
+    "provinceId": "13"
+  },
+  {
+    "id": "1304",
+    "name": "KABUPATEN TANAH DATAR",
+    "provinceId": "13"
+  },
+  {
+    "id": "1305",
+    "name": "KABUPATEN PADANG PARIAMAN",
+    "provinceId": "13"
+  },
+  {
+    "id": "1306",
+    "name": "KABUPATEN AGAM",
+    "provinceId": "13"
+  },
+  {
+    "id": "1307",
+    "name": "KABUPATEN LIMA PULUH KOTA",
+    "provinceId": "13"
+  },
+  {
+    "id": "1308",
+    "name": "KABUPATEN PASAMAN",
+    "provinceId": "13"
+  },
+  {
+    "id": "1309",
+    "name": "KABUPATEN KEPULAUAN MENTAWAI",
+    "provinceId": "13"
+  },
+  {
+    "id": "1310",
+    "name": "KABUPATEN DHARMASRAYA",
+    "provinceId": "13"
+  },
+  {
+    "id": "1311",
+    "name": "KABUPATEN SOLOK SELATAN",
+    "provinceId": "13"
+  },
+  {
+    "id": "1312",
+    "name": "KABUPATEN PASAMAN BARAT",
+    "provinceId": "13"
+  },
+  {
+    "id": "1371",
+    "name": "KOTA PADANG",
+    "provinceId": "13"
+  },
+  {
+    "id": "1372",
+    "name": "KOTA SOLOK",
+    "provinceId": "13"
+  },
+  {
+    "id": "1373",
+    "name": "KOTA SAWAHLUNTO",
+    "provinceId": "13"
+  },
+  {
+    "id": "1374",
+    "name": "KOTA PADANG PANJANG",
+    "provinceId": "13"
+  },
+  {
+    "id": "1375",
+    "name": "KOTA BUKITTINGGI",
+    "provinceId": "13"
+  },
+  {
+    "id": "1376",
+    "name": "KOTA PAYAKUMBUH",
+    "provinceId": "13"
+  },
+  {
+    "id": "1377",
+    "name": "KOTA PARIAMAN",
+    "provinceId": "13"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1101012001",
+    "name": "KEUDE BAKONGAN",
+    "districtId": "110101"
+  },
+  {
+    "id": "1101012002",
+    "name": "UJONG MANGKI",
+    "districtId": "110101"
+  },
+  {
+    "id": "1101012003",
+    "name": "UJONG PADANG",
+    "districtId": "110101"
+  },
+  {
+    "id": "1101012004",
+    "name": "GAMPONG DRIEN",
+    "districtId": "110101"
+  },
+  {
+    "id": "1101012015",
+    "name": "DARUL IKHSAN",
+    "districtId": "110101"
+  },
+  {
+    "id": "1101012016",
+    "name": "PADANG BEURAHAN",
+    "districtId": "110101"
+  },
+  {
+    "id": "1101012017",
+    "name": "GAMPONG BARO",
+    "districtId": "110101"
+  }
+]

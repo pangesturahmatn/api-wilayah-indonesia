@@ -1,0 +1,52 @@
+[
+  {
+    "id": "710901",
+    "name": "SIAU TIMUR",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710902",
+    "name": "SIAU BARAT",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710903",
+    "name": "TAGULANDANG",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710904",
+    "name": "SIAU TIMUR SELATAN",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710905",
+    "name": "SIAU BARAT SELATAN",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710906",
+    "name": "TAGULANDANG UTARA",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710907",
+    "name": "BIARO",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710908",
+    "name": "SIAU BARAT UTARA",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710909",
+    "name": "SIAU TENGAH",
+    "regencyId": "7109"
+  },
+  {
+    "id": "710910",
+    "name": "TAGULANDANG SELATAN",
+    "regencyId": "7109"
+  }
+]

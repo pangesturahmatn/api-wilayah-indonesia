@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9503062001",
+    "name": "NALCA",
+    "districtId": "950306"
+  },
+  {
+    "id": "9503062002",
+    "name": "CENDERAWASIH",
+    "districtId": "950306"
+  },
+  {
+    "id": "9503062003",
+    "name": "MANGGONA",
+    "districtId": "950306"
+  },
+  {
+    "id": "9503062004",
+    "name": "BOLDA",
+    "districtId": "950306"
+  },
+  {
+    "id": "9503062005",
+    "name": "EMM",
+    "districtId": "950306"
+  },
+  {
+    "id": "9503062006",
+    "name": "IMSEKLA",
+    "districtId": "950306"
+  },
+  {
+    "id": "9503062007",
+    "name": "HEIN",
+    "districtId": "950306"
+  },
+  {
+    "id": "9503062008",
+    "name": "LUWEMNA",
+    "districtId": "950306"
+  }
+]

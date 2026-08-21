@@ -1,0 +1,52 @@
+[
+  {
+    "id": "6402201001",
+    "name": "BUKIT MERDEKA",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201002",
+    "name": "SUNGAI MERDEKA",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201003",
+    "name": "KARYA MERDEKA",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201005",
+    "name": "AMBORAWANG DARAT",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201006",
+    "name": "ARGO SARI",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201007",
+    "name": "SALOK API DARAT",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201008",
+    "name": "SALOK API LAUT",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201009",
+    "name": "AMBORAWANG LAUT",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402201010",
+    "name": "MARGOMULYO",
+    "districtId": "640220"
+  },
+  {
+    "id": "6402202004",
+    "name": "TANI BHAKTI",
+    "districtId": "640220"
+  }
+]

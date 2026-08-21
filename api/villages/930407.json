@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9304072001",
+    "name": "BINAM",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072002",
+    "name": "WAGABUS",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072003",
+    "name": "BURBIS",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072004",
+    "name": "BUBIS",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072005",
+    "name": "KARBIS",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072006",
+    "name": "JINAK",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072007",
+    "name": "WOWI",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072008",
+    "name": "SORAY",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072009",
+    "name": "WAGANU DUA",
+    "districtId": "930407"
+  },
+  {
+    "id": "9304072014",
+    "name": "EMNAM",
+    "districtId": "930407"
+  }
+]

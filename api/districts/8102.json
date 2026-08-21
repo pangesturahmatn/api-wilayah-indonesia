@@ -1,0 +1,57 @@
+[
+  {
+    "id": "810201",
+    "name": "KEI KECIL",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810203",
+    "name": "KEI BESAR",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810204",
+    "name": "KEI BESAR SELATAN",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810205",
+    "name": "KEI BESAR UTARA TIMUR",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810213",
+    "name": "KEI KECIL TIMUR",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810214",
+    "name": "KEI KECIL BARAT",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810215",
+    "name": "MANYEUW",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810216",
+    "name": "HOAT SORBAY",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810217",
+    "name": "KEI BESAR UTARA BARAT",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810218",
+    "name": "KEI BESAR SELATAN BARAT",
+    "regencyId": "8102"
+  },
+  {
+    "id": "810219",
+    "name": "KEI KECIL TIMUR SELATAN",
+    "regencyId": "8102"
+  }
+]

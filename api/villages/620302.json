@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6203021001",
+    "name": "MAMBULAU",
+    "districtId": "620302"
+  },
+  {
+    "id": "6203021002",
+    "name": "HAMPATUNG",
+    "districtId": "620302"
+  },
+  {
+    "id": "6203021003",
+    "name": "DAHIRANG",
+    "districtId": "620302"
+  },
+  {
+    "id": "6203021004",
+    "name": "BARIMBA",
+    "districtId": "620302"
+  },
+  {
+    "id": "6203021005",
+    "name": "SEI PASAH",
+    "districtId": "620302"
+  },
+  {
+    "id": "6203022006",
+    "name": "BAKUNGIN",
+    "districtId": "620302"
+  },
+  {
+    "id": "6203022007",
+    "name": "SEI ASAM",
+    "districtId": "620302"
+  },
+  {
+    "id": "6203022008",
+    "name": "SAKA BATUR",
+    "districtId": "620302"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3505202001",
+    "name": "PURWOREJO",
+    "districtId": "350520"
+  },
+  {
+    "id": "3505202002",
+    "name": "TULUNGREJO",
+    "districtId": "350520"
+  },
+  {
+    "id": "3505202003",
+    "name": "SUMBERARUM",
+    "districtId": "350520"
+  },
+  {
+    "id": "3505202004",
+    "name": "RINGINREJO",
+    "districtId": "350520"
+  },
+  {
+    "id": "3505202005",
+    "name": "MOJOREJO",
+    "districtId": "350520"
+  },
+  {
+    "id": "3505202006",
+    "name": "SUKOREJO",
+    "districtId": "350520"
+  },
+  {
+    "id": "3505202007",
+    "name": "WATES",
+    "districtId": "350520"
+  },
+  {
+    "id": "3505202008",
+    "name": "TUGUREJO",
+    "districtId": "350520"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1202072001",
+    "name": "SILOSUNG",
+    "districtId": "120207"
+  },
+  {
+    "id": "1202072002",
+    "name": "DOLOK SANGGUL",
+    "districtId": "120207"
+  },
+  {
+    "id": "1202072003",
+    "name": "SIMANGUMBAN JAE",
+    "districtId": "120207"
+  },
+  {
+    "id": "1202072004",
+    "name": "AEK NABARA",
+    "districtId": "120207"
+  },
+  {
+    "id": "1202072005",
+    "name": "DOLOK SAUT",
+    "districtId": "120207"
+  },
+  {
+    "id": "1202072006",
+    "name": "SIMANGUMBAN JULU",
+    "districtId": "120207"
+  },
+  {
+    "id": "1202072007",
+    "name": "LOBU SIHIM",
+    "districtId": "120207"
+  },
+  {
+    "id": "1202072008",
+    "name": "PARDOMUAN",
+    "districtId": "120207"
+  }
+]

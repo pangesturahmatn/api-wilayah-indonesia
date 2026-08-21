@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3210201004",
+    "name": "CIGASONG",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210201005",
+    "name": "SIMPEUREUM",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210201006",
+    "name": "CICENANG",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210202001",
+    "name": "KAWUNGHILIR",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210202002",
+    "name": "TAJUR",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210202003",
+    "name": "TENJOLAYAR",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210202007",
+    "name": "BARIBIS",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210202008",
+    "name": "BATUJAYA",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210202009",
+    "name": "KUTAMANGGU",
+    "districtId": "321020"
+  },
+  {
+    "id": "3210202010",
+    "name": "KARAYUNAN",
+    "districtId": "321020"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9601212001",
+    "name": "DASRI",
+    "districtId": "960121"
+  },
+  {
+    "id": "9601212002",
+    "name": "MASOS",
+    "districtId": "960121"
+  },
+  {
+    "id": "9601212003",
+    "name": "KETAWAS",
+    "districtId": "960121"
+  },
+  {
+    "id": "9601212004",
+    "name": "WARBO",
+    "districtId": "960121"
+  },
+  {
+    "id": "9601212005",
+    "name": "SUUS",
+    "districtId": "960121"
+  },
+  {
+    "id": "9601212006",
+    "name": "SULYA",
+    "districtId": "960121"
+  },
+  {
+    "id": "9601212007",
+    "name": "BOUWOI",
+    "districtId": "960121"
+  }
+]

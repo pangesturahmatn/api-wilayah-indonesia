@@ -1,0 +1,52 @@
+[
+  {
+    "id": "8201",
+    "name": "KABUPATEN HALMAHERA BARAT",
+    "provinceId": "82"
+  },
+  {
+    "id": "8202",
+    "name": "KABUPATEN HALMAHERA TENGAH",
+    "provinceId": "82"
+  },
+  {
+    "id": "8203",
+    "name": "KABUPATEN HALMAHERA UTARA",
+    "provinceId": "82"
+  },
+  {
+    "id": "8204",
+    "name": "KABUPATEN HALMAHERA SELATAN",
+    "provinceId": "82"
+  },
+  {
+    "id": "8205",
+    "name": "KABUPATEN KEPULAUAN SULA",
+    "provinceId": "82"
+  },
+  {
+    "id": "8206",
+    "name": "KABUPATEN HALMAHERA TIMUR",
+    "provinceId": "82"
+  },
+  {
+    "id": "8207",
+    "name": "KABUPATEN PULAU MOROTAI",
+    "provinceId": "82"
+  },
+  {
+    "id": "8208",
+    "name": "KABUPATEN PULAU TALIABU",
+    "provinceId": "82"
+  },
+  {
+    "id": "8271",
+    "name": "KOTA TERNATE",
+    "provinceId": "82"
+  },
+  {
+    "id": "8272",
+    "name": "KOTA TIDORE KEPULAUAN",
+    "provinceId": "82"
+  }
+]

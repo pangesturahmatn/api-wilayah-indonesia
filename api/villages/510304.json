@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5103042001",
+    "name": "CARANGSARI",
+    "districtId": "510304"
+  },
+  {
+    "id": "5103042002",
+    "name": "PETANG",
+    "districtId": "510304"
+  },
+  {
+    "id": "5103042003",
+    "name": "BELOK/SIDAN",
+    "districtId": "510304"
+  },
+  {
+    "id": "5103042004",
+    "name": "PELAGA",
+    "districtId": "510304"
+  },
+  {
+    "id": "5103042005",
+    "name": "GETASAN",
+    "districtId": "510304"
+  },
+  {
+    "id": "5103042006",
+    "name": "PANGSAN",
+    "districtId": "510304"
+  },
+  {
+    "id": "5103042007",
+    "name": "SULANGAI",
+    "districtId": "510304"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5301171001",
+    "name": "TEUNBAUN",
+    "districtId": "530117"
+  },
+  {
+    "id": "5301172002",
+    "name": "SOBA",
+    "districtId": "530117"
+  },
+  {
+    "id": "5301172003",
+    "name": "TOOBAUN",
+    "districtId": "530117"
+  },
+  {
+    "id": "5301172004",
+    "name": "NIUKBAUN",
+    "districtId": "530117"
+  },
+  {
+    "id": "5301172005",
+    "name": "TUNBAUN",
+    "districtId": "530117"
+  },
+  {
+    "id": "5301172006",
+    "name": "NEKBAUN",
+    "districtId": "530117"
+  },
+  {
+    "id": "5301172007",
+    "name": "MERBAUN",
+    "districtId": "530117"
+  },
+  {
+    "id": "5301172008",
+    "name": "ERBAUN",
+    "districtId": "530117"
+  }
+]

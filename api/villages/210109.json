@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2101091001",
+    "name": "TELUK SEKUNI",
+    "districtId": "210109"
+  },
+  {
+    "id": "2101092002",
+    "name": "BATU LEPUK",
+    "districtId": "210109"
+  },
+  {
+    "id": "2101092003",
+    "name": "KAMPUNG HILIR",
+    "districtId": "210109"
+  },
+  {
+    "id": "2101092004",
+    "name": "KAMPUNG MELAYU",
+    "districtId": "210109"
+  },
+  {
+    "id": "2101092005",
+    "name": "PULAU MENTEBUNG",
+    "districtId": "210109"
+  },
+  {
+    "id": "2101092006",
+    "name": "PULAU PINANG",
+    "districtId": "210109"
+  },
+  {
+    "id": "2101092007",
+    "name": "KUKUP",
+    "districtId": "210109"
+  },
+  {
+    "id": "2101092008",
+    "name": "PENGIKIK",
+    "districtId": "210109"
+  }
+]

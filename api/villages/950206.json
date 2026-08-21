@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9502062001",
+    "name": "BORME",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062002",
+    "name": "OMBAN",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062003",
+    "name": "SIKIBUR",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062004",
+    "name": "ONYA",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062005",
+    "name": "ARINA",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062006",
+    "name": "BORDAMBAN",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062007",
+    "name": "ARINGGON",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062008",
+    "name": "BUKAM",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062009",
+    "name": "KWIME",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062010",
+    "name": "KOLGIR",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062011",
+    "name": "CANGDAMBAN",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062012",
+    "name": "LAYDAMBAN",
+    "districtId": "950206"
+  },
+  {
+    "id": "9502062013",
+    "name": "SEBAN",
+    "districtId": "950206"
+  }
+]

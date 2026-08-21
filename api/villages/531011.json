@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5310111017",
+    "name": "REO",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310111018",
+    "name": "MATA AIR",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310111019",
+    "name": "BARU",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310111020",
+    "name": "WANGKUNG",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310112001",
+    "name": "ROBEK",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310112009",
+    "name": "RUIS",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310112010",
+    "name": "BAJAK",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310112011",
+    "name": "WATU BAUR",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310112012",
+    "name": "SALAMA",
+    "districtId": "531011"
+  },
+  {
+    "id": "5310112016",
+    "name": "WATU TANGO",
+    "districtId": "531011"
+  }
+]

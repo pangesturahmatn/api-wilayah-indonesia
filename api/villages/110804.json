@@ -1,0 +1,377 @@
+[
+  {
+    "id": "1108042001",
+    "name": "KUTA LHOKSUKON",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042002",
+    "name": "COT U SIBAK",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042003",
+    "name": "BINTANG HU",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042004",
+    "name": "BLANG AMAN",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042005",
+    "name": "COT ARA",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042006",
+    "name": "BLANG RUBEK",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042007",
+    "name": "NGA MATANG UBI",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042008",
+    "name": "MEUNASAH REUDEUP",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042009",
+    "name": "ALUE BUKET",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042010",
+    "name": "MEUNYE MATANG UBI",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042011",
+    "name": "TRIENG MATANG UBI",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042012",
+    "name": "CEUBREK",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042013",
+    "name": "MEUNASAH BLANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042014",
+    "name": "BUKET SEUNTANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042015",
+    "name": "MEUNASAH ARONGAN AB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042016",
+    "name": "TRIENG PANTANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042017",
+    "name": "MEUNASAH LEUBOK AB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042018",
+    "name": "COT GLUMPANG AB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042019",
+    "name": "ABEUK LEUPON",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042020",
+    "name": "ARA AB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042021",
+    "name": "MANCANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042022",
+    "name": "MATANG PUPANJI AB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042023",
+    "name": "MEUNASAH ASAN AB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042024",
+    "name": "MATANG TEUNGOH AB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042025",
+    "name": "PANTE",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042026",
+    "name": "RAMBOT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042027",
+    "name": "MEUNASAH ALUE DRIEN LB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042028",
+    "name": "ALUE MUDEM",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042029",
+    "name": "MEUNASAH GEULINGGANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042030",
+    "name": "MEUNASAH ASAN LB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042031",
+    "name": "BERINGIN LB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042032",
+    "name": "MEUNASAH TEUNGOH LB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042033",
+    "name": "MEUNASAH RAYEUK LB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042034",
+    "name": "MEUNASAH ULEE BARAT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042035",
+    "name": "MEUNASAH RANTO",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042036",
+    "name": "MEUNASAH TUTONG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042037",
+    "name": "MEUNASAH NGA LB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042038",
+    "name": "KEUTAPANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042039",
+    "name": "MATANG MUNJEE",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042040",
+    "name": "PULO DULANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042041",
+    "name": "DAYAH LB",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042042",
+    "name": "MEUNASAH GEUMATA",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042043",
+    "name": "MEUNASAH MEUREUBO",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042044",
+    "name": "MEUNASAH DAYAH LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042045",
+    "name": "ARONGAN LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042046",
+    "name": "MEUNASAH TUHA",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042047",
+    "name": "MEUNASAH KRUENG LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042048",
+    "name": "BABAH GEUDEUBANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042049",
+    "name": "GRONG-GRONG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042050",
+    "name": "ALUE ITAM REUDEUP",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042051",
+    "name": "TEUPIN KEUBEU",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042052",
+    "name": "MEUNASAH NGA LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042053",
+    "name": "MEUNASAH MEURIA",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042054",
+    "name": "KUMBANG LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042055",
+    "name": "SEUNEUBOK DALAM",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042056",
+    "name": "ALUE EUMPOK",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042057",
+    "name": "MEUNASAH JOK",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042058",
+    "name": "MANYANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042059",
+    "name": "LHOK KAREUNG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042060",
+    "name": "COT ASAN",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042061",
+    "name": "ALUE ABEE",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042062",
+    "name": "BULOH LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042063",
+    "name": "GEULUMPANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042064",
+    "name": "MEUNASAH TEUNGOH LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042065",
+    "name": "MATA U",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042066",
+    "name": "MEUCAT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042067",
+    "name": "BUKET MEE LT",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042068",
+    "name": "ULEE TANOH",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042069",
+    "name": "BUKET KRUENG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042070",
+    "name": "ULEE GUNONG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042071",
+    "name": "LHOK SEUNTANG",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042072",
+    "name": "ALUE ITAM BAROH",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042073",
+    "name": "MATA IE",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042074",
+    "name": "RAWA",
+    "districtId": "110804"
+  },
+  {
+    "id": "1108042075",
+    "name": "BUKET HAGU",
+    "districtId": "110804"
+  }
+]

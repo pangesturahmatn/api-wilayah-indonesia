@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1209312001",
+    "name": "AIR TELUK KIRI",
+    "districtId": "120931"
+  },
+  {
+    "id": "1209312002",
+    "name": "TELUK DALAM",
+    "districtId": "120931"
+  },
+  {
+    "id": "1209312003",
+    "name": "PERKEBUNAN TELUK DALAM",
+    "districtId": "120931"
+  },
+  {
+    "id": "1209312004",
+    "name": "PULAU MARIA",
+    "districtId": "120931"
+  },
+  {
+    "id": "1209312005",
+    "name": "PULAU TANJUNG",
+    "districtId": "120931"
+  },
+  {
+    "id": "1209312006",
+    "name": "MEKAR TANJUNG",
+    "districtId": "120931"
+  }
+]

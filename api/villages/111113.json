@@ -1,0 +1,117 @@
+[
+  {
+    "id": "1111132001",
+    "name": "BANDAR BIREUEN",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132002",
+    "name": "BIREUEN MEUNASAH REULET",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132003",
+    "name": "BIREUEN MEUNASAH BLANG",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132004",
+    "name": "BIREUEN MEUNASAH CAPA",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132005",
+    "name": "BIREUEN MEUNASAH DAYAH",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132006",
+    "name": "BIREUEN MEUNASAH TGK DIGADONG",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132007",
+    "name": "GEUDONG-GEUDONG",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132008",
+    "name": "PULO ARA GEUDONG TEUNGOH",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132009",
+    "name": "GEUDONG ALUE",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132010",
+    "name": "PULO KITON",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132011",
+    "name": "LHOK AWE TEUNGOH",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132012",
+    "name": "GEULANGGANG TEUNGOH",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132013",
+    "name": "COT GAPU",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132014",
+    "name": "GEULANGGANG KULAM",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132015",
+    "name": "GEULANGGANG GAMPONG",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132016",
+    "name": "BLANG TINGKEUM",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132017",
+    "name": "BUKET TEUKUEH",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132018",
+    "name": "BLANG REULING",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132019",
+    "name": "COT JRAT",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132020",
+    "name": "COT PEUTEK",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132021",
+    "name": "UTEUN REUTOH",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132022",
+    "name": "GEULANGGANG BARO",
+    "districtId": "111113"
+  },
+  {
+    "id": "1111132023",
+    "name": "GAMPONG BARO",
+    "districtId": "111113"
+  }
+]

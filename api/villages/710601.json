@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7106012001",
+    "name": "MAKALISUNG",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012002",
+    "name": "WALEO",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012003",
+    "name": "LILANG",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012004",
+    "name": "LANSOT",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012005",
+    "name": "KEMA III",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012006",
+    "name": "KEMA II",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012007",
+    "name": "KEMA I",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012008",
+    "name": "TONTALETE",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012009",
+    "name": "TONTAALETE ROK-ROK",
+    "districtId": "710601"
+  },
+  {
+    "id": "7106012010",
+    "name": "WALEO DUA",
+    "districtId": "710601"
+  }
+]

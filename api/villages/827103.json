@@ -1,0 +1,72 @@
+[
+  {
+    "id": "8271031007",
+    "name": "SOA",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031008",
+    "name": "SOA SIO",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031009",
+    "name": "KASTURIAN",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031010",
+    "name": "SALERO",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031011",
+    "name": "TOBOLEU",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031012",
+    "name": "SANGAJI",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031013",
+    "name": "DUFA-DUFA",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031014",
+    "name": "TAFURE",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031015",
+    "name": "TABAM",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031016",
+    "name": "SANGO",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031017",
+    "name": "TARAU",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031019",
+    "name": "SANGAJI UTARA",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031020",
+    "name": "AKEHUDA",
+    "districtId": "827103"
+  },
+  {
+    "id": "8271031021",
+    "name": "TUBO",
+    "districtId": "827103"
+  }
+]

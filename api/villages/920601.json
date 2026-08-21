@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9206011001",
+    "name": "BINTUNI TIMUR",
+    "districtId": "920601"
+  },
+  {
+    "id": "9206011002",
+    "name": "BINTUNI BARAT",
+    "districtId": "920601"
+  },
+  {
+    "id": "9206012004",
+    "name": "TUASAI",
+    "districtId": "920601"
+  },
+  {
+    "id": "9206012005",
+    "name": "ARGOSIGEMERAI",
+    "districtId": "920601"
+  },
+  {
+    "id": "9206012009",
+    "name": "BEIMES",
+    "districtId": "920601"
+  },
+  {
+    "id": "9206012010",
+    "name": "IGURIJI",
+    "districtId": "920601"
+  },
+  {
+    "id": "9206012022",
+    "name": "MASINA",
+    "districtId": "920601"
+  },
+  {
+    "id": "9206012026",
+    "name": "WESIRI",
+    "districtId": "920601"
+  }
+]

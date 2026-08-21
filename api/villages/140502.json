@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1405021007",
+    "name": "PANGKALAN KERINCI BARAT",
+    "districtId": "140502"
+  },
+  {
+    "id": "1405021008",
+    "name": "PANGKALAN KERINCI KOTA",
+    "districtId": "140502"
+  },
+  {
+    "id": "1405021009",
+    "name": "PANGKALAN KERINCI TIMUR",
+    "districtId": "140502"
+  },
+  {
+    "id": "1405022001",
+    "name": "MEKAR JAYA",
+    "districtId": "140502"
+  },
+  {
+    "id": "1405022002",
+    "name": "KUALA TERUSAN",
+    "districtId": "140502"
+  },
+  {
+    "id": "1405022003",
+    "name": "MAKMUR",
+    "districtId": "140502"
+  },
+  {
+    "id": "1405022005",
+    "name": "RANTAU BARU",
+    "districtId": "140502"
+  }
+]

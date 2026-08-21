@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3310072001",
+    "name": "GONDANG",
+    "districtId": "331007"
+  },
+  {
+    "id": "3310072002",
+    "name": "BASIN",
+    "districtId": "331007"
+  },
+  {
+    "id": "3310072003",
+    "name": "PLUNENG",
+    "districtId": "331007"
+  },
+  {
+    "id": "3310072004",
+    "name": "NGRUNDUL",
+    "districtId": "331007"
+  },
+  {
+    "id": "3310072005",
+    "name": "MALANGJIWAN",
+    "districtId": "331007"
+  },
+  {
+    "id": "3310072006",
+    "name": "KARANGDUREN",
+    "districtId": "331007"
+  },
+  {
+    "id": "3310072007",
+    "name": "MENDEN",
+    "districtId": "331007"
+  }
+]

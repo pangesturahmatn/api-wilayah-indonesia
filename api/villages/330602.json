@@ -1,0 +1,287 @@
+[
+  {
+    "id": "3306022001",
+    "name": "NGENTAK",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022002",
+    "name": "GIRIREJO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022003",
+    "name": "WERO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022004",
+    "name": "PAGAK",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022005",
+    "name": "MALANG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022006",
+    "name": "DEPOKREJO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022007",
+    "name": "KEBURUHAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022008",
+    "name": "AWU-AWU",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022009",
+    "name": "KUMPULSARI",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022010",
+    "name": "KESIDAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022011",
+    "name": "WONOROTO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022012",
+    "name": "PEJAGRAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022013",
+    "name": "WONOSARI",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022014",
+    "name": "WONOSRI",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022015",
+    "name": "JERUKEN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022016",
+    "name": "TANJUNGREJO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022017",
+    "name": "KALITANJUNG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022018",
+    "name": "KUWUKAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022019",
+    "name": "KEDONDONG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022020",
+    "name": "RASUKAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022021",
+    "name": "LABAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022022",
+    "name": "WASIAT",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022023",
+    "name": "TUNJUNGAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022024",
+    "name": "RINGGIT",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022025",
+    "name": "KALIWUNGUKIDUL",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022026",
+    "name": "KALIWUNGULOR",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022027",
+    "name": "COKROYASAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022028",
+    "name": "BOJONG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022029",
+    "name": "KARANGTALUN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022030",
+    "name": "SUSUK",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022031",
+    "name": "KLANDARAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022032",
+    "name": "BRIYAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022033",
+    "name": "NGOMBOL",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022034",
+    "name": "JOSO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022035",
+    "name": "CANDI",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022036",
+    "name": "PULUTAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022037",
+    "name": "WALIKORO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022038",
+    "name": "SRUWOH",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022039",
+    "name": "WONOBOYO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022040",
+    "name": "KEMBANGKUNING",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022041",
+    "name": "JOMBANG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022042",
+    "name": "MENDIRO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022043",
+    "name": "WUNUT",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022044",
+    "name": "SUMBERREJO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022045",
+    "name": "WINGKOSIGROMULYO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022046",
+    "name": "WINGKOHARJO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022047",
+    "name": "SINGKILKULON",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022048",
+    "name": "SINGKILWETAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022049",
+    "name": "TUMENGGUNGAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022050",
+    "name": "CURUG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022051",
+    "name": "WINGKOSANGGRAHAN",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022052",
+    "name": "WINGKOMULYO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022053",
+    "name": "WINGKOTINUMPUK",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022054",
+    "name": "PIYONO",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022055",
+    "name": "TANJUNG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022056",
+    "name": "SECANG",
+    "districtId": "330602"
+  },
+  {
+    "id": "3306022057",
+    "name": "SEBOROPASAR",
+    "districtId": "330602"
+  }
+]

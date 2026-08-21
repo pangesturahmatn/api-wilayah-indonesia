@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9408032001",
+    "name": "KOPAI I",
+    "districtId": "940803"
+  },
+  {
+    "id": "9408032002",
+    "name": "KOPAI II",
+    "districtId": "940803"
+  },
+  {
+    "id": "9408032003",
+    "name": "WOGE",
+    "districtId": "940803"
+  },
+  {
+    "id": "9408032004",
+    "name": "YEWADIDE",
+    "districtId": "940803"
+  },
+  {
+    "id": "9408032005",
+    "name": "MUDETADI",
+    "districtId": "940803"
+  },
+  {
+    "id": "9408032006",
+    "name": "DIITA",
+    "districtId": "940803"
+  }
+]

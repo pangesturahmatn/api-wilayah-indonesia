@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3211192001",
+    "name": "GANEAS",
+    "districtId": "321119"
+  },
+  {
+    "id": "3211192002",
+    "name": "DAYEUHLUHUR",
+    "districtId": "321119"
+  },
+  {
+    "id": "3211192003",
+    "name": "CIKONENG",
+    "districtId": "321119"
+  },
+  {
+    "id": "3211192004",
+    "name": "SUKALUYU",
+    "districtId": "321119"
+  },
+  {
+    "id": "3211192005",
+    "name": "SUKAWENING",
+    "districtId": "321119"
+  },
+  {
+    "id": "3211192006",
+    "name": "TANJUNGHURIP",
+    "districtId": "321119"
+  },
+  {
+    "id": "3211192007",
+    "name": "CIKONDANG",
+    "districtId": "321119"
+  },
+  {
+    "id": "3211192008",
+    "name": "CIKONENG KULON",
+    "districtId": "321119"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1703012001",
+    "name": "BANJAR SARI",
+    "districtId": "170301"
+  },
+  {
+    "id": "1703012002",
+    "name": "MEOK",
+    "districtId": "170301"
+  },
+  {
+    "id": "1703012003",
+    "name": "MALAKONI",
+    "districtId": "170301"
+  },
+  {
+    "id": "1703012004",
+    "name": "KAANA",
+    "districtId": "170301"
+  },
+  {
+    "id": "1703012005",
+    "name": "KAHYAPU",
+    "districtId": "170301"
+  },
+  {
+    "id": "1703012006",
+    "name": "APOHO",
+    "districtId": "170301"
+  }
+]

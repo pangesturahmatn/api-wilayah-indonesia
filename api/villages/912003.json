@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9120032001",
+    "name": "FONA",
+    "districtId": "912003"
+  },
+  {
+    "id": "9120032002",
+    "name": "TAYAI",
+    "districtId": "912003"
+  },
+  {
+    "id": "9120032003",
+    "name": "BARERI",
+    "districtId": "912003"
+  },
+  {
+    "id": "9120032004",
+    "name": "SIKARI",
+    "districtId": "912003"
+  },
+  {
+    "id": "9120032006",
+    "name": "KAI",
+    "districtId": "912003"
+  },
+  {
+    "id": "9120032007",
+    "name": "HAYA",
+    "districtId": "912003"
+  }
+]

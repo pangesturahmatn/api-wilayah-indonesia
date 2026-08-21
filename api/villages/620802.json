@@ -1,0 +1,27 @@
+[
+  {
+    "id": "6208021001",
+    "name": "KUALA JELAI",
+    "districtId": "620802"
+  },
+  {
+    "id": "6208022002",
+    "name": "PULAU NIBUNG",
+    "districtId": "620802"
+  },
+  {
+    "id": "6208022003",
+    "name": "SUNGAI BARU",
+    "districtId": "620802"
+  },
+  {
+    "id": "6208022004",
+    "name": "SUNGAI BUNDUNG",
+    "districtId": "620802"
+  },
+  {
+    "id": "6208022005",
+    "name": "SUNGAI RAJA",
+    "districtId": "620802"
+  }
+]

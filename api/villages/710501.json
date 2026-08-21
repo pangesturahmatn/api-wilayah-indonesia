@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7105012001",
+    "name": "SINISIR",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012002",
+    "name": "KAKENTURAN",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012003",
+    "name": "PALELON",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012004",
+    "name": "PINASUNGKULAN",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012005",
+    "name": "WULURMAATUS",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012006",
+    "name": "MAKAARUYEN",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012007",
+    "name": "LINELEAN",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012008",
+    "name": "MOKOBANG",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012009",
+    "name": "KAKENTURAN BARAT",
+    "districtId": "710501"
+  },
+  {
+    "id": "7105012010",
+    "name": "PINASUNGKULAN UTARA",
+    "districtId": "710501"
+  }
+]

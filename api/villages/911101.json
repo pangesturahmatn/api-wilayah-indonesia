@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9111012001",
+    "name": "BANDA",
+    "districtId": "911101"
+  },
+  {
+    "id": "9111012002",
+    "name": "PUND",
+    "districtId": "911101"
+  },
+  {
+    "id": "9111012003",
+    "name": "KALIFAM",
+    "districtId": "911101"
+  },
+  {
+    "id": "9111012004",
+    "name": "YUWAINDA",
+    "districtId": "911101"
+  },
+  {
+    "id": "9111012005",
+    "name": "KALIMALA",
+    "districtId": "911101"
+  },
+  {
+    "id": "9111012006",
+    "name": "AMPAS",
+    "districtId": "911101"
+  },
+  {
+    "id": "9111012007",
+    "name": "BOMPAI",
+    "districtId": "911101"
+  },
+  {
+    "id": "9111012008",
+    "name": "SACK",
+    "districtId": "911101"
+  }
+]

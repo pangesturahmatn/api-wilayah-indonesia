@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5301242001",
+    "name": "OELTUAH",
+    "districtId": "530124"
+  },
+  {
+    "id": "5301242002",
+    "name": "BAUMATA",
+    "districtId": "530124"
+  },
+  {
+    "id": "5301242003",
+    "name": "KUAKLALO",
+    "districtId": "530124"
+  },
+  {
+    "id": "5301242004",
+    "name": "OELETSALA",
+    "districtId": "530124"
+  },
+  {
+    "id": "5301242005",
+    "name": "BOKONG",
+    "districtId": "530124"
+  },
+  {
+    "id": "5301242006",
+    "name": "BAUMATA UTARA",
+    "districtId": "530124"
+  },
+  {
+    "id": "5301242007",
+    "name": "BAUMATA TIMUR",
+    "districtId": "530124"
+  },
+  {
+    "id": "5301242008",
+    "name": "BAUMATA BARAT",
+    "districtId": "530124"
+  }
+]

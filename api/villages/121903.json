@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1219031001",
+    "name": "INDRAPURA",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219031019",
+    "name": "INDRASAKTI",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032002",
+    "name": "LIMAU SUNDAI",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032003",
+    "name": "PEMATANG PANJANG",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032004",
+    "name": "SUKARAJA",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032005",
+    "name": "TANAH TINGGI",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032006",
+    "name": "TANJUNGMUDA",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032007",
+    "name": "TANAH MERAH",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032008",
+    "name": "ARAS",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032009",
+    "name": "PASAR LAPAN",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032010",
+    "name": "SIPARE-PARE",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032011",
+    "name": "TANJUNGKUBAH",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032012",
+    "name": "TANJUNGHARAPAN",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032013",
+    "name": "SUKA RAMAI",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032014",
+    "name": "TANAH RENDAH",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032015",
+    "name": "TANJUNGMULYA",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032016",
+    "name": "TITI PAYUNG",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032017",
+    "name": "PERKOTAAN",
+    "districtId": "121903"
+  },
+  {
+    "id": "1219032018",
+    "name": "KAMPUNG KELAPA",
+    "districtId": "121903"
+  }
+]

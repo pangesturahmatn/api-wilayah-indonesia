@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6309102001",
+    "name": "BILAS",
+    "districtId": "630910"
+  },
+  {
+    "id": "6309102002",
+    "name": "KAONG",
+    "districtId": "630910"
+  },
+  {
+    "id": "6309102003",
+    "name": "PANGELAK",
+    "districtId": "630910"
+  },
+  {
+    "id": "6309102004",
+    "name": "KINARUM",
+    "districtId": "630910"
+  },
+  {
+    "id": "6309102005",
+    "name": "MASINGAI II",
+    "districtId": "630910"
+  },
+  {
+    "id": "6309102006",
+    "name": "MASINGAI I",
+    "districtId": "630910"
+  }
+]

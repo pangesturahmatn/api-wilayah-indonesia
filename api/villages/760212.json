@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7602121001",
+    "name": "SIMBORO",
+    "districtId": "760212"
+  },
+  {
+    "id": "7602121002",
+    "name": "RANGAS",
+    "districtId": "760212"
+  },
+  {
+    "id": "7602122003",
+    "name": "BOTTENG",
+    "districtId": "760212"
+  },
+  {
+    "id": "7602122004",
+    "name": "SALETTO",
+    "districtId": "760212"
+  },
+  {
+    "id": "7602122005",
+    "name": "SUMARE",
+    "districtId": "760212"
+  },
+  {
+    "id": "7602122007",
+    "name": "BOTTENG UTARA",
+    "districtId": "760212"
+  },
+  {
+    "id": "7602122008",
+    "name": "TAPANDULLU",
+    "districtId": "760212"
+  }
+]

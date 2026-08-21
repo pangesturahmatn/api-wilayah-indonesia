@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5302022001",
+    "name": "BILOTO",
+    "districtId": "530202"
+  },
+  {
+    "id": "5302022003",
+    "name": "KESETNANA",
+    "districtId": "530202"
+  },
+  {
+    "id": "5302022006",
+    "name": "TUASENE",
+    "districtId": "530202"
+  },
+  {
+    "id": "5302022008",
+    "name": "OINLASI",
+    "districtId": "530202"
+  },
+  {
+    "id": "5302022010",
+    "name": "BISENE",
+    "districtId": "530202"
+  },
+  {
+    "id": "5302022012",
+    "name": "NOINBILA",
+    "districtId": "530202"
+  },
+  {
+    "id": "5302022013",
+    "name": "BIKEKNENO",
+    "districtId": "530202"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1610112001",
+    "name": "KOTADARO I",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112002",
+    "name": "KETAPANG I",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112003",
+    "name": "RANTAU PANJANG ILIR",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112004",
+    "name": "JAGARAJA",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112005",
+    "name": "JAGALANO",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112006",
+    "name": "SEJANGKO I",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112007",
+    "name": "KOTA DARO II",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112008",
+    "name": "SUNGAI ROTAN",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112009",
+    "name": "RANTAU PANJANG ULU",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112010",
+    "name": "KETAPANG II",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112011",
+    "name": "SEJANGKO II",
+    "districtId": "161011"
+  },
+  {
+    "id": "1610112012",
+    "name": "ARISAN DERAS",
+    "districtId": "161011"
+  }
+]

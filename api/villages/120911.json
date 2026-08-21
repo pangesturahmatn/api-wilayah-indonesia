@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1209112008",
+    "name": "SEI KEPAYANG TENGAH",
+    "districtId": "120911"
+  },
+  {
+    "id": "1209112010",
+    "name": "SEI KEPAYANG KANAN",
+    "districtId": "120911"
+  },
+  {
+    "id": "1209112011",
+    "name": "SEI PAHAM",
+    "districtId": "120911"
+  },
+  {
+    "id": "1209112014",
+    "name": "PERTAHANAN",
+    "districtId": "120911"
+  },
+  {
+    "id": "1209112015",
+    "name": "PERBANGUNAN",
+    "districtId": "120911"
+  },
+  {
+    "id": "1209112016",
+    "name": "BANGUN BARU",
+    "districtId": "120911"
+  }
+]

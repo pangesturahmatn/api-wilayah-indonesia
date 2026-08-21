@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8103022001",
+    "name": "ADAUT",
+    "districtId": "810302"
+  },
+  {
+    "id": "8103022002",
+    "name": "NAMTABUNG",
+    "districtId": "810302"
+  },
+  {
+    "id": "8103022003",
+    "name": "KANDAR",
+    "districtId": "810302"
+  },
+  {
+    "id": "8103022004",
+    "name": "LINGAT",
+    "districtId": "810302"
+  },
+  {
+    "id": "8103022005",
+    "name": "FURSUY",
+    "districtId": "810302"
+  },
+  {
+    "id": "8103022006",
+    "name": "WERAIN",
+    "districtId": "810302"
+  },
+  {
+    "id": "8103022007",
+    "name": "ELIASA",
+    "districtId": "810302"
+  }
+]

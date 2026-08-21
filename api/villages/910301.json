@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9103011001",
+    "name": "SENTANI KOTA",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103011002",
+    "name": "DOBONSOLO",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103011003",
+    "name": "HINEKOMBE",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103012004",
+    "name": "SEREH",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103012005",
+    "name": "YOBEH",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103012006",
+    "name": "ILFELE",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103012011",
+    "name": "HOBONG",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103012017",
+    "name": "YAHIM",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103013007",
+    "name": "DESA ADAT YOBOI",
+    "districtId": "910301"
+  },
+  {
+    "id": "9103013010",
+    "name": "DESA ADAT HEAISEAI YOMO HEAI",
+    "districtId": "910301"
+  }
+]

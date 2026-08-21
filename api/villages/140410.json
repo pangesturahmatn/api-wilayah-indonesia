@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1404101001",
+    "name": "KUALA ENOK",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102002",
+    "name": "SELATNAMA",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102003",
+    "name": "SUNGAINYIUR",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102004",
+    "name": "TANJUNGBARU",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102005",
+    "name": "TEKULAI HILIR",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102006",
+    "name": "TEKULAI HULU",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102007",
+    "name": "TEKULAI BUGIS",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102008",
+    "name": "TANJUNGPASIR",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102009",
+    "name": "TANAH MERAH",
+    "districtId": "140410"
+  },
+  {
+    "id": "1404102010",
+    "name": "SUNGAILAUT",
+    "districtId": "140410"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7314081001",
+    "name": "EMPAGAE",
+    "districtId": "731408"
+  },
+  {
+    "id": "7314081002",
+    "name": "SIDENRENG",
+    "districtId": "731408"
+  },
+  {
+    "id": "7314081003",
+    "name": "KANYUARA",
+    "districtId": "731408"
+  },
+  {
+    "id": "7314082004",
+    "name": "MOJONG",
+    "districtId": "731408"
+  },
+  {
+    "id": "7314082005",
+    "name": "DAMAI",
+    "districtId": "731408"
+  },
+  {
+    "id": "7314082006",
+    "name": "TALUMAE",
+    "districtId": "731408"
+  },
+  {
+    "id": "7314082007",
+    "name": "AKA-AKAE",
+    "districtId": "731408"
+  },
+  {
+    "id": "7314082008",
+    "name": "TALAWE",
+    "districtId": "731408"
+  }
+]

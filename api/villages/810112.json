@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8101122001",
+    "name": "BOOI",
+    "districtId": "810112"
+  },
+  {
+    "id": "8101122002",
+    "name": "PAPERU",
+    "districtId": "810112"
+  },
+  {
+    "id": "8101122003",
+    "name": "TIOUW",
+    "districtId": "810112"
+  },
+  {
+    "id": "8101122004",
+    "name": "HARIA",
+    "districtId": "810112"
+  },
+  {
+    "id": "8101122005",
+    "name": "PORTO",
+    "districtId": "810112"
+  },
+  {
+    "id": "8101122006",
+    "name": "KULUR",
+    "districtId": "810112"
+  },
+  {
+    "id": "8101122012",
+    "name": "SAPARUA",
+    "districtId": "810112"
+  }
+]

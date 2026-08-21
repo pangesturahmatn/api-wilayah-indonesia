@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1116112001",
+    "name": "TEBING TINGGI",
+    "districtId": "111611"
+  },
+  {
+    "id": "1116112002",
+    "name": "RIMBA SAWANG",
+    "districtId": "111611"
+  },
+  {
+    "id": "1116112003",
+    "name": "TENGGULUN",
+    "districtId": "111611"
+  },
+  {
+    "id": "1116112004",
+    "name": "SELAMAT",
+    "districtId": "111611"
+  },
+  {
+    "id": "1116112005",
+    "name": "SIMPANG KIRI",
+    "districtId": "111611"
+  },
+  {
+    "id": "1116112006",
+    "name": "SUMBER MAKMUR",
+    "districtId": "111611"
+  }
+]

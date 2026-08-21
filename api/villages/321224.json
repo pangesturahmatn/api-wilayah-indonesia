@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3212242001",
+    "name": "BOGOR",
+    "districtId": "321224"
+  },
+  {
+    "id": "3212242002",
+    "name": "SUKRA",
+    "districtId": "321224"
+  },
+  {
+    "id": "3212242003",
+    "name": "UJUNGGEBANG",
+    "districtId": "321224"
+  },
+  {
+    "id": "3212242004",
+    "name": "TEGALTAMAN",
+    "districtId": "321224"
+  },
+  {
+    "id": "3212242005",
+    "name": "SUKRA WETAN",
+    "districtId": "321224"
+  },
+  {
+    "id": "3212242006",
+    "name": "SUMURADEM",
+    "districtId": "321224"
+  },
+  {
+    "id": "3212242007",
+    "name": "SUMURADEM TIMUR",
+    "districtId": "321224"
+  },
+  {
+    "id": "3212242017",
+    "name": "KARANGLAYUNG",
+    "districtId": "321224"
+  }
+]

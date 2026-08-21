@@ -1,0 +1,42 @@
+[
+  {
+    "id": "127201",
+    "name": "SIANTAR TIMUR",
+    "regencyId": "1272"
+  },
+  {
+    "id": "127202",
+    "name": "SIANTAR BARAT",
+    "regencyId": "1272"
+  },
+  {
+    "id": "127203",
+    "name": "SIANTAR UTARA",
+    "regencyId": "1272"
+  },
+  {
+    "id": "127204",
+    "name": "SIANTAR SELATAN",
+    "regencyId": "1272"
+  },
+  {
+    "id": "127205",
+    "name": "SIANTAR MARIHAT",
+    "regencyId": "1272"
+  },
+  {
+    "id": "127206",
+    "name": "SIANTAR MARTOBA",
+    "regencyId": "1272"
+  },
+  {
+    "id": "127207",
+    "name": "SIANTAR SITALASARI",
+    "regencyId": "1272"
+  },
+  {
+    "id": "127208",
+    "name": "SIANTAR MARIMBUN",
+    "regencyId": "1272"
+  }
+]

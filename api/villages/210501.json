@@ -1,0 +1,37 @@
+[
+  {
+    "id": "2105011001",
+    "name": "TEREMPA",
+    "districtId": "210501"
+  },
+  {
+    "id": "2105012002",
+    "name": "TEREMPA BARAT",
+    "districtId": "210501"
+  },
+  {
+    "id": "2105012003",
+    "name": "TAREMPA SELATAN",
+    "districtId": "210501"
+  },
+  {
+    "id": "2105012004",
+    "name": "TAREMPA TIMUR",
+    "districtId": "210501"
+  },
+  {
+    "id": "2105012005",
+    "name": "PESISIR TIMUR",
+    "districtId": "210501"
+  },
+  {
+    "id": "2105012006",
+    "name": "SRI TANJUNG",
+    "districtId": "210501"
+  },
+  {
+    "id": "2105012007",
+    "name": "TAREMPA BARAT DAYA",
+    "districtId": "210501"
+  }
+]

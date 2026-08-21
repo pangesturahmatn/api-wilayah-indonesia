@@ -1,0 +1,87 @@
+[
+  {
+    "id": "5206062001",
+    "name": "SARI",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062002",
+    "name": "BOKE",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062003",
+    "name": "JIA",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062004",
+    "name": "BUGIS",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062005",
+    "name": "NARU",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062006",
+    "name": "RASABOU",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062007",
+    "name": "SANGIA",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062009",
+    "name": "RAI OI",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062010",
+    "name": "PARANGINA",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062011",
+    "name": "KOWO",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062012",
+    "name": "BUNCU",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062013",
+    "name": "POJA",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062014",
+    "name": "BAJO PULAU",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062015",
+    "name": "NARU BARAT",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062016",
+    "name": "TANAH PUTIH",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062017",
+    "name": "LAMERE",
+    "districtId": "520606"
+  },
+  {
+    "id": "5206062018",
+    "name": "OI MACI",
+    "districtId": "520606"
+  }
+]

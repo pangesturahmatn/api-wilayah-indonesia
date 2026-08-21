@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1405081011",
+    "name": "PANGKALAN BUNUT",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082001",
+    "name": "PETANI",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082002",
+    "name": "MERBAU",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082003",
+    "name": "SUNGAI BULUH",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082008",
+    "name": "LUBUK MAS",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082009",
+    "name": "BALAM MERAH",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082010",
+    "name": "BAGAN LAGUH",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082013",
+    "name": "LUBUK MANDIAN GAJAH",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082017",
+    "name": "KERIUNG",
+    "districtId": "140508"
+  },
+  {
+    "id": "1405082018",
+    "name": "SIALANG KAYU BATU",
+    "districtId": "140508"
+  }
+]

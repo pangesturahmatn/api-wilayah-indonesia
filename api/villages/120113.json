@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1201131003",
+    "name": "NAULI",
+    "districtId": "120113"
+  },
+  {
+    "id": "1201132001",
+    "name": "BONANDOLOK",
+    "districtId": "120113"
+  },
+  {
+    "id": "1201132002",
+    "name": "RAMPA",
+    "districtId": "120113"
+  },
+  {
+    "id": "1201132004",
+    "name": "MARDAME",
+    "districtId": "120113"
+  },
+  {
+    "id": "1201132005",
+    "name": "NAGA TIMBUL",
+    "districtId": "120113"
+  },
+  {
+    "id": "1201132006",
+    "name": "SIMANINGGIR",
+    "districtId": "120113"
+  }
+]

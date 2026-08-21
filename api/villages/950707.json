@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9507072001",
+    "name": "TIMA",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072002",
+    "name": "BALIME",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072003",
+    "name": "BALINGGA",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072004",
+    "name": "GUME",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072005",
+    "name": "TIMONIKIME",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072006",
+    "name": "BINOLANGGEN",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072007",
+    "name": "DEWAKA",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072008",
+    "name": "YIALO",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072009",
+    "name": "TOWEWAK",
+    "districtId": "950707"
+  },
+  {
+    "id": "9507072010",
+    "name": "YUMANERI",
+    "districtId": "950707"
+  }
+]

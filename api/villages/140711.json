@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1407111001",
+    "name": "SIMPANG KANAN",
+    "districtId": "140711"
+  },
+  {
+    "id": "1407112002",
+    "name": "KOTA PARIT",
+    "districtId": "140711"
+  },
+  {
+    "id": "1407112003",
+    "name": "BAGAN NIBUNG",
+    "districtId": "140711"
+  },
+  {
+    "id": "1407112004",
+    "name": "BUKIT DAMAR",
+    "districtId": "140711"
+  },
+  {
+    "id": "1407112005",
+    "name": "BUKIT MAS",
+    "districtId": "140711"
+  },
+  {
+    "id": "1407112006",
+    "name": "BUKIT SELAMAT",
+    "districtId": "140711"
+  }
+]

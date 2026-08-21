@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3209232001",
+    "name": "SERANG",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232002",
+    "name": "KLANGENAN",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232003",
+    "name": "DANAWINANGUN",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232007",
+    "name": "PEKANTINGAN",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232008",
+    "name": "JEMARAS KIDUL",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232009",
+    "name": "JEMARAS LOR",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232010",
+    "name": "SLANGIT",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232011",
+    "name": "KREYO",
+    "districtId": "320923"
+  },
+  {
+    "id": "3209232012",
+    "name": "BANGODUA",
+    "districtId": "320923"
+  }
+]

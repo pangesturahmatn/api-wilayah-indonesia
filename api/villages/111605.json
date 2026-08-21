@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1116052001",
+    "name": "KOTA KUALASIMPANG",
+    "districtId": "111605"
+  },
+  {
+    "id": "1116052002",
+    "name": "PERDAMAIAN",
+    "districtId": "111605"
+  },
+  {
+    "id": "1116052003",
+    "name": "SRIWIJAYA",
+    "districtId": "111605"
+  },
+  {
+    "id": "1116052004",
+    "name": "BUKIT TEMPURUNG",
+    "districtId": "111605"
+  },
+  {
+    "id": "1116052005",
+    "name": "KOTA LINTANG",
+    "districtId": "111605"
+  }
+]

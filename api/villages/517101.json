@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5171011001",
+    "name": "SERANGAN",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171011002",
+    "name": "PEDUNGAN",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171011003",
+    "name": "SESETAN",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171011004",
+    "name": "PANJER",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171011005",
+    "name": "RENON",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171011006",
+    "name": "SANUR",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171012007",
+    "name": "SIDAKARYA",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171012008",
+    "name": "PEMOGAN",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171012009",
+    "name": "SANUR KAJA",
+    "districtId": "517101"
+  },
+  {
+    "id": "5171012010",
+    "name": "SANUR KAUH",
+    "districtId": "517101"
+  }
+]

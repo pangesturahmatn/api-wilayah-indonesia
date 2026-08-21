@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1402041007",
+    "name": "AIR MOLEK I",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402041020",
+    "name": "KEMBANG HARUM",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402041031",
+    "name": "TANJUNG GADING",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402041032",
+    "name": "SEKAR MAWAR",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402041033",
+    "name": "TANAH MERAH",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042006",
+    "name": "PETALONGAN",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042008",
+    "name": "AIR MOLEK II",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042009",
+    "name": "PASIR KERANJI",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042016",
+    "name": "JATI REJO",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042017",
+    "name": "BATU GAJAH",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042018",
+    "name": "CANDI REJO",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042019",
+    "name": "LEMBAH DUSUN GADING",
+    "districtId": "140204"
+  },
+  {
+    "id": "1402042030",
+    "name": "SERUMPUN JAYA",
+    "districtId": "140204"
+  }
+]

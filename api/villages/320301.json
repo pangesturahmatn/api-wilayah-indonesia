@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3203011006",
+    "name": "PAMOYANAN",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203011007",
+    "name": "SAWAHGEDE",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203011008",
+    "name": "BOJONGHERANG",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203011009",
+    "name": "SAYANG",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203011010",
+    "name": "SOLOKPANDAN",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203011011",
+    "name": "MUKA",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203012001",
+    "name": "BABAKANKARET",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203012002",
+    "name": "NAGRAK",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203012003",
+    "name": "SUKAMAJU",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203012004",
+    "name": "MEKARSARI",
+    "districtId": "320301"
+  },
+  {
+    "id": "3203012005",
+    "name": "LIMBANGANSARI",
+    "districtId": "320301"
+  }
+]

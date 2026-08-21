@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3215062001",
+    "name": "RENGASDENGKLOK SELATAN",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062002",
+    "name": "RENGASDENGKLOK UTARA",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062003",
+    "name": "KERTASARI",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062004",
+    "name": "DEWISARI",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062005",
+    "name": "AMANSARI",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062006",
+    "name": "KARYASARI",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062007",
+    "name": "DUKUHKARYA",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062008",
+    "name": "KALANGSARI",
+    "districtId": "321506"
+  },
+  {
+    "id": "3215062009",
+    "name": "KALANGSURYA",
+    "districtId": "321506"
+  }
+]

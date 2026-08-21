@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9503222001",
+    "name": "NIPSAN",
+    "districtId": "950322"
+  },
+  {
+    "id": "9503222002",
+    "name": "TAPLA",
+    "districtId": "950322"
+  },
+  {
+    "id": "9503222003",
+    "name": "WALMAK",
+    "districtId": "950322"
+  },
+  {
+    "id": "9503222004",
+    "name": "SERENGON",
+    "districtId": "950322"
+  },
+  {
+    "id": "9503222005",
+    "name": "IKMU",
+    "districtId": "950322"
+  },
+  {
+    "id": "9503222006",
+    "name": "BIU",
+    "districtId": "950322"
+  },
+  {
+    "id": "9503222007",
+    "name": "ILUKDAMON",
+    "districtId": "950322"
+  },
+  {
+    "id": "9503222008",
+    "name": "YALMUN",
+    "districtId": "950322"
+  }
+]

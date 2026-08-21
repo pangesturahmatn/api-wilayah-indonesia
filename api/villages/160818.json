@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1608182001",
+    "name": "TUGU MULYO",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182002",
+    "name": "BANGSA NEGARA",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182003",
+    "name": "TUGU HARUM",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182004",
+    "name": "TULUS AYU",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182005",
+    "name": "YOSOWINANGUN",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182006",
+    "name": "KARANG BINANGUN",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182007",
+    "name": "JATI MULYO I",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182008",
+    "name": "PANDAN SARI I",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182009",
+    "name": "PELITA JAYA",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182010",
+    "name": "MEKAR JAYA",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182011",
+    "name": "LUBUK HARJO",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182012",
+    "name": "TANAH MERAH",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182013",
+    "name": "RANTAU JAYA",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182014",
+    "name": "TEBING SARI MULYA",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182015",
+    "name": "MARGA CINTA",
+    "districtId": "160818"
+  },
+  {
+    "id": "1608182016",
+    "name": "KARANG BINANGUN II",
+    "districtId": "160818"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "510101",
+    "name": "NEGARA",
+    "regencyId": "5101"
+  },
+  {
+    "id": "510102",
+    "name": "MENDOYO",
+    "regencyId": "5101"
+  },
+  {
+    "id": "510103",
+    "name": "PEKUTATAN",
+    "regencyId": "5101"
+  },
+  {
+    "id": "510104",
+    "name": "MELAYA",
+    "regencyId": "5101"
+  },
+  {
+    "id": "510105",
+    "name": "JEMBRANA",
+    "regencyId": "5101"
+  }
+]

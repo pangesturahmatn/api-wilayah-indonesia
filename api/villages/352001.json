@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3520011005",
+    "name": "ALASTUWO",
+    "districtId": "352001"
+  },
+  {
+    "id": "3520012001",
+    "name": "PONCOL",
+    "districtId": "352001"
+  },
+  {
+    "id": "3520012002",
+    "name": "GONGGANG",
+    "districtId": "352001"
+  },
+  {
+    "id": "3520012003",
+    "name": "JANGGAN",
+    "districtId": "352001"
+  },
+  {
+    "id": "3520012004",
+    "name": "GENILANGIT",
+    "districtId": "352001"
+  },
+  {
+    "id": "3520012006",
+    "name": "PLANGKRONGAN",
+    "districtId": "352001"
+  },
+  {
+    "id": "3520012007",
+    "name": "CILENG",
+    "districtId": "352001"
+  },
+  {
+    "id": "3520012008",
+    "name": "SOMBO",
+    "districtId": "352001"
+  }
+]

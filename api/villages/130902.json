@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1309022001",
+    "name": "BOSUA",
+    "districtId": "130902"
+  },
+  {
+    "id": "1309022002",
+    "name": "BERIULOU",
+    "districtId": "130902"
+  },
+  {
+    "id": "1309022003",
+    "name": "NEMNEMLELEU",
+    "districtId": "130902"
+  },
+  {
+    "id": "1309022004",
+    "name": "MARA",
+    "districtId": "130902"
+  },
+  {
+    "id": "1309022006",
+    "name": "SIOBAN",
+    "districtId": "130902"
+  },
+  {
+    "id": "1309022007",
+    "name": "MATOBE",
+    "districtId": "130902"
+  },
+  {
+    "id": "1309022008",
+    "name": "SAUREINU",
+    "districtId": "130902"
+  }
+]

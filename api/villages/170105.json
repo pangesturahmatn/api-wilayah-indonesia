@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1701051009",
+    "name": "GUNUNG AYU",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701051010",
+    "name": "KOTA MEDAN",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701051016",
+    "name": "KAMPUNG BARU",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701051017",
+    "name": "PASAR BARU",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701051019",
+    "name": "IBUL",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701051020",
+    "name": "PADANG KAPUK",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701052001",
+    "name": "PAGAR DEWA",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701052004",
+    "name": "PADANG NIUR",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701052005",
+    "name": "TEBAT KUBU",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701052006",
+    "name": "GELUMBANG",
+    "districtId": "170105"
+  },
+  {
+    "id": "1701052018",
+    "name": "PADANG BERANGIN",
+    "districtId": "170105"
+  }
+]

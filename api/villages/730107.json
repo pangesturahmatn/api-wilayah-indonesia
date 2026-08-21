@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7301072001",
+    "name": "BONERATE",
+    "districtId": "730107"
+  },
+  {
+    "id": "7301072002",
+    "name": "MAJAPAHIT",
+    "districtId": "730107"
+  },
+  {
+    "id": "7301072003",
+    "name": "BATU BINGKUNG",
+    "districtId": "730107"
+  },
+  {
+    "id": "7301072004",
+    "name": "BONEA",
+    "districtId": "730107"
+  },
+  {
+    "id": "7301072005",
+    "name": "LAMBEGO",
+    "districtId": "730107"
+  },
+  {
+    "id": "7301072006",
+    "name": "KOMBA-KOMBA",
+    "districtId": "730107"
+  },
+  {
+    "id": "7301072007",
+    "name": "SAMBALI",
+    "districtId": "730107"
+  },
+  {
+    "id": "7301072008",
+    "name": "LAMANTU",
+    "districtId": "730107"
+  }
+]

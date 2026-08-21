@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9501302001",
+    "name": "WOGI",
+    "districtId": "950130"
+  },
+  {
+    "id": "9501302002",
+    "name": "ELABOGE",
+    "districtId": "950130"
+  },
+  {
+    "id": "9501302003",
+    "name": "HOLASILI",
+    "districtId": "950130"
+  },
+  {
+    "id": "9501302004",
+    "name": "YEREGA",
+    "districtId": "950130"
+  },
+  {
+    "id": "9501302005",
+    "name": "OLAGI",
+    "districtId": "950130"
+  },
+  {
+    "id": "9501302006",
+    "name": "GIGILOBO",
+    "districtId": "950130"
+  },
+  {
+    "id": "9501302007",
+    "name": "APNAE",
+    "districtId": "950130"
+  },
+  {
+    "id": "9501302008",
+    "name": "WONENGGULIK",
+    "districtId": "950130"
+  }
+]

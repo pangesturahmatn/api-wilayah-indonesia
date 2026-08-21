@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2102041001",
+    "name": "MERAL KOTA",
+    "districtId": "210204"
+  },
+  {
+    "id": "2102041002",
+    "name": "BARAN BARAT",
+    "districtId": "210204"
+  },
+  {
+    "id": "2102041003",
+    "name": "SUNGAI RAYA",
+    "districtId": "210204"
+  },
+  {
+    "id": "2102041006",
+    "name": "BARAN TIMUR",
+    "districtId": "210204"
+  },
+  {
+    "id": "2102041007",
+    "name": "SUNGAI PASIR",
+    "districtId": "210204"
+  },
+  {
+    "id": "2102041008",
+    "name": "PARIT BENUT",
+    "districtId": "210204"
+  }
+]

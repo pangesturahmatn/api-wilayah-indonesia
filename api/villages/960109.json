@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9601091001",
+    "name": "MAKBUSUN",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601091002",
+    "name": "MAKBALIM",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601091003",
+    "name": "MAKOTYAMSA",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092004",
+    "name": "JEFLIO",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092005",
+    "name": "ARAR",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092006",
+    "name": "KLAIN",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092007",
+    "name": "KLASMELEK",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092008",
+    "name": "WEN",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092009",
+    "name": "WARMON KOKODA",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092010",
+    "name": "ASJIDBA",
+    "districtId": "960109"
+  },
+  {
+    "id": "9601092011",
+    "name": "MALAMAY",
+    "districtId": "960109"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "7108052001",
+    "name": "SOLO",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052002",
+    "name": "BOROKO",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052003",
+    "name": "BIGO",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052004",
+    "name": "KUALA",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052005",
+    "name": "PONTAK",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052006",
+    "name": "INOMUNGA",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052007",
+    "name": "KOMUS II",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052008",
+    "name": "BOROKO TIMUR",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052009",
+    "name": "KUALA UTARA",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052010",
+    "name": "GIHANG",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052011",
+    "name": "BOROKO UTARA",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052012",
+    "name": "BIGO SELATAN",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052013",
+    "name": "SOLIGIR",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052014",
+    "name": "INOMUNGA UTARA",
+    "districtId": "710805"
+  },
+  {
+    "id": "7108052015",
+    "name": "KOMUS DUA TIMUR",
+    "districtId": "710805"
+  }
+]

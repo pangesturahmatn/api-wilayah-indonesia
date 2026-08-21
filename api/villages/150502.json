@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1505021010",
+    "name": "SENGETI",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022001",
+    "name": "SUAK PUTAT",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022002",
+    "name": "RANTAU MAJO",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022003",
+    "name": "PULAU KAYU ARO",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022004",
+    "name": "PEMATANG PULAI",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022005",
+    "name": "TAN TAN",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022006",
+    "name": "KEDOTAN",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022007",
+    "name": "KERANGGAN",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022008",
+    "name": "BEREMBANG",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022009",
+    "name": "SEKERNAN",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022011",
+    "name": "GERUNGGUNG",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022012",
+    "name": "TUNAS BARU",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022013",
+    "name": "BUKIT BALING",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022014",
+    "name": "TANJUNG LANJUT",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022015",
+    "name": "SUKO AWIN JAYA",
+    "districtId": "150502"
+  },
+  {
+    "id": "1505022016",
+    "name": "TUNAS MUDO",
+    "districtId": "150502"
+  }
+]

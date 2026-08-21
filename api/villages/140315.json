@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1403152001",
+    "name": "TASIK SERAI",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152002",
+    "name": "TASIK SERAI BARAT",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152003",
+    "name": "KUALO PENASO",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152004",
+    "name": "BERINGIN",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152005",
+    "name": "KOTO PAIT BERINGIN",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152006",
+    "name": "MELIBUR",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152007",
+    "name": "TASIK SERAI TIMUR",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152008",
+    "name": "TASIK TEBING SERAI",
+    "districtId": "140315"
+  },
+  {
+    "id": "1403152009",
+    "name": "SERAI WANGI",
+    "districtId": "140315"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6302102001",
+    "name": "SUNGAI HANYAR",
+    "districtId": "630210"
+  },
+  {
+    "id": "6302102002",
+    "name": "SUNGAI SELUANG",
+    "districtId": "630210"
+  },
+  {
+    "id": "6302102003",
+    "name": "PUDI",
+    "districtId": "630210"
+  },
+  {
+    "id": "6302102004",
+    "name": "MANGGA",
+    "districtId": "630210"
+  },
+  {
+    "id": "6302102005",
+    "name": "WILAS",
+    "districtId": "630210"
+  },
+  {
+    "id": "6302102006",
+    "name": "PUDI SEBERANG",
+    "districtId": "630210"
+  },
+  {
+    "id": "6302102007",
+    "name": "SULANGKIT",
+    "districtId": "630210"
+  }
+]

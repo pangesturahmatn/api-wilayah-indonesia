@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1301032001",
+    "name": "KAMBANG",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032002",
+    "name": "LAKITAN",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032003",
+    "name": "KAMBANG UTARA",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032004",
+    "name": "KAMBANG TIMUR",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032005",
+    "name": "KAMBANG BARAT",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032006",
+    "name": "LAKITAN UTARA",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032007",
+    "name": "LAKITAN SELATAN",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032008",
+    "name": "LAKITAN TIMUR",
+    "districtId": "130103"
+  },
+  {
+    "id": "1301032009",
+    "name": "LAKITAN TENGAH",
+    "districtId": "130103"
+  }
+]

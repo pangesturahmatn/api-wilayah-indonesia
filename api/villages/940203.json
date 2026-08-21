@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9402032001",
+    "name": "FAWI",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032002",
+    "name": "BAKUSI",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032003",
+    "name": "TURUMO",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032004",
+    "name": "KAHO",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032005",
+    "name": "BIRICARE",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032006",
+    "name": "DOREY",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032007",
+    "name": "FII",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032008",
+    "name": "EVO",
+    "districtId": "940203"
+  },
+  {
+    "id": "9402032009",
+    "name": "YEREI",
+    "districtId": "940203"
+  }
+]

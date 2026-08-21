@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9501011001",
+    "name": "WAMENA KOTA",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501011006",
+    "name": "SINAPUK",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501011007",
+    "name": "SINAKMA",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012002",
+    "name": "HONELAMA",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012003",
+    "name": "HULEKAMA",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012004",
+    "name": "BATU MERAH",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012005",
+    "name": "AUTAKMA",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012008",
+    "name": "HONELAMA DUA",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012009",
+    "name": "HONAIMA",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012010",
+    "name": "LANITIPO",
+    "districtId": "950101"
+  },
+  {
+    "id": "9501012011",
+    "name": "WAMAROMA",
+    "districtId": "950101"
+  }
+]

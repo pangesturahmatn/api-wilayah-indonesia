@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1903011001",
+    "name": "TOBOALI",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903011002",
+    "name": "TELADAN",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903011003",
+    "name": "TANJUNG KETAPANG",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012004",
+    "name": "SERDANG",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012005",
+    "name": "JERIJI",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012006",
+    "name": "BIKANG",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012007",
+    "name": "GADUNG",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012008",
+    "name": "RIAS",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012010",
+    "name": "KEPOH",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012012",
+    "name": "KEPOSANG",
+    "districtId": "190301"
+  },
+  {
+    "id": "1903012013",
+    "name": "RINDIK",
+    "districtId": "190301"
+  }
+]

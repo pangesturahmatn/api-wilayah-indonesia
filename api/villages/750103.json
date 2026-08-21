@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7501032001",
+    "name": "ILUTA",
+    "districtId": "750103"
+  },
+  {
+    "id": "7501032002",
+    "name": "BUA",
+    "districtId": "750103"
+  },
+  {
+    "id": "7501032003",
+    "name": "HUNTU",
+    "districtId": "750103"
+  },
+  {
+    "id": "7501032004",
+    "name": "PAYUNGA",
+    "districtId": "750103"
+  },
+  {
+    "id": "7501032012",
+    "name": "BARAKATI",
+    "districtId": "750103"
+  },
+  {
+    "id": "7501032013",
+    "name": "ILOHUNGAYO",
+    "districtId": "750103"
+  },
+  {
+    "id": "7501032014",
+    "name": "DUNGGALA",
+    "districtId": "750103"
+  },
+  {
+    "id": "7501032015",
+    "name": "PILOBUHUTA",
+    "districtId": "750103"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1507081001",
+    "name": "KAMPUNG LAUT",
+    "districtId": "150708"
+  },
+  {
+    "id": "1507081002",
+    "name": "TANJUNG SOLOK",
+    "districtId": "150708"
+  },
+  {
+    "id": "1507082003",
+    "name": "TELUK MAJELIS",
+    "districtId": "150708"
+  },
+  {
+    "id": "1507082004",
+    "name": "KUALA LAGAN",
+    "districtId": "150708"
+  },
+  {
+    "id": "1507082005",
+    "name": "MAJELIS HIDAYAH",
+    "districtId": "150708"
+  },
+  {
+    "id": "1507082006",
+    "name": "MANUNGGAL MAKMUR",
+    "districtId": "150708"
+  }
+]

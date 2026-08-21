@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3511131005",
+    "name": "SEKARPUTIH",
+    "districtId": "351113"
+  },
+  {
+    "id": "3511132001",
+    "name": "KLABANG",
+    "districtId": "351113"
+  },
+  {
+    "id": "3511132002",
+    "name": "MANDIRO",
+    "districtId": "351113"
+  },
+  {
+    "id": "3511132003",
+    "name": "TANGGULANGIN",
+    "districtId": "351113"
+  },
+  {
+    "id": "3511132004",
+    "name": "KARANGANYAR",
+    "districtId": "351113"
+  },
+  {
+    "id": "3511132006",
+    "name": "TEGALAMPEL",
+    "districtId": "351113"
+  },
+  {
+    "id": "3511132014",
+    "name": "KLABANG AGUNG",
+    "districtId": "351113"
+  },
+  {
+    "id": "3511132015",
+    "name": "PURNAMA",
+    "districtId": "351113"
+  }
+]

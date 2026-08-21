@@ -1,0 +1,27 @@
+[
+  {
+    "id": "127501",
+    "name": "BINJAI UTARA",
+    "regencyId": "1275"
+  },
+  {
+    "id": "127502",
+    "name": "BINJAI KOTA",
+    "regencyId": "1275"
+  },
+  {
+    "id": "127503",
+    "name": "BINJAI BARAT",
+    "regencyId": "1275"
+  },
+  {
+    "id": "127504",
+    "name": "BINJAI TIMUR",
+    "regencyId": "1275"
+  },
+  {
+    "id": "127505",
+    "name": "BINJAI SELATAN",
+    "regencyId": "1275"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7212011001",
+    "name": "KOLONODALE",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212011002",
+    "name": "BAHONTULA",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212011003",
+    "name": "BAHOUE",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212012004",
+    "name": "GANDA-GANDA",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212012005",
+    "name": "KOYA",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212012006",
+    "name": "GILILANA",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212012007",
+    "name": "TANAUGE",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212012008",
+    "name": "KOROLOLAKI",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212012009",
+    "name": "KOROLOLAMA",
+    "districtId": "721201"
+  },
+  {
+    "id": "7212012010",
+    "name": "KOROMATANTU",
+    "districtId": "721201"
+  }
+]

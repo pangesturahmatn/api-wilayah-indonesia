@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9402042001",
+    "name": "MEWOLUK",
+    "districtId": "940204"
+  },
+  {
+    "id": "9402042002",
+    "name": "GUMBRU",
+    "districtId": "940204"
+  },
+  {
+    "id": "9402042003",
+    "name": "ANGGULOBAGA",
+    "districtId": "940204"
+  },
+  {
+    "id": "9402042004",
+    "name": "BALINGGUP",
+    "districtId": "940204"
+  },
+  {
+    "id": "9402042005",
+    "name": "WALIBA",
+    "districtId": "940204"
+  },
+  {
+    "id": "9402042006",
+    "name": "NGGININIK",
+    "districtId": "940204"
+  },
+  {
+    "id": "9402042007",
+    "name": "BIAK",
+    "districtId": "940204"
+  },
+  {
+    "id": "9402042008",
+    "name": "WUTIKME",
+    "districtId": "940204"
+  }
+]

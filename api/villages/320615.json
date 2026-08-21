@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3206152001",
+    "name": "MANDALASARI",
+    "districtId": "320615"
+  },
+  {
+    "id": "3206152002",
+    "name": "SUKASARI",
+    "districtId": "320615"
+  },
+  {
+    "id": "3206152003",
+    "name": "PUSPASARI",
+    "districtId": "320615"
+  },
+  {
+    "id": "3206152004",
+    "name": "PUSPAHIANG",
+    "districtId": "320615"
+  },
+  {
+    "id": "3206152005",
+    "name": "LUYUBAKTI",
+    "districtId": "320615"
+  },
+  {
+    "id": "3206152006",
+    "name": "PUSPARAHAYU",
+    "districtId": "320615"
+  },
+  {
+    "id": "3206152007",
+    "name": "CIMANGGU",
+    "districtId": "320615"
+  },
+  {
+    "id": "3206152008",
+    "name": "PUSPAJAYA",
+    "districtId": "320615"
+  }
+]

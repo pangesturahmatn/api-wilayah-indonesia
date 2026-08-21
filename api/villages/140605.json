@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1406051001",
+    "name": "KEPENUHANTENGAH",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052003",
+    "name": "KEPENUHAN BARAT",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052004",
+    "name": "KEPENUHAN HILIR",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052005",
+    "name": "KEPENUHAN TIMUR",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052006",
+    "name": "KEPENUHAN BARAT SEI ROKAN JAYA",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052007",
+    "name": "KEPENUHAN RAYA",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052008",
+    "name": "KEPENUHAN BARU",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052009",
+    "name": "KEPENUHAN BARAT MULYA",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052010",
+    "name": "ULAK PATIAN",
+    "districtId": "140605"
+  },
+  {
+    "id": "1406052012",
+    "name": "RANTAU BINUANG SAKTI",
+    "districtId": "140605"
+  }
+]

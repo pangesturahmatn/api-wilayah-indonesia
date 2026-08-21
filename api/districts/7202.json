@@ -1,0 +1,97 @@
+[
+  {
+    "id": "720201",
+    "name": "POSO KOTA",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720202",
+    "name": "POSO PESISIR",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720203",
+    "name": "LAGE",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720204",
+    "name": "PAMONA PUSELEMBA",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720205",
+    "name": "PAMONA TIMUR",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720206",
+    "name": "PAMONA SELATAN",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720207",
+    "name": "LORE UTARA",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720208",
+    "name": "LORE TENGAH",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720209",
+    "name": "LORE SELATAN",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720218",
+    "name": "POSO PESISIR UTARA",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720219",
+    "name": "POSO PESISIR SELATAN",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720220",
+    "name": "PAMONA BARAT",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720221",
+    "name": "POSO KOTA SELATAN",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720222",
+    "name": "POSO KOTA UTARA",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720223",
+    "name": "LORE BARAT",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720224",
+    "name": "LORE TIMUR",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720225",
+    "name": "LORE PEORE",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720226",
+    "name": "PAMONA TENGGARA",
+    "regencyId": "7202"
+  },
+  {
+    "id": "720227",
+    "name": "PAMONA UTARA",
+    "regencyId": "7202"
+  }
+]

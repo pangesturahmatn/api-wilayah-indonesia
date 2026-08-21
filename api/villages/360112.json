@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3601122001",
+    "name": "RANCATEUREUP",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122002",
+    "name": "LABUAN",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122003",
+    "name": "BANYUBIRU",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122004",
+    "name": "CARINGIN",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122010",
+    "name": "TELUK",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122012",
+    "name": "CIGONDANG",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122013",
+    "name": "KALANGANYAR",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122014",
+    "name": "SUKAMAJU",
+    "districtId": "360112"
+  },
+  {
+    "id": "3601122015",
+    "name": "BANYUMEKAR",
+    "districtId": "360112"
+  }
+]

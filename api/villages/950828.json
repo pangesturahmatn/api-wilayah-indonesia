@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9508282001",
+    "name": "MOBA",
+    "districtId": "950828"
+  },
+  {
+    "id": "9508282002",
+    "name": "GUNEA",
+    "districtId": "950828"
+  },
+  {
+    "id": "9508282003",
+    "name": "KWEGONO",
+    "districtId": "950828"
+  },
+  {
+    "id": "9508282004",
+    "name": "LANGPANG",
+    "districtId": "950828"
+  },
+  {
+    "id": "9508282005",
+    "name": "YERETMA",
+    "districtId": "950828"
+  },
+  {
+    "id": "9508282006",
+    "name": "ANGGULPA",
+    "districtId": "950828"
+  },
+  {
+    "id": "9508282007",
+    "name": "MOBA DUA",
+    "districtId": "950828"
+  },
+  {
+    "id": "9508282008",
+    "name": "PIJAMA",
+    "districtId": "950828"
+  }
+]

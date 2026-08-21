@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7505102001",
+    "name": "BIAU",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102002",
+    "name": "OMUTO",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102003",
+    "name": "LUHUTO",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102004",
+    "name": "WINDU",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102005",
+    "name": "TOPI",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102006",
+    "name": "SEMBIHINGAN",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102007",
+    "name": "DIDINGGA",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102008",
+    "name": "BUALO",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102009",
+    "name": "POTANGA",
+    "districtId": "750510"
+  },
+  {
+    "id": "7505102010",
+    "name": "BOHULO",
+    "districtId": "750510"
+  }
+]

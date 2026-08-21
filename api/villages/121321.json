@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1213212001",
+    "name": "PAKANTAN DOLOK",
+    "districtId": "121321"
+  },
+  {
+    "id": "1213212002",
+    "name": "PAKANTAN LOMBANG",
+    "districtId": "121321"
+  },
+  {
+    "id": "1213212003",
+    "name": "HUTA GAMBIR",
+    "districtId": "121321"
+  },
+  {
+    "id": "1213212004",
+    "name": "HUTA LANCAT",
+    "districtId": "121321"
+  },
+  {
+    "id": "1213212005",
+    "name": "HUTA JULU",
+    "districtId": "121321"
+  },
+  {
+    "id": "1213212006",
+    "name": "HUTA TORAS",
+    "districtId": "121321"
+  },
+  {
+    "id": "1213212007",
+    "name": "HUTA PADANG",
+    "districtId": "121321"
+  },
+  {
+    "id": "1213212008",
+    "name": "SILOGUN",
+    "districtId": "121321"
+  }
+]

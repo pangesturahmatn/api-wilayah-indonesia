@@ -1,0 +1,32 @@
+[
+  {
+    "id": "8108072001",
+    "name": "WONRELI",
+    "districtId": "810807"
+  },
+  {
+    "id": "8108072002",
+    "name": "LEKLOOR",
+    "districtId": "810807"
+  },
+  {
+    "id": "8108072003",
+    "name": "KOTA LAMA",
+    "districtId": "810807"
+  },
+  {
+    "id": "8108072004",
+    "name": "ABUSUR",
+    "districtId": "810807"
+  },
+  {
+    "id": "8108072005",
+    "name": "OIRATA TIMUR",
+    "districtId": "810807"
+  },
+  {
+    "id": "8108072006",
+    "name": "OIRATA BARAT",
+    "districtId": "810807"
+  }
+]

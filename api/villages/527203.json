@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5272031001",
+    "name": "MELAYU",
+    "districtId": "527203"
+  },
+  {
+    "id": "5272031002",
+    "name": "JATIWANGI",
+    "districtId": "527203"
+  },
+  {
+    "id": "5272031003",
+    "name": "JATIBARU",
+    "districtId": "527203"
+  },
+  {
+    "id": "5272031004",
+    "name": "KOLO",
+    "districtId": "527203"
+  },
+  {
+    "id": "5272031005",
+    "name": "JATIBARU TIMUR",
+    "districtId": "527203"
+  },
+  {
+    "id": "5272031006",
+    "name": "ULE",
+    "districtId": "527203"
+  }
+]

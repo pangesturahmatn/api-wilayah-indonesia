@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9502172001",
+    "name": "ARINTAP",
+    "districtId": "950217"
+  },
+  {
+    "id": "9502172002",
+    "name": "TARNGOP",
+    "districtId": "950217"
+  },
+  {
+    "id": "9502172003",
+    "name": "KAWOR",
+    "districtId": "950217"
+  },
+  {
+    "id": "9502172004",
+    "name": "SAKUP",
+    "districtId": "950217"
+  },
+  {
+    "id": "9502172005",
+    "name": "UMDING",
+    "districtId": "950217"
+  },
+  {
+    "id": "9502172006",
+    "name": "NANUM",
+    "districtId": "950217"
+  },
+  {
+    "id": "9502172007",
+    "name": "ATER",
+    "districtId": "950217"
+  }
+]

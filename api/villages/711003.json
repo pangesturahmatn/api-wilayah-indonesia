@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7110032001",
+    "name": "IDUMUN",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032002",
+    "name": "MATABULU",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032003",
+    "name": "NUANGAN",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032006",
+    "name": "BAI",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032007",
+    "name": "JIKO BELANGA",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032010",
+    "name": "NUANGAN I",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032011",
+    "name": "IYOK",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032012",
+    "name": "LOYOW",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032014",
+    "name": "MATABULU TIMUR",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032018",
+    "name": "NUANGAN BARAT",
+    "districtId": "711003"
+  },
+  {
+    "id": "7110032019",
+    "name": "NUANGAN SELATAN",
+    "districtId": "711003"
+  }
+]

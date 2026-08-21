@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5206092001",
+    "name": "PIONG",
+    "districtId": "520609"
+  },
+  {
+    "id": "5206092002",
+    "name": "BORO",
+    "districtId": "520609"
+  },
+  {
+    "id": "5206092003",
+    "name": "KORE",
+    "districtId": "520609"
+  },
+  {
+    "id": "5206092004",
+    "name": "TALOKO",
+    "districtId": "520609"
+  },
+  {
+    "id": "5206092005",
+    "name": "OI SARO",
+    "districtId": "520609"
+  },
+  {
+    "id": "5206092006",
+    "name": "SANDUE",
+    "districtId": "520609"
+  }
+]

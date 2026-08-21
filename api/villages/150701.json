@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1507011010",
+    "name": "MUARA SABAK ILIR",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507011013",
+    "name": "MUARA SABAK ULU",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012001",
+    "name": "ALANG-ALANG",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012002",
+    "name": "LAMBUR",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012004",
+    "name": "SIMBUR NAIK",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012011",
+    "name": "LAMBUR I",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012012",
+    "name": "LAMBUR II",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012014",
+    "name": "KOTA RAJA",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012015",
+    "name": "SIAU DALAM",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012016",
+    "name": "SUNGAI ULAR",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012017",
+    "name": "KOTA HARAPAN",
+    "districtId": "150701"
+  },
+  {
+    "id": "1507012018",
+    "name": "KUALA SIMBUR",
+    "districtId": "150701"
+  }
+]

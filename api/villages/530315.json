@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5303152001",
+    "name": "BUK",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152002",
+    "name": "OENENU",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152003",
+    "name": "NIMASI",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152004",
+    "name": "OELBONAK",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152005",
+    "name": "KUENAK",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152006",
+    "name": "OENINO",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152007",
+    "name": "OENENU UTARA",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152008",
+    "name": "OENENU SELATAN",
+    "districtId": "530315"
+  },
+  {
+    "id": "5303152009",
+    "name": "SONO",
+    "districtId": "530315"
+  }
+]

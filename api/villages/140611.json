@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1406112001",
+    "name": "TANDUN",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112002",
+    "name": "KUMAIN",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112003",
+    "name": "BONO TAPUNG",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112004",
+    "name": "DAYO",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112005",
+    "name": "TAPUNG JAYA",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112006",
+    "name": "PUO RAYA",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112007",
+    "name": "SEI KUNING",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112008",
+    "name": "KOTO TANDUN",
+    "districtId": "140611"
+  },
+  {
+    "id": "1406112009",
+    "name": "TANDUN BARAT",
+    "districtId": "140611"
+  }
+]

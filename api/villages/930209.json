@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9302092001",
+    "name": "MAJU",
+    "districtId": "930209"
+  },
+  {
+    "id": "9302092002",
+    "name": "BUKIT",
+    "districtId": "930209"
+  },
+  {
+    "id": "9302092003",
+    "name": "UJUNG",
+    "districtId": "930209"
+  },
+  {
+    "id": "9302092004",
+    "name": "GINGGIMOP",
+    "districtId": "930209"
+  },
+  {
+    "id": "9302092005",
+    "name": "PATRIOT",
+    "districtId": "930209"
+  },
+  {
+    "id": "9302092006",
+    "name": "ARIMBET",
+    "districtId": "930209"
+  },
+  {
+    "id": "9302092007",
+    "name": "AROA",
+    "districtId": "930209"
+  }
+]

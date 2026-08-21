@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3510032001",
+    "name": "GRAJAGAN",
+    "districtId": "351003"
+  },
+  {
+    "id": "3510032002",
+    "name": "SUMBERASRI",
+    "districtId": "351003"
+  },
+  {
+    "id": "3510032003",
+    "name": "GLAGAHAGUNG",
+    "districtId": "351003"
+  },
+  {
+    "id": "3510032004",
+    "name": "SIDOREJO",
+    "districtId": "351003"
+  },
+  {
+    "id": "3510032005",
+    "name": "PURWOHARJO",
+    "districtId": "351003"
+  },
+  {
+    "id": "3510032006",
+    "name": "BULUREJO",
+    "districtId": "351003"
+  },
+  {
+    "id": "3510032007",
+    "name": "KRADENAN",
+    "districtId": "351003"
+  },
+  {
+    "id": "3510032008",
+    "name": "KARETAN",
+    "districtId": "351003"
+  }
+]

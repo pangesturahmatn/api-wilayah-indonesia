@@ -1,0 +1,27 @@
+[
+  {
+    "id": "8208032001",
+    "name": "LEDE",
+    "districtId": "820803"
+  },
+  {
+    "id": "8208032002",
+    "name": "TODOLI",
+    "districtId": "820803"
+  },
+  {
+    "id": "8208032003",
+    "name": "TOLONG",
+    "districtId": "820803"
+  },
+  {
+    "id": "8208032004",
+    "name": "LANGGANU",
+    "districtId": "820803"
+  },
+  {
+    "id": "8208032005",
+    "name": "BALOHANG",
+    "districtId": "820803"
+  }
+]

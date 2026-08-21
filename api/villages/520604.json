@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5206042001",
+    "name": "NCERA",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042002",
+    "name": "LIDO",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042003",
+    "name": "NGALI",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042004",
+    "name": "RENDA",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042005",
+    "name": "CENGGU",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042006",
+    "name": "RUNGGU",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042014",
+    "name": "SOKI",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042015",
+    "name": "ROKA",
+    "districtId": "520604"
+  },
+  {
+    "id": "5206042016",
+    "name": "DIHA",
+    "districtId": "520604"
+  }
+]

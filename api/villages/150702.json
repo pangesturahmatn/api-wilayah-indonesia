@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1507021001",
+    "name": "NIPAH PANJANG I",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507021002",
+    "name": "NIPAH PANJANG II",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022003",
+    "name": "SIMPANG JELITA",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022004",
+    "name": "SIMPANG DATUK",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022005",
+    "name": "TELUK KIJING",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022006",
+    "name": "SUNGAI RAYA",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022007",
+    "name": "PEMUSIRAN",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022008",
+    "name": "SUNGAI TERING",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022009",
+    "name": "SUNGAI JERUK",
+    "districtId": "150702"
+  },
+  {
+    "id": "1507022010",
+    "name": "BUNGA TANJUNG",
+    "districtId": "150702"
+  }
+]

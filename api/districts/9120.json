@@ -1,0 +1,42 @@
+[
+  {
+    "id": "912001",
+    "name": "MAMBERAMO TENGAH",
+    "regencyId": "9120"
+  },
+  {
+    "id": "912002",
+    "name": "MAMBERAMO HULU",
+    "regencyId": "9120"
+  },
+  {
+    "id": "912003",
+    "name": "RUFAER",
+    "regencyId": "9120"
+  },
+  {
+    "id": "912004",
+    "name": "MAMBERAMO TENGAH TIMUR",
+    "regencyId": "9120"
+  },
+  {
+    "id": "912005",
+    "name": "MAMBERAMO HILIR",
+    "regencyId": "9120"
+  },
+  {
+    "id": "912006",
+    "name": "WAROPEN ATAS",
+    "regencyId": "9120"
+  },
+  {
+    "id": "912007",
+    "name": "BENUKI",
+    "regencyId": "9120"
+  },
+  {
+    "id": "912008",
+    "name": "SAWAI",
+    "regencyId": "9120"
+  }
+]

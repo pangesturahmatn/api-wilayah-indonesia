@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6102062001",
+    "name": "TOHO ILIR",
+    "districtId": "610206"
+  },
+  {
+    "id": "6102062002",
+    "name": "PAK LAHENG",
+    "districtId": "610206"
+  },
+  {
+    "id": "6102062003",
+    "name": "KECURIT",
+    "districtId": "610206"
+  },
+  {
+    "id": "6102062004",
+    "name": "TERAP",
+    "districtId": "610206"
+  },
+  {
+    "id": "6102062005",
+    "name": "SEPANG",
+    "districtId": "610206"
+  },
+  {
+    "id": "6102062006",
+    "name": "PAK UTAN",
+    "districtId": "610206"
+  },
+  {
+    "id": "6102062007",
+    "name": "BENUANG",
+    "districtId": "610206"
+  },
+  {
+    "id": "6102062008",
+    "name": "SAMBORA",
+    "districtId": "610206"
+  }
+]

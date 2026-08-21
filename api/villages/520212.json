@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5202122001",
+    "name": "LANTAN",
+    "districtId": "520212"
+  },
+  {
+    "id": "5202122002",
+    "name": "SETILING",
+    "districtId": "520212"
+  },
+  {
+    "id": "5202122003",
+    "name": "TANAK BEAK",
+    "districtId": "520212"
+  },
+  {
+    "id": "5202122004",
+    "name": "AIK BUKAQ",
+    "districtId": "520212"
+  },
+  {
+    "id": "5202122005",
+    "name": "TERATAK",
+    "districtId": "520212"
+  },
+  {
+    "id": "5202122006",
+    "name": "AIK BERIK",
+    "districtId": "520212"
+  },
+  {
+    "id": "5202122007",
+    "name": "MAS-MAS",
+    "districtId": "520212"
+  },
+  {
+    "id": "5202122008",
+    "name": "KARANG SIDEMEN",
+    "districtId": "520212"
+  }
+]

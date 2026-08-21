@@ -1,0 +1,27 @@
+[
+  {
+    "id": "5103011001",
+    "name": "TUBAN",
+    "districtId": "510301"
+  },
+  {
+    "id": "5103011002",
+    "name": "KUTA",
+    "districtId": "510301"
+  },
+  {
+    "id": "5103011003",
+    "name": "KEDONGANAN",
+    "districtId": "510301"
+  },
+  {
+    "id": "5103011004",
+    "name": "LEGIAN",
+    "districtId": "510301"
+  },
+  {
+    "id": "5103011005",
+    "name": "SEMINYAK",
+    "districtId": "510301"
+  }
+]

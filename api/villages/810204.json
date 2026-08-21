@@ -1,0 +1,52 @@
+[
+  {
+    "id": "8102042001",
+    "name": "WEDUAR",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042003",
+    "name": "NERONG",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042004",
+    "name": "LARAT",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042005",
+    "name": "TAMANGIL NUHUTEN",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042006",
+    "name": "TAMANGIL NUHUYANAT",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042012",
+    "name": "KILWAT",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042013",
+    "name": "SATHER",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042014",
+    "name": "TUTREAN",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042015",
+    "name": "OHOIRENAN",
+    "districtId": "810204"
+  },
+  {
+    "id": "8102042016",
+    "name": "SOINDAT",
+    "districtId": "810204"
+  }
+]

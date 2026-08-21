@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9304132001",
+    "name": "WARSE/JETSY",
+    "districtId": "930413"
+  },
+  {
+    "id": "9304132002",
+    "name": "POWETSY/AMBOREP",
+    "districtId": "930413"
+  },
+  {
+    "id": "9304132003",
+    "name": "PAU",
+    "districtId": "930413"
+  },
+  {
+    "id": "9304132004",
+    "name": "SESAKAM",
+    "districtId": "930413"
+  },
+  {
+    "id": "9304132005",
+    "name": "AKAMAR",
+    "districtId": "930413"
+  },
+  {
+    "id": "9304132006",
+    "name": "BIRAK",
+    "districtId": "930413"
+  },
+  {
+    "id": "9304132007",
+    "name": "KATEW",
+    "districtId": "930413"
+  },
+  {
+    "id": "9304132008",
+    "name": "DAWER",
+    "districtId": "930413"
+  }
+]

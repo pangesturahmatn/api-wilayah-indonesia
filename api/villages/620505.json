@@ -1,0 +1,52 @@
+[
+  {
+    "id": "6205051013",
+    "name": "LANJAS",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205051014",
+    "name": "MELAYU",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052010",
+    "name": "LEMO I",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052011",
+    "name": "LEMO II",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052012",
+    "name": "PENDREH",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052017",
+    "name": "RIMBA SARI",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052018",
+    "name": "SEI RAHAYU I",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052022",
+    "name": "SEI RAHAYU II",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052024",
+    "name": "BERINGIN RAYA",
+    "districtId": "620505"
+  },
+  {
+    "id": "6205052025",
+    "name": "DATAI NIRUI",
+    "districtId": "620505"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "8108152001",
+    "name": "MONING",
+    "districtId": "810815"
+  },
+  {
+    "id": "8108152002",
+    "name": "ARWALA",
+    "districtId": "810815"
+  },
+  {
+    "id": "8108152003",
+    "name": "ILWAY",
+    "districtId": "810815"
+  },
+  {
+    "id": "8108152004",
+    "name": "KAHILIN",
+    "districtId": "810815"
+  },
+  {
+    "id": "8108152005",
+    "name": "ILPOKIL",
+    "districtId": "810815"
+  },
+  {
+    "id": "8108152006",
+    "name": "TOMLIAPAT",
+    "districtId": "810815"
+  }
+]

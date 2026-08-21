@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1801",
+    "name": "KABUPATEN LAMPUNG SELATAN",
+    "provinceId": "18"
+  },
+  {
+    "id": "1802",
+    "name": "KABUPATEN LAMPUNG TENGAH",
+    "provinceId": "18"
+  },
+  {
+    "id": "1803",
+    "name": "KABUPATEN LAMPUNG UTARA",
+    "provinceId": "18"
+  },
+  {
+    "id": "1804",
+    "name": "KABUPATEN LAMPUNG BARAT",
+    "provinceId": "18"
+  },
+  {
+    "id": "1805",
+    "name": "KABUPATEN TULANG BAWANG",
+    "provinceId": "18"
+  },
+  {
+    "id": "1806",
+    "name": "KABUPATEN TANGGAMUS",
+    "provinceId": "18"
+  },
+  {
+    "id": "1807",
+    "name": "KABUPATEN LAMPUNG TIMUR",
+    "provinceId": "18"
+  },
+  {
+    "id": "1808",
+    "name": "KABUPATEN WAY KANAN",
+    "provinceId": "18"
+  },
+  {
+    "id": "1809",
+    "name": "KABUPATEN PESAWARAN",
+    "provinceId": "18"
+  },
+  {
+    "id": "1810",
+    "name": "KABUPATEN PRINGSEWU",
+    "provinceId": "18"
+  },
+  {
+    "id": "1811",
+    "name": "KABUPATEN MESUJI",
+    "provinceId": "18"
+  },
+  {
+    "id": "1812",
+    "name": "KABUPATEN TULANG BAWANG BARAT",
+    "provinceId": "18"
+  },
+  {
+    "id": "1813",
+    "name": "KABUPATEN PESISIR BARAT",
+    "provinceId": "18"
+  },
+  {
+    "id": "1871",
+    "name": "KOTA BANDAR LAMPUNG",
+    "provinceId": "18"
+  },
+  {
+    "id": "1872",
+    "name": "KOTA METRO",
+    "provinceId": "18"
+  }
+]

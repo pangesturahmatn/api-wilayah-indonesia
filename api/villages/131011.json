@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1310112001",
+    "name": "KOTO BESAR",
+    "districtId": "131011"
+  },
+  {
+    "id": "1310112002",
+    "name": "KOTO TINGGI",
+    "districtId": "131011"
+  },
+  {
+    "id": "1310112003",
+    "name": "KOTO GADANG",
+    "districtId": "131011"
+  },
+  {
+    "id": "1310112004",
+    "name": "BONJOL",
+    "districtId": "131011"
+  },
+  {
+    "id": "1310112005",
+    "name": "ABAI SIAT",
+    "districtId": "131011"
+  },
+  {
+    "id": "1310112006",
+    "name": "KOTO LAWEH",
+    "districtId": "131011"
+  },
+  {
+    "id": "1310112007",
+    "name": "KOTO RANAH",
+    "districtId": "131011"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1609162001",
+    "name": "TANJUNG HARAPAN",
+    "districtId": "160916"
+  },
+  {
+    "id": "1609162002",
+    "name": "MUARA SINDANG ILIR",
+    "districtId": "160916"
+  },
+  {
+    "id": "1609162003",
+    "name": "MUARA SINDANG TENGAH",
+    "districtId": "160916"
+  },
+  {
+    "id": "1609162004",
+    "name": "PEMATANG DANAU",
+    "districtId": "160916"
+  },
+  {
+    "id": "1609162005",
+    "name": "ULU DANAU",
+    "districtId": "160916"
+  },
+  {
+    "id": "1609162006",
+    "name": "TEBAT LAYANG",
+    "districtId": "160916"
+  },
+  {
+    "id": "1609162007",
+    "name": "WATAS",
+    "districtId": "160916"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9105072001",
+    "name": "TINDARET",
+    "districtId": "910507"
+  },
+  {
+    "id": "9105072002",
+    "name": "YOBI",
+    "districtId": "910507"
+  },
+  {
+    "id": "9105072003",
+    "name": "SAMBRAWAI",
+    "districtId": "910507"
+  },
+  {
+    "id": "9105072006",
+    "name": "KIRIYOU",
+    "districtId": "910507"
+  },
+  {
+    "id": "9105072007",
+    "name": "SOROMASEN",
+    "districtId": "910507"
+  },
+  {
+    "id": "9105072009",
+    "name": "ROSWARI",
+    "districtId": "910507"
+  },
+  {
+    "id": "9105072010",
+    "name": "DOREIMANONA",
+    "districtId": "910507"
+  }
+]

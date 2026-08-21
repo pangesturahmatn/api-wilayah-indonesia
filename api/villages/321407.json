@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3214072001",
+    "name": "GUNUNGKARUNG",
+    "districtId": "321407"
+  },
+  {
+    "id": "3214072002",
+    "name": "CITAMIANG",
+    "districtId": "321407"
+  },
+  {
+    "id": "3214072003",
+    "name": "SINARGALIH",
+    "districtId": "321407"
+  },
+  {
+    "id": "3214072004",
+    "name": "TEGALDATAR",
+    "districtId": "321407"
+  },
+  {
+    "id": "3214072005",
+    "name": "CIJATI",
+    "districtId": "321407"
+  },
+  {
+    "id": "3214072006",
+    "name": "CIRAMAHILIR",
+    "districtId": "321407"
+  },
+  {
+    "id": "3214072007",
+    "name": "SUKAMUKTI",
+    "districtId": "321407"
+  },
+  {
+    "id": "3214072008",
+    "name": "PASIRJAMBU",
+    "districtId": "321407"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9401062001",
+    "name": "UNIPO",
+    "districtId": "940106"
+  },
+  {
+    "id": "9401062002",
+    "name": "AIBORE",
+    "districtId": "940106"
+  },
+  {
+    "id": "9401062003",
+    "name": "EPOMANI",
+    "districtId": "940106"
+  },
+  {
+    "id": "9401062004",
+    "name": "TIBAI",
+    "districtId": "940106"
+  },
+  {
+    "id": "9401062005",
+    "name": "MABOU",
+    "districtId": "940106"
+  },
+  {
+    "id": "9401062006",
+    "name": "UGIDA",
+    "districtId": "940106"
+  }
+]

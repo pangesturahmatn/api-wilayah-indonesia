@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5107012001",
+    "name": "NONGAN",
+    "districtId": "510701"
+  },
+  {
+    "id": "5107012002",
+    "name": "RENDANG",
+    "districtId": "510701"
+  },
+  {
+    "id": "5107012003",
+    "name": "MENANGA",
+    "districtId": "510701"
+  },
+  {
+    "id": "5107012004",
+    "name": "BESAKIH",
+    "districtId": "510701"
+  },
+  {
+    "id": "5107012005",
+    "name": "PEMPATAN",
+    "districtId": "510701"
+  },
+  {
+    "id": "5107012006",
+    "name": "PESABAN",
+    "districtId": "510701"
+  }
+]

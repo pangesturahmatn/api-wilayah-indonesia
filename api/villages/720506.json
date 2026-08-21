@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7205061001",
+    "name": "BUOL",
+    "districtId": "720506"
+  },
+  {
+    "id": "7205061002",
+    "name": "KALI",
+    "districtId": "720506"
+  },
+  {
+    "id": "7205061003",
+    "name": "LEOK II",
+    "districtId": "720506"
+  },
+  {
+    "id": "7205061004",
+    "name": "LEOK I",
+    "districtId": "720506"
+  },
+  {
+    "id": "7205061005",
+    "name": "KUMALIGON",
+    "districtId": "720506"
+  },
+  {
+    "id": "7205061006",
+    "name": "KULANGO",
+    "districtId": "720506"
+  },
+  {
+    "id": "7205061007",
+    "name": "BUGIS",
+    "districtId": "720506"
+  }
+]

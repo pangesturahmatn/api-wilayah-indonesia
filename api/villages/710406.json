@@ -1,0 +1,62 @@
+[
+  {
+    "id": "7104062001",
+    "name": "PANGERAN",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062007",
+    "name": "BULUDE",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062008",
+    "name": "PANTUGE",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062009",
+    "name": "KABARUAN",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062010",
+    "name": "MANGARAN",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062011",
+    "name": "KORDAKEL",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062012",
+    "name": "RARANGE",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062013",
+    "name": "TADUNA",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062017",
+    "name": "KABARUAN TIMUR",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062018",
+    "name": "PANTUGE TIMUR",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062019",
+    "name": "PANNULAN",
+    "districtId": "710406"
+  },
+  {
+    "id": "7104062020",
+    "name": "BULUDE SELATAN",
+    "districtId": "710406"
+  }
+]

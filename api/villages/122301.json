@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1223011001",
+    "name": "AEK KANOPAN",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223011002",
+    "name": "AEK KANOPAN TIMUR",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012003",
+    "name": "KUALA BERINGIN",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012004",
+    "name": "PARPAUDANGAN",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012005",
+    "name": "PULO DOGOM",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012006",
+    "name": "LONDUT",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012007",
+    "name": "PERKEBUNAN KANOPAN ULU",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012008",
+    "name": "PERKEBUNAN MEMBANG MUDA",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012009",
+    "name": "PERKEBUNAN LABUHAN HAJI",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012010",
+    "name": "PERKEBUNAN HANNA",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012011",
+    "name": "SONOMARTANI",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012012",
+    "name": "SUKARAME",
+    "districtId": "122301"
+  },
+  {
+    "id": "1223012013",
+    "name": "SUKARAME BARU",
+    "districtId": "122301"
+  }
+]

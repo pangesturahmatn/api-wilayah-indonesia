@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1212052001",
+    "name": "MERANTI UTARA",
+    "districtId": "121205"
+  },
+  {
+    "id": "1212052002",
+    "name": "MERANTI TIMUR",
+    "districtId": "121205"
+  },
+  {
+    "id": "1212052003",
+    "name": "MERANTI TENGAH",
+    "districtId": "121205"
+  },
+  {
+    "id": "1212052007",
+    "name": "PINTU POHAN",
+    "districtId": "121205"
+  },
+  {
+    "id": "1212052008",
+    "name": "AMBAR HALIM",
+    "districtId": "121205"
+  },
+  {
+    "id": "1212052009",
+    "name": "PINTU POHAN DOLOK",
+    "districtId": "121205"
+  },
+  {
+    "id": "1212052010",
+    "name": "HALADO",
+    "districtId": "121205"
+  }
+]

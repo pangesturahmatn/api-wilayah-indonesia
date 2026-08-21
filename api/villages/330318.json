@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3303182001",
+    "name": "KRANGEAN",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182002",
+    "name": "DARMA",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182003",
+    "name": "LANGKAP",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182004",
+    "name": "ADIARSA",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182005",
+    "name": "KARANGASEM",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182006",
+    "name": "KARANGPUCUNG",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182007",
+    "name": "CONDONG",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182008",
+    "name": "KASIH",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182009",
+    "name": "KARANGTENGAH",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182010",
+    "name": "KERTANEGARA",
+    "districtId": "330318"
+  },
+  {
+    "id": "3303182011",
+    "name": "MERGASANA",
+    "districtId": "330318"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9303041001",
+    "name": "BADE",
+    "districtId": "930304"
+  },
+  {
+    "id": "9303042002",
+    "name": "GETURKI",
+    "districtId": "930304"
+  },
+  {
+    "id": "9303042003",
+    "name": "MEMEMU",
+    "districtId": "930304"
+  },
+  {
+    "id": "9303042004",
+    "name": "GIMIKYA",
+    "districtId": "930304"
+  },
+  {
+    "id": "9303042005",
+    "name": "BANAMEPE",
+    "districtId": "930304"
+  },
+  {
+    "id": "9303042006",
+    "name": "YODOM",
+    "districtId": "930304"
+  },
+  {
+    "id": "9303042007",
+    "name": "ISYAMAN",
+    "districtId": "930304"
+  }
+]

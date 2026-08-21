@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3401021008",
+    "name": "WATES",
+    "districtId": "340102"
+  },
+  {
+    "id": "3401022001",
+    "name": "KARANGWUNI",
+    "districtId": "340102"
+  },
+  {
+    "id": "3401022002",
+    "name": "SOGAN",
+    "districtId": "340102"
+  },
+  {
+    "id": "3401022003",
+    "name": "KULWARU",
+    "districtId": "340102"
+  },
+  {
+    "id": "3401022004",
+    "name": "NGESTIHARJO",
+    "districtId": "340102"
+  },
+  {
+    "id": "3401022005",
+    "name": "BENDUNGAN",
+    "districtId": "340102"
+  },
+  {
+    "id": "3401022006",
+    "name": "TRIHARJO",
+    "districtId": "340102"
+  },
+  {
+    "id": "3401022007",
+    "name": "GIRIPENI",
+    "districtId": "340102"
+  }
+]

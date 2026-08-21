@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1405051001",
+    "name": "LANGGAM",
+    "districtId": "140505"
+  },
+  {
+    "id": "1405052002",
+    "name": "TAMBAK",
+    "districtId": "140505"
+  },
+  {
+    "id": "1405052003",
+    "name": "PENARIKAN",
+    "districtId": "140505"
+  },
+  {
+    "id": "1405052004",
+    "name": "SEGATI",
+    "districtId": "140505"
+  },
+  {
+    "id": "1405052005",
+    "name": "SOTOL",
+    "districtId": "140505"
+  },
+  {
+    "id": "1405052006",
+    "name": "PANGKALAN GONDAI",
+    "districtId": "140505"
+  },
+  {
+    "id": "1405052007",
+    "name": "LANGKAN",
+    "districtId": "140505"
+  },
+  {
+    "id": "1405052008",
+    "name": "PADANG LUAS",
+    "districtId": "140505"
+  }
+]

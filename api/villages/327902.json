@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3279021001",
+    "name": "HEGARSARI",
+    "districtId": "327902"
+  },
+  {
+    "id": "3279021002",
+    "name": "PATARUMAN",
+    "districtId": "327902"
+  },
+  {
+    "id": "3279022003",
+    "name": "MULYASARI",
+    "districtId": "327902"
+  },
+  {
+    "id": "3279022004",
+    "name": "BATULAWANG",
+    "districtId": "327902"
+  },
+  {
+    "id": "3279022005",
+    "name": "KARYAMUKTI",
+    "districtId": "327902"
+  },
+  {
+    "id": "3279022006",
+    "name": "BINANGUN",
+    "districtId": "327902"
+  },
+  {
+    "id": "3279022007",
+    "name": "SUKAMUKTI",
+    "districtId": "327902"
+  },
+  {
+    "id": "3279022008",
+    "name": "SINARTANJUNG",
+    "districtId": "327902"
+  }
+]

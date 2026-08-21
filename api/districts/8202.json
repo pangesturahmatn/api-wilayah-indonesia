@@ -1,0 +1,52 @@
+[
+  {
+    "id": "820201",
+    "name": "WEDA",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820202",
+    "name": "PATANI",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820203",
+    "name": "PULAU GEBE",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820204",
+    "name": "WEDA UTARA",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820205",
+    "name": "WEDA SELATAN",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820206",
+    "name": "PATANI UTARA",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820207",
+    "name": "WEDA TENGAH",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820208",
+    "name": "PATANI BARAT",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820209",
+    "name": "WEDA TIMUR",
+    "regencyId": "8202"
+  },
+  {
+    "id": "820210",
+    "name": "PATANI TIMUR",
+    "regencyId": "8202"
+  }
+]

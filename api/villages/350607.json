@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3506072001",
+    "name": "SEMPU",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072002",
+    "name": "PANDANTOYO",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072003",
+    "name": "MARGOURIP",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072004",
+    "name": "BEDALI",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072005",
+    "name": "KUNJANG",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072006",
+    "name": "MANGGIS",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072007",
+    "name": "NGANCAR",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072008",
+    "name": "SUGIHWARAS",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072009",
+    "name": "BABADAN",
+    "districtId": "350607"
+  },
+  {
+    "id": "3506072010",
+    "name": "JAGUL",
+    "districtId": "350607"
+  }
+]

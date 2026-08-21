@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1272021001",
+    "name": "DWIKORA",
+    "districtId": "127202"
+  },
+  {
+    "id": "1272021002",
+    "name": "PROKLAMASI",
+    "districtId": "127202"
+  },
+  {
+    "id": "1272021003",
+    "name": "BANTAN",
+    "districtId": "127202"
+  },
+  {
+    "id": "1272021004",
+    "name": "TIMBANG GALUNG",
+    "districtId": "127202"
+  },
+  {
+    "id": "1272021005",
+    "name": "SIMARITO",
+    "districtId": "127202"
+  },
+  {
+    "id": "1272021006",
+    "name": "SIPINGGOLPINGGOL",
+    "districtId": "127202"
+  },
+  {
+    "id": "1272021007",
+    "name": "BANJAR",
+    "districtId": "127202"
+  },
+  {
+    "id": "1272021008",
+    "name": "TELADAN",
+    "districtId": "127202"
+  }
+]

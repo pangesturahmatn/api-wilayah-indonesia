@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1101112001",
+    "name": "TENGAH PEULUMAT",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112002",
+    "name": "PAYA PEULUMAT",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112003",
+    "name": "PADANG PEULUMAT",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112004",
+    "name": "AUR PEULUMAT",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112005",
+    "name": "LIMAU SARING",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112006",
+    "name": "BEUTONG",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112007",
+    "name": "PEUNEULOP",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112008",
+    "name": "GUNUNG ROTAN",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112009",
+    "name": "KEUMUMU HILIR",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112010",
+    "name": "KEUMUMU HULU",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112011",
+    "name": "KEUMUMU SEBERANG",
+    "districtId": "110111"
+  },
+  {
+    "id": "1101112012",
+    "name": "SAWANG INDAH",
+    "districtId": "110111"
+  }
+]

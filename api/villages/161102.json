@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1611021018",
+    "name": "BERUGE ILIR",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611021030",
+    "name": "PENDOPO",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611021031",
+    "name": "PAGAR TENGAH",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022001",
+    "name": "JARAKAN",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022002",
+    "name": "BANDAR AGUNG",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022003",
+    "name": "LUBUK SEPANG",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022004",
+    "name": "LUBUK LAYANG",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022005",
+    "name": "NANJUNGAN",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022006",
+    "name": "TANJUNG ERAN",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022007",
+    "name": "TANJUNG RAMAN",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022020",
+    "name": "BAYAU",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022022",
+    "name": "GN. MERAKSA BARU",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022023",
+    "name": "LANDUR",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022024",
+    "name": "MUARA KARANG",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022025",
+    "name": "SARANG BULAN",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022026",
+    "name": "TANJUNG BARU",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022027",
+    "name": "BATU CAWANG",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022028",
+    "name": "MANGGILAN",
+    "districtId": "161102"
+  },
+  {
+    "id": "1611022029",
+    "name": "GN MERAKASA LAMA",
+    "districtId": "161102"
+  }
+]

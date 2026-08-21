@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1707112001",
+    "name": "EMBONG",
+    "districtId": "170711"
+  },
+  {
+    "id": "1707112002",
+    "name": "EMBONG I",
+    "districtId": "170711"
+  },
+  {
+    "id": "1707112003",
+    "name": "KOTA BARU",
+    "districtId": "170711"
+  },
+  {
+    "id": "1707112004",
+    "name": "KOTA AGUNG",
+    "districtId": "170711"
+  },
+  {
+    "id": "1707112005",
+    "name": "LEMEU",
+    "districtId": "170711"
+  },
+  {
+    "id": "1707112006",
+    "name": "PANGKALAN",
+    "districtId": "170711"
+  },
+  {
+    "id": "1707112007",
+    "name": "TANGUA",
+    "districtId": "170711"
+  }
+]

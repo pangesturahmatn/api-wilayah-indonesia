@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3207042001",
+    "name": "GUNUNGSARI",
+    "districtId": "320704"
+  },
+  {
+    "id": "3207042002",
+    "name": "SADANANYA",
+    "districtId": "320704"
+  },
+  {
+    "id": "3207042003",
+    "name": "WERASARI",
+    "districtId": "320704"
+  },
+  {
+    "id": "3207042004",
+    "name": "MANGKUBUMI",
+    "districtId": "320704"
+  },
+  {
+    "id": "3207042005",
+    "name": "TANJUNGSARI",
+    "districtId": "320704"
+  },
+  {
+    "id": "3207042006",
+    "name": "BENDASARI",
+    "districtId": "320704"
+  },
+  {
+    "id": "3207042007",
+    "name": "SUKAJADI",
+    "districtId": "320704"
+  },
+  {
+    "id": "3207042008",
+    "name": "MEKARJADI",
+    "districtId": "320704"
+  }
+]

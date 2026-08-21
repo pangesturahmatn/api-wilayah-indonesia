@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1405041001",
+    "name": "PANGKALAN LESUNG",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042002",
+    "name": "DUSUN TUA",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042003",
+    "name": "GENDUANG",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042004",
+    "name": "MAYANG SARI",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042005",
+    "name": "RAWANG SARI",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042006",
+    "name": "MULYA SUBUR",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042007",
+    "name": "SARI MULYA",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042008",
+    "name": "SARI MAKMUR",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042009",
+    "name": "TANJUNG KUYO",
+    "districtId": "140504"
+  },
+  {
+    "id": "1405042010",
+    "name": "PESAGUAN",
+    "districtId": "140504"
+  }
+]

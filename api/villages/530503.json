@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5305031001",
+    "name": "MORU",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032002",
+    "name": "PROBUR",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032007",
+    "name": "MORBA",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032008",
+    "name": "PINTUMAS",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032009",
+    "name": "WOLWAL",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032010",
+    "name": "HALERMAN",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032013",
+    "name": "KAFELULANG",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032014",
+    "name": "MORAMAM",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032015",
+    "name": "PAILELANG",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032016",
+    "name": "WOLWAL BARAT",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032017",
+    "name": "WOLWAL TENGAH",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032018",
+    "name": "WOLWAL SELATAN",
+    "districtId": "530503"
+  },
+  {
+    "id": "5305032019",
+    "name": "PROBUR UTARA",
+    "districtId": "530503"
+  }
+]

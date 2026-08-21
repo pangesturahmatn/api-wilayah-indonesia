@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3202102001",
+    "name": "CIKEMBAR",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102002",
+    "name": "PARAKANLIMA",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102003",
+    "name": "BOJONG",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102004",
+    "name": "CIMANGGU",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102005",
+    "name": "BOJONGKEMBAR",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102006",
+    "name": "SUKAMAJU",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102007",
+    "name": "CIBATU",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102008",
+    "name": "KERTARAHARJA",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102009",
+    "name": "SUKAMULYA",
+    "districtId": "320210"
+  },
+  {
+    "id": "3202102010",
+    "name": "BOJONGRAHARJA",
+    "districtId": "320210"
+  }
+]

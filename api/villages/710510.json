@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7105101004",
+    "name": "BUYUNGON",
+    "districtId": "710510"
+  },
+  {
+    "id": "7105101005",
+    "name": "RANOYAPO",
+    "districtId": "710510"
+  },
+  {
+    "id": "7105101006",
+    "name": "UWURAN I",
+    "districtId": "710510"
+  },
+  {
+    "id": "7105101007",
+    "name": "UWURAN II",
+    "districtId": "710510"
+  },
+  {
+    "id": "7105101008",
+    "name": "LEWET",
+    "districtId": "710510"
+  },
+  {
+    "id": "7105101010",
+    "name": "BITUNG",
+    "districtId": "710510"
+  },
+  {
+    "id": "7105102009",
+    "name": "RANOKETANG TUA",
+    "districtId": "710510"
+  },
+  {
+    "id": "7105102018",
+    "name": "KILOMETER 3",
+    "districtId": "710510"
+  }
+]

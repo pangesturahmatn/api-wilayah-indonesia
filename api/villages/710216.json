@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7102161001",
+    "name": "SUMALANGKA",
+    "districtId": "710216"
+  },
+  {
+    "id": "7102161002",
+    "name": "SASARAN",
+    "districtId": "710216"
+  },
+  {
+    "id": "7102161003",
+    "name": "KAMPUNG JAWA",
+    "districtId": "710216"
+  },
+  {
+    "id": "7102161004",
+    "name": "WULAUAN",
+    "districtId": "710216"
+  },
+  {
+    "id": "7102161005",
+    "name": "MARAWAS",
+    "districtId": "710216"
+  },
+  {
+    "id": "7102162006",
+    "name": "TONSEA LAMA",
+    "districtId": "710216"
+  },
+  {
+    "id": "7102162007",
+    "name": "KEMBUAN",
+    "districtId": "710216"
+  },
+  {
+    "id": "7102162008",
+    "name": "KEMBUAN SATU",
+    "districtId": "710216"
+  }
+]

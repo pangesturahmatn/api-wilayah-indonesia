@@ -1,0 +1,312 @@
+[
+  {
+    "id": "1220041001",
+    "name": "PASAR GUNUNG TUA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042008",
+    "name": "LUBUK TOROP",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042012",
+    "name": "TANJUNG MARULAK",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042013",
+    "name": "AMBASANG NATIGOR",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042014",
+    "name": "NAPAGADUNG LAUT",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042015",
+    "name": "RAMPA JAE",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042016",
+    "name": "RAMPA JULU",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042017",
+    "name": "MANANTI",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042018",
+    "name": "PARAN PADANG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042019",
+    "name": "RAHUNING JAE",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042020",
+    "name": "BOTUNG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042021",
+    "name": "SIGIMBAL",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042022",
+    "name": "DOLOK SAE",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042023",
+    "name": "SIMASI",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042024",
+    "name": "SIHAPAS HAPAS",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042025",
+    "name": "SUNGAI TOLANG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042026",
+    "name": "LOSUNG BATU",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042027",
+    "name": "BATU MAMAK",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042028",
+    "name": "SAMPURAN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042029",
+    "name": "GUNUNG TUA BARU",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042030",
+    "name": "SIBATANG KAYU",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042031",
+    "name": "AEK SUHAT",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042038",
+    "name": "GUNUNG TUA TONGA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042039",
+    "name": "GUNUNG TUA JAE",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042040",
+    "name": "GUNUNG TUA JULU",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042041",
+    "name": "HUTALOMBANG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042042",
+    "name": "BATANG BARUHAR JULU",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042043",
+    "name": "BATANG BARUHAR JAE",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042044",
+    "name": "PURBA SINOMBA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042045",
+    "name": "HAMBIRI",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042046",
+    "name": "SOSOPAN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042047",
+    "name": "PAGARAN SINGKAM",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042048",
+    "name": "PAGARAN TONGA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042049",
+    "name": "SIBAGASI",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042050",
+    "name": "BATU TAMBUN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042051",
+    "name": "TANJUNG TIRAM",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042052",
+    "name": "GAROGA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042053",
+    "name": "HAJORAN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042054",
+    "name": "BATU SUNDUNG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042055",
+    "name": "GARONGGANG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042056",
+    "name": "NABONGGAL",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042057",
+    "name": "LIANG HASONA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042058",
+    "name": "SIMANDIANGIN DOLOK",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042059",
+    "name": "SIMANDIANGIN LOMBANG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042060",
+    "name": "PADANG GARUGUR",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042061",
+    "name": "SIMANOSOR",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042062",
+    "name": "SIGAMA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042063",
+    "name": "SIGAMA UJUNG GADING",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042064",
+    "name": "PARLIMBATAN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042065",
+    "name": "SABA SITAHUL TAHUL",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042066",
+    "name": "SABA BANGUNAN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042067",
+    "name": "SIDINGKAT",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042069",
+    "name": "GUNUNG MANAON II",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042070",
+    "name": "PURBA TUA",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042071",
+    "name": "SUNGAI DURIAN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042072",
+    "name": "SUNGAI OROSAN",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042073",
+    "name": "HUTAIMBARU II",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042074",
+    "name": "SIOMBOB",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042075",
+    "name": "AEK GAMBIR",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042076",
+    "name": "BUKIT RAYA SORDANG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042077",
+    "name": "AEK JANGKANG",
+    "districtId": "122004"
+  },
+  {
+    "id": "1220042078",
+    "name": "SIMBOLON",
+    "districtId": "122004"
+  }
+]

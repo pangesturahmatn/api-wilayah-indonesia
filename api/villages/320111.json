@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3201112001",
+    "name": "CIDOKOM",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112002",
+    "name": "PADURENAN",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112003",
+    "name": "PENGASINAN",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112004",
+    "name": "CURUG",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112005",
+    "name": "GUNUNGSINDUR",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112006",
+    "name": "JAMPANG",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112007",
+    "name": "CIBADUNG",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112008",
+    "name": "CIBINONG",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112009",
+    "name": "RAWAKALONG",
+    "districtId": "320111"
+  },
+  {
+    "id": "3201112010",
+    "name": "PABUARAN",
+    "districtId": "320111"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8203042001",
+    "name": "SOA-SIO",
+    "districtId": "820304"
+  },
+  {
+    "id": "8203042002",
+    "name": "PUNE",
+    "districtId": "820304"
+  },
+  {
+    "id": "8203042003",
+    "name": "MAMUYA",
+    "districtId": "820304"
+  },
+  {
+    "id": "8203042016",
+    "name": "TOWEKA",
+    "districtId": "820304"
+  },
+  {
+    "id": "8203042024",
+    "name": "SIMAU",
+    "districtId": "820304"
+  },
+  {
+    "id": "8203042031",
+    "name": "BARATAKU",
+    "districtId": "820304"
+  },
+  {
+    "id": "8203042032",
+    "name": "TOWARA",
+    "districtId": "820304"
+  }
+]

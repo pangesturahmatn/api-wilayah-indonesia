@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6305122001",
+    "name": "TARUNGIN",
+    "districtId": "630512"
+  },
+  {
+    "id": "6305122002",
+    "name": "MATANG BATAS",
+    "districtId": "630512"
+  },
+  {
+    "id": "6305122003",
+    "name": "HATUNGUN",
+    "districtId": "630512"
+  },
+  {
+    "id": "6305122004",
+    "name": "BURAKAI",
+    "districtId": "630512"
+  },
+  {
+    "id": "6305122005",
+    "name": "BATU HAPU",
+    "districtId": "630512"
+  },
+  {
+    "id": "6305122006",
+    "name": "KAMBANG KUNING",
+    "districtId": "630512"
+  },
+  {
+    "id": "6305122007",
+    "name": "ASAM RANDAH",
+    "districtId": "630512"
+  },
+  {
+    "id": "6305122008",
+    "name": "BAGAK",
+    "districtId": "630512"
+  }
+]

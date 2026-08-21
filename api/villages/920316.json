@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9203162001",
+    "name": "SALAKITI",
+    "districtId": "920316"
+  },
+  {
+    "id": "9203162002",
+    "name": "TAWAR",
+    "districtId": "920316"
+  },
+  {
+    "id": "9203162003",
+    "name": "GAR",
+    "districtId": "920316"
+  },
+  {
+    "id": "9203162004",
+    "name": "RUMBATI",
+    "districtId": "920316"
+  },
+  {
+    "id": "9203162005",
+    "name": "WERFRA",
+    "districtId": "920316"
+  },
+  {
+    "id": "9203162006",
+    "name": "TANEHAMUR",
+    "districtId": "920316"
+  },
+  {
+    "id": "9203162007",
+    "name": "SENGKITI",
+    "districtId": "920316"
+  },
+  {
+    "id": "9203162008",
+    "name": "TWOOTKINDIK",
+    "districtId": "920316"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1507111001",
+    "name": "SIMPANG",
+    "districtId": "150711"
+  },
+  {
+    "id": "1507112002",
+    "name": "RANTAU RASAU",
+    "districtId": "150711"
+  },
+  {
+    "id": "1507112003",
+    "name": "RANTAU MAKMUR",
+    "districtId": "150711"
+  },
+  {
+    "id": "1507112004",
+    "name": "SUNGAI RAMBUT",
+    "districtId": "150711"
+  },
+  {
+    "id": "1507112005",
+    "name": "RAWASARI",
+    "districtId": "150711"
+  },
+  {
+    "id": "1507112006",
+    "name": "TELAGA LIMO",
+    "districtId": "150711"
+  }
+]

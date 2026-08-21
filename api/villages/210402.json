@@ -1,0 +1,62 @@
+[
+  {
+    "id": "2104021010",
+    "name": "DAIK",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104021020",
+    "name": "DAIK SEPINCAN",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022001",
+    "name": "PEKAJANG",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022002",
+    "name": "KELOMBOK",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022003",
+    "name": "MEPAR",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022006",
+    "name": "KELUMU",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022007",
+    "name": "MENTUDA",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022008",
+    "name": "MERAWANG",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022009",
+    "name": "PANGGAK DARAT",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022011",
+    "name": "PANGGAK LAUT",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022012",
+    "name": "MUSAI",
+    "districtId": "210402"
+  },
+  {
+    "id": "2104022019",
+    "name": "NEREKEH",
+    "districtId": "210402"
+  }
+]

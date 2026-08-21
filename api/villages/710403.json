@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7104032003",
+    "name": "ALO",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032004",
+    "name": "NUNU",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032005",
+    "name": "RAINIS",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032006",
+    "name": "BANTANE",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032007",
+    "name": "TABANG",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032014",
+    "name": "PARANGEN",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032015",
+    "name": "BANTANE UTARA",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032018",
+    "name": "TABANG BARAT",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032020",
+    "name": "NUNU UTARA",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032021",
+    "name": "RAINIS BATUPENGA",
+    "districtId": "710403"
+  },
+  {
+    "id": "7104032022",
+    "name": "ALO UTARA",
+    "districtId": "710403"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "1107162001",
+    "name": "TIJUE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162002",
+    "name": "LAMPEUDEU TUNONG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162003",
+    "name": "PUUK",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162004",
+    "name": "LAMPEUDUE BAROH",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162005",
+    "name": "PAYA",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162006",
+    "name": "MESJID RUNTOH",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162007",
+    "name": "DAYAH TEUNGOH",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162008",
+    "name": "BAROH",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162009",
+    "name": "DAYAH TANOH",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162010",
+    "name": "COT GEUNDUEK",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162011",
+    "name": "TUMPOK LAWEUNG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162012",
+    "name": "ULEE CEUE KEULIBEUT",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162013",
+    "name": "KEUDEE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162014",
+    "name": "ULEE TUTUE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162015",
+    "name": "DAYAH TUTONG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162016",
+    "name": "LAMPOH LADA",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162017",
+    "name": "KEUNIREE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162018",
+    "name": "TUMPOK 40",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162019",
+    "name": "COT TEUNGOH",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162020",
+    "name": "COT RHENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162021",
+    "name": "LABUI",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162022",
+    "name": "GAMPONG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162023",
+    "name": "PULO PISANG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162024",
+    "name": "LAMKUTA",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162025",
+    "name": "KAMPONG PUKAT",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162026",
+    "name": "KAMPONG BARAT",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162027",
+    "name": "PALOH",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162028",
+    "name": "KAMPONG BARO",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162029",
+    "name": "PULO BUBEE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162030",
+    "name": "TIBANG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162031",
+    "name": "RAWA",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162032",
+    "name": "PEUKAN BARO",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162033",
+    "name": "MANCANG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162034",
+    "name": "GAJAH AYEE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162035",
+    "name": "LHOK KEUTAPANG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162036",
+    "name": "DALUENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162037",
+    "name": "ULEE CEUE TEUBENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162038",
+    "name": "MEUCAT TEUBENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162039",
+    "name": "DAYAH TEUBENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162040",
+    "name": "TANJONG TEUBENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162041",
+    "name": "JAWA TEUBENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162042",
+    "name": "BAYU TEUBENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162043",
+    "name": "ABO TEUBENG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162044",
+    "name": "KEUTAPANG SANGGEUE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162045",
+    "name": "KRUENG DHOE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162046",
+    "name": "SIRONG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162047",
+    "name": "KEUTUMBU",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162048",
+    "name": "JEUMPA",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162049",
+    "name": "RAYA SANGGEUE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162050",
+    "name": "JEULEUPEE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162051",
+    "name": "UJONG LANGGO",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162052",
+    "name": "COT GLUMPANG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162053",
+    "name": "SEURIWEUK",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162054",
+    "name": "MESJID UTUE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162055",
+    "name": "LEUBUE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162056",
+    "name": "BATEE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162057",
+    "name": "RAYA UTEU",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162058",
+    "name": "SEUKEUMBROK",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162059",
+    "name": "BIE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162060",
+    "name": "BLANG KULA",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162061",
+    "name": "ALUE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162062",
+    "name": "SEUKEE",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162063",
+    "name": "PAYA LINTEUNG",
+    "districtId": "110716"
+  },
+  {
+    "id": "1107162064",
+    "name": "PULI",
+    "districtId": "110716"
+  }
+]

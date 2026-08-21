@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3503072001",
+    "name": "NGADIMULYO",
+    "districtId": "350307"
+  },
+  {
+    "id": "3503072002",
+    "name": "BOGORAN",
+    "districtId": "350307"
+  },
+  {
+    "id": "3503072003",
+    "name": "TIMAHAN",
+    "districtId": "350307"
+  },
+  {
+    "id": "3503072004",
+    "name": "BENDOAGUNG",
+    "districtId": "350307"
+  },
+  {
+    "id": "3503072005",
+    "name": "KARANGREJO",
+    "districtId": "350307"
+  },
+  {
+    "id": "3503072006",
+    "name": "SUGIHAN",
+    "districtId": "350307"
+  },
+  {
+    "id": "3503072007",
+    "name": "SENDEN",
+    "districtId": "350307"
+  }
+]

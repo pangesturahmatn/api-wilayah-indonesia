@@ -1,0 +1,57 @@
+[
+  {
+    "id": "6202011009",
+    "name": "KOTA BESI HULU",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202011010",
+    "name": "KOTA BESI HILIR",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012003",
+    "name": "PALANGAN",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012004",
+    "name": "HANJALIPAN",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012005",
+    "name": "SIMPUR",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012006",
+    "name": "PAMALIAN",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012007",
+    "name": "CAMBA",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012008",
+    "name": "KANDAN",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012012",
+    "name": "BAJARUM",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012015",
+    "name": "RASAU TUMBUH",
+    "districtId": "620201"
+  },
+  {
+    "id": "6202012017",
+    "name": "SOREN",
+    "districtId": "620201"
+  }
+]

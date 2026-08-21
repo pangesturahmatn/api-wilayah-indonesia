@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1207212001",
+    "name": "LANTASAN BARU",
+    "districtId": "120721"
+  },
+  {
+    "id": "1207212002",
+    "name": "PATUMBAK I",
+    "districtId": "120721"
+  },
+  {
+    "id": "1207212003",
+    "name": "PATUMBAK II",
+    "districtId": "120721"
+  },
+  {
+    "id": "1207212004",
+    "name": "LANTASAN LAMA",
+    "districtId": "120721"
+  },
+  {
+    "id": "1207212005",
+    "name": "SIGARA-GARA",
+    "districtId": "120721"
+  },
+  {
+    "id": "1207212006",
+    "name": "MARINDAL I",
+    "districtId": "120721"
+  },
+  {
+    "id": "1207212007",
+    "name": "MARINDAL II",
+    "districtId": "120721"
+  },
+  {
+    "id": "1207212008",
+    "name": "PATUMBAK KAMPUNG",
+    "districtId": "120721"
+  }
+]

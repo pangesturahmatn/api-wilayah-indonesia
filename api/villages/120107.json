@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1201071001",
+    "name": "TAPIAN NAULI II",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072002",
+    "name": "TAPIAN NAULI I",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072003",
+    "name": "TAPIAN NAULI III",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072004",
+    "name": "TAPIAN NAULI IV",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072005",
+    "name": "ALOBAN BAIR",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072006",
+    "name": "MELA DOLOK",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072007",
+    "name": "MELA I",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072008",
+    "name": "MELA II",
+    "districtId": "120107"
+  },
+  {
+    "id": "1201072009",
+    "name": "BAIR",
+    "districtId": "120107"
+  }
+]

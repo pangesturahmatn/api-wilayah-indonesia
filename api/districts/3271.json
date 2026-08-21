@@ -1,0 +1,32 @@
+[
+  {
+    "id": "327101",
+    "name": "BOGOR SELATAN",
+    "regencyId": "3271"
+  },
+  {
+    "id": "327102",
+    "name": "BOGOR TIMUR",
+    "regencyId": "3271"
+  },
+  {
+    "id": "327103",
+    "name": "BOGOR TENGAH",
+    "regencyId": "3271"
+  },
+  {
+    "id": "327104",
+    "name": "BOGOR BARAT",
+    "regencyId": "3271"
+  },
+  {
+    "id": "327105",
+    "name": "BOGOR UTARA",
+    "regencyId": "3271"
+  },
+  {
+    "id": "327106",
+    "name": "TANAH SAREAL",
+    "regencyId": "3271"
+  }
+]

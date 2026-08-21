@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7208212001",
+    "name": "BOLANO",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212002",
+    "name": "BOLANO TENGAH",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212003",
+    "name": "BOLANO BARAT",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212004",
+    "name": "BOLANO UTARA",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212005",
+    "name": "BAJO",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212006",
+    "name": "SRITABAANG",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212007",
+    "name": "BERINGIN JAYA",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212008",
+    "name": "WANAMUKTI",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212009",
+    "name": "WANAMUKTI UTARA",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212010",
+    "name": "LEMBAH BOMBAN",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212011",
+    "name": "SIDOMUKTI",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212012",
+    "name": "WANAMUKTI BARAT",
+    "districtId": "720821"
+  },
+  {
+    "id": "7208212013",
+    "name": "SAMA BAHARI",
+    "districtId": "720821"
+  }
+]

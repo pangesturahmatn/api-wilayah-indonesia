@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1172012004",
+    "name": "KRUENG RAYA",
+    "districtId": "117201"
+  },
+  {
+    "id": "1172012005",
+    "name": "ANEUK LAOT",
+    "districtId": "117201"
+  },
+  {
+    "id": "1172012006",
+    "name": "KUTA TIMU",
+    "districtId": "117201"
+  },
+  {
+    "id": "1172012007",
+    "name": "KUTA BARAT",
+    "districtId": "117201"
+  },
+  {
+    "id": "1172012008",
+    "name": "KUTA ATEUH",
+    "districtId": "117201"
+  }
+]

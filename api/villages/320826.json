@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3208262001",
+    "name": "CITAPEN",
+    "districtId": "320826"
+  },
+  {
+    "id": "3208262002",
+    "name": "PASIRAGUNG",
+    "districtId": "320826"
+  },
+  {
+    "id": "3208262003",
+    "name": "TUNDAGAN",
+    "districtId": "320826"
+  },
+  {
+    "id": "3208262004",
+    "name": "BUNIGEULIS",
+    "districtId": "320826"
+  },
+  {
+    "id": "3208262005",
+    "name": "HANTARA",
+    "districtId": "320826"
+  },
+  {
+    "id": "3208262006",
+    "name": "PAKAPASANGIRANG",
+    "districtId": "320826"
+  },
+  {
+    "id": "3208262007",
+    "name": "CIKONDANG",
+    "districtId": "320826"
+  },
+  {
+    "id": "3208262008",
+    "name": "PAKAPASANHILIR",
+    "districtId": "320826"
+  }
+]

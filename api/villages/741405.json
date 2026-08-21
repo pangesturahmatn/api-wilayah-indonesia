@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7414051004",
+    "name": "TALAGA SATU",
+    "districtId": "741405"
+  },
+  {
+    "id": "7414052001",
+    "name": "KOKOE",
+    "districtId": "741405"
+  },
+  {
+    "id": "7414052002",
+    "name": "TALAGA BESAR",
+    "districtId": "741405"
+  },
+  {
+    "id": "7414052003",
+    "name": "TALAGA II",
+    "districtId": "741405"
+  },
+  {
+    "id": "7414052005",
+    "name": "WULU",
+    "districtId": "741405"
+  },
+  {
+    "id": "7414052006",
+    "name": "LIWULOMPONA",
+    "districtId": "741405"
+  },
+  {
+    "id": "7414052007",
+    "name": "PANGILIA",
+    "districtId": "741405"
+  }
+]

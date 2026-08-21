@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1208171015",
+    "name": "SERBELAWAN",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208171016",
+    "name": "AMAN SARI",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172001",
+    "name": "SILENDUK",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172002",
+    "name": "BAH TOBU",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172003",
+    "name": "BANDAR SELAMAT",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172004",
+    "name": "DOLOK ILIR I",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172005",
+    "name": "DOLOK ILIR II",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172006",
+    "name": "BAHUNG KAHEAN",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172007",
+    "name": "DOLOK MAINU",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172008",
+    "name": "DOLOK MERANGIR I",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172009",
+    "name": "DOLOK MERANGIR II",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172010",
+    "name": "KAHEAN",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172011",
+    "name": "DOLOK TENERA",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172012",
+    "name": "DOLOK KATARAN",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172013",
+    "name": "PADANG MAINU",
+    "districtId": "120817"
+  },
+  {
+    "id": "1208172014",
+    "name": "BAHUNG HULUAN",
+    "districtId": "120817"
+  }
+]

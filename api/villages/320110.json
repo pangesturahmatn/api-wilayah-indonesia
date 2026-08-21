@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3201102001",
+    "name": "PARUNG",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102002",
+    "name": "IWUL",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102003",
+    "name": "BOJONG SEMPU",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102004",
+    "name": "WARU",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102005",
+    "name": "COGREG",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102006",
+    "name": "PAMEGARSARI",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102007",
+    "name": "WARU JAYA",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102008",
+    "name": "BOJONG INDAH",
+    "districtId": "320110"
+  },
+  {
+    "id": "3201102009",
+    "name": "JABON MEKAR",
+    "districtId": "320110"
+  }
+]

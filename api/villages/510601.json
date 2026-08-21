@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5106012001",
+    "name": "APUAN",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012002",
+    "name": "DEMULIH",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012003",
+    "name": "ABUAN",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012004",
+    "name": "SUSUT",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012005",
+    "name": "SULAHAN",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012006",
+    "name": "PENGLUMBARAN",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012007",
+    "name": "TIGA",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012008",
+    "name": "SELAT",
+    "districtId": "510601"
+  },
+  {
+    "id": "5106012009",
+    "name": "PENGIANGAN",
+    "districtId": "510601"
+  }
+]

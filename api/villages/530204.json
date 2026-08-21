@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5302042001",
+    "name": "BILLA",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042002",
+    "name": "OELET",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042004",
+    "name": "PISAN",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042005",
+    "name": "MAULEUM",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042007",
+    "name": "NIFUKIU",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042008",
+    "name": "MNELAANEN",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042009",
+    "name": "TELUK",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042016",
+    "name": "SINI",
+    "districtId": "530204"
+  },
+  {
+    "id": "5302042017",
+    "name": "TLIU",
+    "districtId": "530204"
+  }
+]

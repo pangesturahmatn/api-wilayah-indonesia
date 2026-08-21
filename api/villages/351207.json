@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3512071002",
+    "name": "PATOKAN",
+    "districtId": "351207"
+  },
+  {
+    "id": "3512071003",
+    "name": "DAWUHAN",
+    "districtId": "351207"
+  },
+  {
+    "id": "3512072001",
+    "name": "KALIBAGOR",
+    "districtId": "351207"
+  },
+  {
+    "id": "3512072004",
+    "name": "KOTAKAN",
+    "districtId": "351207"
+  },
+  {
+    "id": "3512072005",
+    "name": "TALKANDANG",
+    "districtId": "351207"
+  },
+  {
+    "id": "3512072006",
+    "name": "OLEAN",
+    "districtId": "351207"
+  }
+]

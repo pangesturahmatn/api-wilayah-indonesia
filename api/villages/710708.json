@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7107082001",
+    "name": "SILIAN",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082002",
+    "name": "SILIAN UTARA",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082003",
+    "name": "SILIAN SATU",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082004",
+    "name": "SILIAN SELATAN",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082005",
+    "name": "SILIAN DUA",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082006",
+    "name": "SILIAN TENGAH",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082007",
+    "name": "SILIAN TIGA",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082008",
+    "name": "SILIAN BARAT",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082009",
+    "name": "SILIAN KOTA",
+    "districtId": "710708"
+  },
+  {
+    "id": "7107082010",
+    "name": "SILIAN TIMUR",
+    "districtId": "710708"
+  }
+]

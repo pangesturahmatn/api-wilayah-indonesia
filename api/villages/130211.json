@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1302112001",
+    "name": "SUMANI",
+    "districtId": "130211"
+  },
+  {
+    "id": "1302112002",
+    "name": "TIKALAK",
+    "districtId": "130211"
+  },
+  {
+    "id": "1302112003",
+    "name": "KOTO SANI",
+    "districtId": "130211"
+  },
+  {
+    "id": "1302112004",
+    "name": "SINGKARAK",
+    "districtId": "130211"
+  },
+  {
+    "id": "1302112005",
+    "name": "ARIPAN",
+    "districtId": "130211"
+  },
+  {
+    "id": "1302112006",
+    "name": "KACANG",
+    "districtId": "130211"
+  },
+  {
+    "id": "1302112007",
+    "name": "TANJUNG ALAI",
+    "districtId": "130211"
+  },
+  {
+    "id": "1302112008",
+    "name": "SANIANGBAKA",
+    "districtId": "130211"
+  }
+]

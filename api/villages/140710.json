@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1407101001",
+    "name": "BANGKO KANAN",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407101006",
+    "name": "BANGKO KIRI",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102002",
+    "name": "BANGKO JAYA",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102003",
+    "name": "BANGKO SEMPURNA",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102004",
+    "name": "BANGKO BAKTI",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102005",
+    "name": "BANGKO PUSAKO",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102007",
+    "name": "SEI MANASIB",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102008",
+    "name": "TELUK BANO I",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102009",
+    "name": "BANGKO MAKMUR",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102010",
+    "name": "PEMATANG DAMAR",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102011",
+    "name": "PEMATANG IBUL",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102012",
+    "name": "BANGKO PERMATA",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102013",
+    "name": "BANGKO MUKTI",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102014",
+    "name": "BANGKO LESTARI",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102015",
+    "name": "BANGKO BALAM",
+    "districtId": "140710"
+  },
+  {
+    "id": "1407102016",
+    "name": "BANGKO MAS RAYA",
+    "districtId": "140710"
+  }
+]

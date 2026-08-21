@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9103022001",
+    "name": "NOLOKLA",
+    "districtId": "910302"
+  },
+  {
+    "id": "9103022002",
+    "name": "PUAI",
+    "districtId": "910302"
+  },
+  {
+    "id": "9103022004",
+    "name": "ASEI BESAR",
+    "districtId": "910302"
+  },
+  {
+    "id": "9103022006",
+    "name": "NENDALI",
+    "districtId": "910302"
+  },
+  {
+    "id": "9103023003",
+    "name": "DESA ADAT AYAPO",
+    "districtId": "910302"
+  },
+  {
+    "id": "9103023005",
+    "name": "DESA ADAT KLEUWBLOU",
+    "districtId": "910302"
+  },
+  {
+    "id": "9103023007",
+    "name": "DESA ADAT YOKIWA",
+    "districtId": "910302"
+  }
+]

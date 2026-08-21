@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3301012001",
+    "name": "TAMBAKREJA",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012002",
+    "name": "BUMIREJA",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012003",
+    "name": "CIKLAPA",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012004",
+    "name": "KEDUNGREJA",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012005",
+    "name": "TAMBAKSARI",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012006",
+    "name": "REJAMULYA",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012007",
+    "name": "SIDANEGARA",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012008",
+    "name": "KALIWUNGU",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012009",
+    "name": "JATISARI",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012010",
+    "name": "BANGUNREJA",
+    "districtId": "330101"
+  },
+  {
+    "id": "3301012011",
+    "name": "BOJONGSARI",
+    "districtId": "330101"
+  }
+]

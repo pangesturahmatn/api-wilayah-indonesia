@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3172031001",
+    "name": "KOJA",
+    "districtId": "317203"
+  },
+  {
+    "id": "3172031002",
+    "name": "TUGU UTARA",
+    "districtId": "317203"
+  },
+  {
+    "id": "3172031003",
+    "name": "LAGOA",
+    "districtId": "317203"
+  },
+  {
+    "id": "3172031004",
+    "name": "RAWA BADAK UTARA",
+    "districtId": "317203"
+  },
+  {
+    "id": "3172031005",
+    "name": "TUGU SELATAN",
+    "districtId": "317203"
+  },
+  {
+    "id": "3172031006",
+    "name": "RAWA BADAK SELATAN",
+    "districtId": "317203"
+  }
+]

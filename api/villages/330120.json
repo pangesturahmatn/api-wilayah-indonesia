@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3301202001",
+    "name": "BINANGUN",
+    "districtId": "330120"
+  },
+  {
+    "id": "3301202002",
+    "name": "BANTARSARI",
+    "districtId": "330120"
+  },
+  {
+    "id": "3301202003",
+    "name": "CIKEDONDONG",
+    "districtId": "330120"
+  },
+  {
+    "id": "3301202004",
+    "name": "KEDUNGWADAS",
+    "districtId": "330120"
+  },
+  {
+    "id": "3301202005",
+    "name": "CITEMBONG",
+    "districtId": "330120"
+  },
+  {
+    "id": "3301202006",
+    "name": "KAMULYAN",
+    "districtId": "330120"
+  },
+  {
+    "id": "3301202007",
+    "name": "RAWAJAYA",
+    "districtId": "330120"
+  },
+  {
+    "id": "3301202008",
+    "name": "BULAKSARI",
+    "districtId": "330120"
+  }
+]

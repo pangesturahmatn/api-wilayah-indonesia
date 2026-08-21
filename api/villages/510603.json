@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5106032001",
+    "name": "JEHEM",
+    "districtId": "510603"
+  },
+  {
+    "id": "5106032002",
+    "name": "TEMBUKU",
+    "districtId": "510603"
+  },
+  {
+    "id": "5106032003",
+    "name": "YANGAPI",
+    "districtId": "510603"
+  },
+  {
+    "id": "5106032004",
+    "name": "UNDISAN",
+    "districtId": "510603"
+  },
+  {
+    "id": "5106032005",
+    "name": "BANGBANG",
+    "districtId": "510603"
+  },
+  {
+    "id": "5106032006",
+    "name": "PENINJOAN",
+    "districtId": "510603"
+  }
+]

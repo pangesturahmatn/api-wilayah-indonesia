@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7602082001",
+    "name": "BUNDE",
+    "districtId": "760208"
+  },
+  {
+    "id": "7602082002",
+    "name": "KALONDING",
+    "districtId": "760208"
+  },
+  {
+    "id": "7602082003",
+    "name": "TARAILU",
+    "districtId": "760208"
+  },
+  {
+    "id": "7602082004",
+    "name": "SAMPAGA",
+    "districtId": "760208"
+  },
+  {
+    "id": "7602082005",
+    "name": "TANAMBUAH",
+    "districtId": "760208"
+  },
+  {
+    "id": "7602082006",
+    "name": "SALUBARANA",
+    "districtId": "760208"
+  },
+  {
+    "id": "7602082007",
+    "name": "LOSSO",
+    "districtId": "760208"
+  }
+]

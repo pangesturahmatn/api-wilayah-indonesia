@@ -1,0 +1,37 @@
+[
+  {
+    "id": "2105042001",
+    "name": "KIABU",
+    "districtId": "210504"
+  },
+  {
+    "id": "2105042002",
+    "name": "TELAGA",
+    "districtId": "210504"
+  },
+  {
+    "id": "2105042003",
+    "name": "MENGKAIT",
+    "districtId": "210504"
+  },
+  {
+    "id": "2105042004",
+    "name": "TIANGAU",
+    "districtId": "210504"
+  },
+  {
+    "id": "2105042005",
+    "name": "TELAGA KECIL",
+    "districtId": "210504"
+  },
+  {
+    "id": "2105042006",
+    "name": "LINGAI",
+    "districtId": "210504"
+  },
+  {
+    "id": "2105042007",
+    "name": "AIR BINI",
+    "districtId": "210504"
+  }
+]

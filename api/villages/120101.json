@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1201011001",
+    "name": "PASAR BATU GERIGIS",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201011002",
+    "name": "PADANG MASIANG",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012003",
+    "name": "KAMPUNG SOLOK",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012004",
+    "name": "PASAR TERANDAM",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012005",
+    "name": "SIGAMBO GAMBO",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012006",
+    "name": "UJUNG BATU",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012007",
+    "name": "KINALI",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012008",
+    "name": "KAMPUNG MUDIK",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012009",
+    "name": "AEK DAKKA",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012010",
+    "name": "PATUPANGAN",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012011",
+    "name": "GABUNGAN HASANG",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012017",
+    "name": "BUNGO TANJUNG",
+    "districtId": "120101"
+  },
+  {
+    "id": "1201012018",
+    "name": "KEDAI GEDANG",
+    "districtId": "120101"
+  }
+]

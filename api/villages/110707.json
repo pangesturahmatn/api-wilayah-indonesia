@@ -1,0 +1,247 @@
+[
+  {
+    "id": "1107072001",
+    "name": "TAMPIENG TUNONG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072002",
+    "name": "TAMPIENG BAROH",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072003",
+    "name": "DAYAH CALEUE",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072004",
+    "name": "JURONG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072005",
+    "name": "KEUTAPANG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072006",
+    "name": "DAYAH KEURAKO",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072007",
+    "name": "MESJID LAM UJONG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072008",
+    "name": "BARO JRUEK",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072009",
+    "name": "YUB MEE",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072010",
+    "name": "RAYA LHOK KAJU",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072011",
+    "name": "PULO GAMPONG U",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072012",
+    "name": "PANTE LHOK KAJU",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072014",
+    "name": "SUKON TUNGKOP",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072015",
+    "name": "RAWA TUNGKOP",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072016",
+    "name": "MESJID TUNGKOP",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072017",
+    "name": "DAYAH MUARA GAROT",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072018",
+    "name": "PANTE GAROT",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072019",
+    "name": "GAROT CUT",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072020",
+    "name": "KEUBANG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072021",
+    "name": "BLANG GAROT",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072022",
+    "name": "MEULAYU",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072023",
+    "name": "TUNGKOP CUT",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072024",
+    "name": "GUCI",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072025",
+    "name": "TEUNGOH BLANG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072026",
+    "name": "MESJID DIJIEM",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072027",
+    "name": "SUKON ULEE GAMPONG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072028",
+    "name": "LAMKABU",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072029",
+    "name": "ULEE BIRAH",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072030",
+    "name": "MESJID BARO",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072031",
+    "name": "LAMREUNEUNG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072032",
+    "name": "COT SEUKEE",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072033",
+    "name": "DRIEN",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072034",
+    "name": "RUMIA",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072035",
+    "name": "WAKHEUH",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072036",
+    "name": "BARO BLUEK",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072037",
+    "name": "MESJID ULEE GAMPONG",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072038",
+    "name": "DAYAH BIE",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072039",
+    "name": "BALEE BAROH BLUEK",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072040",
+    "name": "PEUTOE",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072041",
+    "name": "BLANG RAPAI",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072042",
+    "name": "NEULOP II",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072043",
+    "name": "BARO GAPUI",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072044",
+    "name": "BALEE BAROH GAPUI",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072045",
+    "name": "GLEE GAPUI",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072046",
+    "name": "TEUNGOH SUWIEK",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072047",
+    "name": "MESJID SUWIEK",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072048",
+    "name": "TUHA SUWIEK",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072049",
+    "name": "BEUREUDEP",
+    "districtId": "110707"
+  },
+  {
+    "id": "1107072050",
+    "name": "BLANG LHOK KAJU",
+    "districtId": "110707"
+  }
+]

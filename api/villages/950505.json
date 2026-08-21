@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9505052001",
+    "name": "KALARIN",
+    "districtId": "950505"
+  },
+  {
+    "id": "9505052002",
+    "name": "MELENGGAMA",
+    "districtId": "950505"
+  },
+  {
+    "id": "9505052003",
+    "name": "ILUGWA",
+    "districtId": "950505"
+  },
+  {
+    "id": "9505052004",
+    "name": "WIRIMA",
+    "districtId": "950505"
+  },
+  {
+    "id": "9505052005",
+    "name": "DANAMA",
+    "districtId": "950505"
+  },
+  {
+    "id": "9505052006",
+    "name": "ILLUSILIMO",
+    "districtId": "950505"
+  }
+]

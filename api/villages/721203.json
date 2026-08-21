@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7212032001",
+    "name": "DOLUPO KARYA",
+    "districtId": "721203"
+  },
+  {
+    "id": "7212032003",
+    "name": "PETUMBEA",
+    "districtId": "721203"
+  },
+  {
+    "id": "7212032004",
+    "name": "RONTA",
+    "districtId": "721203"
+  },
+  {
+    "id": "7212032005",
+    "name": "PONTANGOA",
+    "districtId": "721203"
+  },
+  {
+    "id": "7212032006",
+    "name": "JAMOR JAYA",
+    "districtId": "721203"
+  },
+  {
+    "id": "7212032008",
+    "name": "LEMBOBELALA",
+    "districtId": "721203"
+  },
+  {
+    "id": "7212032009",
+    "name": "BINTANGOR MUKTI",
+    "districtId": "721203"
+  },
+  {
+    "id": "7212032010",
+    "name": "MANDULA",
+    "districtId": "721203"
+  }
+]

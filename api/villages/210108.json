@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2101081006",
+    "name": "TEMBELING TANJUNG",
+    "districtId": "210108"
+  },
+  {
+    "id": "2101082001",
+    "name": "BINTAN BUYU",
+    "districtId": "210108"
+  },
+  {
+    "id": "2101082002",
+    "name": "PANGKIL",
+    "districtId": "210108"
+  },
+  {
+    "id": "2101082003",
+    "name": "PENAGA",
+    "districtId": "210108"
+  },
+  {
+    "id": "2101082004",
+    "name": "PENGUJAN",
+    "districtId": "210108"
+  },
+  {
+    "id": "2101082005",
+    "name": "TEMBELING",
+    "districtId": "210108"
+  }
+]

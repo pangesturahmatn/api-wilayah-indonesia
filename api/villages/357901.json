@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3579011001",
+    "name": "TEMAS",
+    "districtId": "357901"
+  },
+  {
+    "id": "3579011002",
+    "name": "NGAGLIK",
+    "districtId": "357901"
+  },
+  {
+    "id": "3579011003",
+    "name": "SONGGOKERTO",
+    "districtId": "357901"
+  },
+  {
+    "id": "3579011004",
+    "name": "SISIR",
+    "districtId": "357901"
+  },
+  {
+    "id": "3579012005",
+    "name": "SUMBEREJO",
+    "districtId": "357901"
+  },
+  {
+    "id": "3579012006",
+    "name": "ORO-ORO OMBO",
+    "districtId": "357901"
+  },
+  {
+    "id": "3579012007",
+    "name": "SIDOMULYO",
+    "districtId": "357901"
+  },
+  {
+    "id": "3579012008",
+    "name": "PESANGGRAHAN",
+    "districtId": "357901"
+  }
+]

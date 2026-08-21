@@ -1,0 +1,237 @@
+[
+  {
+    "id": "1106042001",
+    "name": "PEUKAN SEULIMEUM",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042002",
+    "name": "KEUNALOI",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042003",
+    "name": "LHIEB",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042004",
+    "name": "ALUE GINTONG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042005",
+    "name": "GAMPONG SEULIMEUM",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042006",
+    "name": "DATA GASEU",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042007",
+    "name": "RABO",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042008",
+    "name": "GAMPONG RAYA",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042009",
+    "name": "LAMJRUEN",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042010",
+    "name": "BUGA",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042011",
+    "name": "JAWIE",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042012",
+    "name": "ALUE RINDANG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042013",
+    "name": "IBOH TUNONG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042014",
+    "name": "IBOH TANJONG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042015",
+    "name": "SEUNEUBOK",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042016",
+    "name": "MEUNASAH BARO",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042017",
+    "name": "MEUNASAH TUNONG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042018",
+    "name": "BATEE LHEE",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042019",
+    "name": "MANGEU",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042020",
+    "name": "BAYU",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042021",
+    "name": "AYON",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042022",
+    "name": "LAMTEUBA DROE",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042023",
+    "name": "PULO",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042024",
+    "name": "LAMPANTEE",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042025",
+    "name": "LAMBADA",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042026",
+    "name": "BLANG TINGKEUM",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042027",
+    "name": "ATEUK",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042028",
+    "name": "LAM APENG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042029",
+    "name": "MEURAH",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042030",
+    "name": "LAMPANAH",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042031",
+    "name": "UJONG MESJID LAMPANAH",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042032",
+    "name": "UJONG KEUPULA",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042033",
+    "name": "LEUNGAH",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042034",
+    "name": "BEUREUNUT",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042035",
+    "name": "MEUNASAH JEUMPA",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042036",
+    "name": "PINTO KHOP",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042037",
+    "name": "BAK SEUTUI",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042038",
+    "name": "BAK AGHU",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042039",
+    "name": "KAYEE ADANG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042040",
+    "name": "LAMKUK",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042041",
+    "name": "UJONG MESJID TANOH ABEE",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042042",
+    "name": "LAMCARAK",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042043",
+    "name": "CAPEUNG DAYAH",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042044",
+    "name": "CAPEUNG BAROH",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042045",
+    "name": "LAMPISANG DAYAH",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042046",
+    "name": "LAMPISANG TUNONG",
+    "districtId": "110604"
+  },
+  {
+    "id": "1106042047",
+    "name": "LAMPISANG TEUNGOH",
+    "districtId": "110604"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1901062001",
+    "name": "BAKAM",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062002",
+    "name": "KAPUK",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062003",
+    "name": "DALIL",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062004",
+    "name": "NEKNANG",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062005",
+    "name": "TIANG TARAH",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062006",
+    "name": "MANGKA",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062007",
+    "name": "MABAT",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062008",
+    "name": "BUKIT LAYANG",
+    "districtId": "190106"
+  },
+  {
+    "id": "1901062009",
+    "name": "MARAS SENANG",
+    "districtId": "190106"
+  }
+]

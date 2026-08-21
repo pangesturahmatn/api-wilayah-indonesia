@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1404031007",
+    "name": "SAPAT",
+    "districtId": "140403"
+  },
+  {
+    "id": "1404032001",
+    "name": "SUNGAIBULUH",
+    "districtId": "140403"
+  },
+  {
+    "id": "1404032002",
+    "name": "TANJUNGLAJAU",
+    "districtId": "140403"
+  },
+  {
+    "id": "1404032003",
+    "name": "SUNGAIBELA",
+    "districtId": "140403"
+  },
+  {
+    "id": "1404032006",
+    "name": "TELUKDALAM",
+    "districtId": "140403"
+  },
+  {
+    "id": "1404032008",
+    "name": "SUNGAIPIYAI",
+    "districtId": "140403"
+  },
+  {
+    "id": "1404032009",
+    "name": "PERIGI RAJA",
+    "districtId": "140403"
+  },
+  {
+    "id": "1404032010",
+    "name": "TANJUNGMELAYU",
+    "districtId": "140403"
+  }
+]

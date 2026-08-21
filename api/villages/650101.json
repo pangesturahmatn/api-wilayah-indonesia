@@ -1,0 +1,47 @@
+[
+  {
+    "id": "6501011001",
+    "name": "TANJUNG PALAS HULU",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501011002",
+    "name": "TANJUNG PALAS TENGAH",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501011003",
+    "name": "TANJUNG PALAS HILIR",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501011004",
+    "name": "KARANG ANYAR",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501012005",
+    "name": "GUNUNG PUTIH",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501012006",
+    "name": "PEJALIN",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501012007",
+    "name": "ANTUTAN",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501012008",
+    "name": "TERAS BARU",
+    "districtId": "650101"
+  },
+  {
+    "id": "6501012009",
+    "name": "TERAS NAWANG",
+    "districtId": "650101"
+  }
+]

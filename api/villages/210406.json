@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2104062001",
+    "name": "BERINDAT",
+    "districtId": "210406"
+  },
+  {
+    "id": "2104062002",
+    "name": "SEDAMAI",
+    "districtId": "210406"
+  },
+  {
+    "id": "2104062003",
+    "name": "LANJUT",
+    "districtId": "210406"
+  },
+  {
+    "id": "2104062004",
+    "name": "KOTE",
+    "districtId": "210406"
+  },
+  {
+    "id": "2104062005",
+    "name": "PERSING",
+    "districtId": "210406"
+  },
+  {
+    "id": "2104062006",
+    "name": "PELAKAK",
+    "districtId": "210406"
+  }
+]

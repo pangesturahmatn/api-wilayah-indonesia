@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3509182001",
+    "name": "SIDODADI",
+    "districtId": "350918"
+  },
+  {
+    "id": "3509182002",
+    "name": "TEMPUREJO",
+    "districtId": "350918"
+  },
+  {
+    "id": "3509182003",
+    "name": "ANDONGREJO",
+    "districtId": "350918"
+  },
+  {
+    "id": "3509182004",
+    "name": "PONDOKREJO",
+    "districtId": "350918"
+  },
+  {
+    "id": "3509182005",
+    "name": "WONOASRI",
+    "districtId": "350918"
+  },
+  {
+    "id": "3509182006",
+    "name": "CURAHNONGKO",
+    "districtId": "350918"
+  },
+  {
+    "id": "3509182007",
+    "name": "CURAHTAKIR",
+    "districtId": "350918"
+  },
+  {
+    "id": "3509182008",
+    "name": "SANENREJO",
+    "districtId": "350918"
+  }
+]

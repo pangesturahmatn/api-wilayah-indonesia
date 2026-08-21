@@ -1,0 +1,32 @@
+[
+  {
+    "id": "617101",
+    "name": "PONTIANAK SELATAN",
+    "regencyId": "6171"
+  },
+  {
+    "id": "617102",
+    "name": "PONTIANAK TIMUR",
+    "regencyId": "6171"
+  },
+  {
+    "id": "617103",
+    "name": "PONTIANAK BARAT",
+    "regencyId": "6171"
+  },
+  {
+    "id": "617104",
+    "name": "PONTIANAK UTARA",
+    "regencyId": "6171"
+  },
+  {
+    "id": "617105",
+    "name": "PONTIANAK KOTA",
+    "regencyId": "6171"
+  },
+  {
+    "id": "617106",
+    "name": "PONTIANAK TENGGARA",
+    "regencyId": "6171"
+  }
+]

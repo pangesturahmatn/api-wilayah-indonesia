@@ -1,0 +1,22 @@
+[
+  {
+    "id": "9206072001",
+    "name": "WAMESA I/IDOOR",
+    "districtId": "920607"
+  },
+  {
+    "id": "9206072002",
+    "name": "WAMESA II/YAKATI",
+    "districtId": "920607"
+  },
+  {
+    "id": "9206072003",
+    "name": "YANSEI",
+    "districtId": "920607"
+  },
+  {
+    "id": "9206072004",
+    "name": "MAMURANU",
+    "districtId": "920607"
+  }
+]

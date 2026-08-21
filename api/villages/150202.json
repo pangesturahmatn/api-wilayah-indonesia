@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1502021009",
+    "name": "PASAR ATAS",
+    "districtId": "150202"
+  },
+  {
+    "id": "1502021010",
+    "name": "PASAR BANGKO",
+    "districtId": "150202"
+  },
+  {
+    "id": "1502021011",
+    "name": "DUSUN BANGKO",
+    "districtId": "150202"
+  },
+  {
+    "id": "1502021013",
+    "name": "PEMATANG KANDIS",
+    "districtId": "150202"
+  },
+  {
+    "id": "1502022004",
+    "name": "KUNGKAI",
+    "districtId": "150202"
+  },
+  {
+    "id": "1502022008",
+    "name": "MUDO",
+    "districtId": "150202"
+  },
+  {
+    "id": "1502022012",
+    "name": "LANGLING",
+    "districtId": "150202"
+  },
+  {
+    "id": "1502022024",
+    "name": "SUNGAI KAPAS",
+    "districtId": "150202"
+  }
+]

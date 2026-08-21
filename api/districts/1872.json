@@ -1,0 +1,27 @@
+[
+  {
+    "id": "187201",
+    "name": "METRO PUSAT",
+    "regencyId": "1872"
+  },
+  {
+    "id": "187202",
+    "name": "METRO UTARA",
+    "regencyId": "1872"
+  },
+  {
+    "id": "187203",
+    "name": "METRO BARAT",
+    "regencyId": "1872"
+  },
+  {
+    "id": "187204",
+    "name": "METRO TIMUR",
+    "regencyId": "1872"
+  },
+  {
+    "id": "187205",
+    "name": "METRO SELATAN",
+    "regencyId": "1872"
+  }
+]

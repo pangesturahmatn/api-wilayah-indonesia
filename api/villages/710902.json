@@ -1,0 +1,62 @@
+[
+  {
+    "id": "7109021002",
+    "name": "PASENG",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109021003",
+    "name": "PANIKI",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109021004",
+    "name": "ONDONG",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022001",
+    "name": "PELING SAWANG",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022005",
+    "name": "KANAWONG",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022006",
+    "name": "BUMBIHA",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022007",
+    "name": "PEHE",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022008",
+    "name": "LEHI",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022009",
+    "name": "PELING",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022010",
+    "name": "MAKALEHI",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022011",
+    "name": "MAKALEHI UTARA",
+    "districtId": "710902"
+  },
+  {
+    "id": "7109022012",
+    "name": "MAKALEHI TIMUR",
+    "districtId": "710902"
+  }
+]

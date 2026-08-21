@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1802272001",
+    "name": "GEDUNG SARI",
+    "districtId": "180227"
+  },
+  {
+    "id": "1802272002",
+    "name": "SRIMULYO",
+    "districtId": "180227"
+  },
+  {
+    "id": "1802272003",
+    "name": "GEDUNG RATU",
+    "districtId": "180227"
+  },
+  {
+    "id": "1802272004",
+    "name": "BANDAR PUTIH TUA",
+    "districtId": "180227"
+  },
+  {
+    "id": "1802272005",
+    "name": "KARANG JAWA",
+    "districtId": "180227"
+  },
+  {
+    "id": "1802272006",
+    "name": "SUKAJAYA",
+    "districtId": "180227"
+  }
+]

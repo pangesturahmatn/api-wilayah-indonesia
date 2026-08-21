@@ -1,0 +1,57 @@
+[
+  {
+    "id": "6107082002",
+    "name": "GERANTUNG",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082003",
+    "name": "MONTERADO",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082004",
+    "name": "GOA BOMA",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082006",
+    "name": "NEK GINAP",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082007",
+    "name": "BERINGIN BARU",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082008",
+    "name": "SENDORENG",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082009",
+    "name": "RANTAU",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082010",
+    "name": "MEKAR BARU",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082011",
+    "name": "JAHANDUNG",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082012",
+    "name": "SERINDU",
+    "districtId": "610708"
+  },
+  {
+    "id": "6107082013",
+    "name": "SIAGA",
+    "districtId": "610708"
+  }
+]

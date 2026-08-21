@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1405011010",
+    "name": "UKUI I",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012001",
+    "name": "AIR HITAM",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012002",
+    "name": "AIR EMAS",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012003",
+    "name": "BUKIT GAJAH",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012004",
+    "name": "BUKIT JAYA",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012005",
+    "name": "KAMPUNG BARU",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012006",
+    "name": "LUBUK KEMBANG BUNGA",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012007",
+    "name": "LUBUK KEMBANG SARI",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012008",
+    "name": "SILIKUAN HULU",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012009",
+    "name": "TRI MULYA JAYA",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012011",
+    "name": "UKUI DUA",
+    "districtId": "140501"
+  },
+  {
+    "id": "1405012012",
+    "name": "BAGAN LIMAU",
+    "districtId": "140501"
+  }
+]

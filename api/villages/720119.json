@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7201192001",
+    "name": "KAMPANGAR",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192002",
+    "name": "KUNTANG",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192003",
+    "name": "PULAU DUA",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192004",
+    "name": "TEKU",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192005",
+    "name": "ONDOLIANG",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192006",
+    "name": "BATU SIMPANG",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192007",
+    "name": "BATU MANDI",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192008",
+    "name": "PANGKALASEANG",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192009",
+    "name": "PANGKALASEANG BARU",
+    "districtId": "720119"
+  },
+  {
+    "id": "7201192010",
+    "name": "TOWEER",
+    "districtId": "720119"
+  }
+]

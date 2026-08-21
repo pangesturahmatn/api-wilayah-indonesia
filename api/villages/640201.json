@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6402012001",
+    "name": "PERIAN",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012002",
+    "name": "MUARA LEKA",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012003",
+    "name": "MUARA ALOH",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012004",
+    "name": "JANTUR",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012005",
+    "name": "BATUQ",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012006",
+    "name": "REBAQ RINDING",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012007",
+    "name": "MUARA MUNTAI ULU",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012008",
+    "name": "MUARA MUNTAI ILIR",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012009",
+    "name": "KAYU BATU",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012010",
+    "name": "JANTUR SELATAN",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012011",
+    "name": "TANJUNG BATUQ HARAPAN",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012012",
+    "name": "PULAU HARAPAN",
+    "districtId": "640201"
+  },
+  {
+    "id": "6402012013",
+    "name": "JANTUR BARU",
+    "districtId": "640201"
+  }
+]

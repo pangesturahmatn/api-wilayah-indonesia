@@ -1,0 +1,112 @@
+[
+  {
+    "id": "630201",
+    "name": "PULAU SEMBILAN",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630202",
+    "name": "PULAU LAUT BARAT",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630203",
+    "name": "PULAU LAUT SELATAN",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630204",
+    "name": "PULAU LAUT TIMUR",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630205",
+    "name": "PULAU SEBUKU",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630206",
+    "name": "PULAULAUT UTARA",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630207",
+    "name": "KELUMPANG SELATAN",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630208",
+    "name": "KELUMPANG HULU",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630209",
+    "name": "KELUMPANG TENGAH",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630210",
+    "name": "KELUMPANG UTARA",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630211",
+    "name": "PAMUKAN SELATAN",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630212",
+    "name": "SAMPANAHAN",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630213",
+    "name": "PAMUKAN UTARA",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630214",
+    "name": "HAMPANG",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630215",
+    "name": "SUNGAI DURIAN",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630216",
+    "name": "PULAU LAUT TENGAH",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630217",
+    "name": "KELUMPANG HILIR",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630218",
+    "name": "KELUMPANG BARAT",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630219",
+    "name": "PAMUKAN BARAT",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630220",
+    "name": "PULAU LAUT KEPULAUAN",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630221",
+    "name": "PULAU LAUT TANJUNG SELAYAR",
+    "regencyId": "6302"
+  },
+  {
+    "id": "630222",
+    "name": "PULAULAUT SIGAM",
+    "regencyId": "6302"
+  }
+]

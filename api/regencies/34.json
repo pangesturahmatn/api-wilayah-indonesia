@@ -1,0 +1,27 @@
+[
+  {
+    "id": "3401",
+    "name": "KABUPATEN KULON PROGO",
+    "provinceId": "34"
+  },
+  {
+    "id": "3402",
+    "name": "KABUPATEN BANTUL",
+    "provinceId": "34"
+  },
+  {
+    "id": "3403",
+    "name": "KABUPATEN GUNUNGKIDUL",
+    "provinceId": "34"
+  },
+  {
+    "id": "3404",
+    "name": "KABUPATEN SLEMAN",
+    "provinceId": "34"
+  },
+  {
+    "id": "3471",
+    "name": "KOTA YOGYAKARTA",
+    "provinceId": "34"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1208231014",
+    "name": "PERDAGANGAN I",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208231015",
+    "name": "PERDAGANGAN III",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232001",
+    "name": "PEMATANG KERASAAN",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232002",
+    "name": "MARIHAT BANDAR",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232003",
+    "name": "NAGORI BANDAR",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232004",
+    "name": "BANDAR RAKYAT",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232005",
+    "name": "BANDAR PULO",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232006",
+    "name": "BAH LIAS",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232007",
+    "name": "PERDAGANGAN II",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232008",
+    "name": "PERLANAAN",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232009",
+    "name": "SUGARANG BAYU",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232010",
+    "name": "PEM KERASAAN REJO",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232011",
+    "name": "TIMBAAN",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232012",
+    "name": "BANDAR JAWA",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232013",
+    "name": "SIDOTANI",
+    "districtId": "120823"
+  },
+  {
+    "id": "1208232016",
+    "name": "LANDBOUW",
+    "districtId": "120823"
+  }
+]

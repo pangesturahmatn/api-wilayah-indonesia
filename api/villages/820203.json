@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8202032001",
+    "name": "KAPALEO",
+    "districtId": "820203"
+  },
+  {
+    "id": "8202032002",
+    "name": "KACEPI",
+    "districtId": "820203"
+  },
+  {
+    "id": "8202032003",
+    "name": "SANAFI",
+    "districtId": "820203"
+  },
+  {
+    "id": "8202032004",
+    "name": "UMERA",
+    "districtId": "820203"
+  },
+  {
+    "id": "8202032005",
+    "name": "UMIYAL",
+    "districtId": "820203"
+  },
+  {
+    "id": "8202032006",
+    "name": "SONOF KACEPO",
+    "districtId": "820203"
+  },
+  {
+    "id": "8202032007",
+    "name": "ELFANUN",
+    "districtId": "820203"
+  },
+  {
+    "id": "8202032008",
+    "name": "YANG",
+    "districtId": "820203"
+  }
+]

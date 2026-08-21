@@ -1,0 +1,87 @@
+[
+  {
+    "id": "6106092001",
+    "name": "GUDANG HULU",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092002",
+    "name": "GUDANG HILIR",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092003",
+    "name": "DALAM",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092004",
+    "name": "NIBUNG",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092005",
+    "name": "PIASAK HILIR",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092006",
+    "name": "ENGKERENGAS",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092007",
+    "name": "GERAYAU",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092008",
+    "name": "BENUIS",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092012",
+    "name": "TITIAN KUALA",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092013",
+    "name": "SEKUBAH",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092014",
+    "name": "PIASAK HULU",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092015",
+    "name": "SEKULAT",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092016",
+    "name": "NANGA LEBOYAN",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092017",
+    "name": "VEGA",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092018",
+    "name": "MAWAN",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092019",
+    "name": "SEMALAH",
+    "districtId": "610609"
+  },
+  {
+    "id": "6106092020",
+    "name": "TEMPURAU",
+    "districtId": "610609"
+  }
+]

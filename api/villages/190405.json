@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1904052001",
+    "name": "NAMANG",
+    "districtId": "190405"
+  },
+  {
+    "id": "1904052002",
+    "name": "CAMBAI",
+    "districtId": "190405"
+  },
+  {
+    "id": "1904052003",
+    "name": "KAYU BESI",
+    "districtId": "190405"
+  },
+  {
+    "id": "1904052004",
+    "name": "JELUTUNG",
+    "districtId": "190405"
+  },
+  {
+    "id": "1904052005",
+    "name": "BELILIK",
+    "districtId": "190405"
+  },
+  {
+    "id": "1904052006",
+    "name": "BHASKARA BHAKTI",
+    "districtId": "190405"
+  },
+  {
+    "id": "1904052008",
+    "name": "BUKIT KIJANG",
+    "districtId": "190405"
+  },
+  {
+    "id": "1904052009",
+    "name": "CAMBAI SELATAN",
+    "districtId": "190405"
+  }
+]

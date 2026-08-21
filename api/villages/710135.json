@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7101352001",
+    "name": "IBOLIAN",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352002",
+    "name": "IBOLIAN SATU",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352003",
+    "name": "KINOMALIGAN",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352004",
+    "name": "KOSIO",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352005",
+    "name": "KOSIO TIMUR",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352006",
+    "name": "KASIO BARAT",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352007",
+    "name": "WERDHI AGUNG",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352008",
+    "name": "WERDHI AGUNG SELATAN",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352009",
+    "name": "WERDHI AGUNG UTARA",
+    "districtId": "710135"
+  },
+  {
+    "id": "7101352010",
+    "name": "WERDHI AGUNG TIMUR",
+    "districtId": "710135"
+  }
+]

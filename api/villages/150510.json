@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1505102001",
+    "name": "BUKIT SUBUR",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102002",
+    "name": "TRI JAYA",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102003",
+    "name": "MEKAR JAYA",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102004",
+    "name": "UJUNG TANJUNG",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102005",
+    "name": "TANJUNG BARU",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102006",
+    "name": "TANJUNG MULIA",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102007",
+    "name": "ADIPURA KENCANA",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102008",
+    "name": "BUKIT JAYA",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102009",
+    "name": "TANJUNG SARI",
+    "districtId": "150510"
+  },
+  {
+    "id": "1505102010",
+    "name": "TANJUNG LEBAR",
+    "districtId": "150510"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "3571011001",
+    "name": "BANDAR LOR",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011002",
+    "name": "BANDAR KIDUL",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011003",
+    "name": "BANJARMLATI",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011004",
+    "name": "POJOK",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011005",
+    "name": "SUKORAME",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011006",
+    "name": "BUJEL",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011007",
+    "name": "GAYAM",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011008",
+    "name": "MRICAN",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011009",
+    "name": "DERMO",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011010",
+    "name": "NGAMPEL",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011011",
+    "name": "MOJOROTO",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011012",
+    "name": "CAMPUREJO",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011013",
+    "name": "LIRBOYO",
+    "districtId": "357101"
+  },
+  {
+    "id": "3571011014",
+    "name": "TAMANAN",
+    "districtId": "357101"
+  }
+]

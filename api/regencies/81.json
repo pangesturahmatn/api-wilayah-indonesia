@@ -1,0 +1,57 @@
+[
+  {
+    "id": "8101",
+    "name": "KABUPATEN MALUKU TENGAH",
+    "provinceId": "81"
+  },
+  {
+    "id": "8102",
+    "name": "KABUPATEN MALUKU TENGGARA",
+    "provinceId": "81"
+  },
+  {
+    "id": "8103",
+    "name": "KABUPATEN KEPULAUAN TANIMBAR",
+    "provinceId": "81"
+  },
+  {
+    "id": "8104",
+    "name": "KABUPATEN BURU",
+    "provinceId": "81"
+  },
+  {
+    "id": "8105",
+    "name": "KABUPATEN SERAM BAGIAN TIMUR",
+    "provinceId": "81"
+  },
+  {
+    "id": "8106",
+    "name": "KABUPATEN SERAM BAGIAN BARAT",
+    "provinceId": "81"
+  },
+  {
+    "id": "8107",
+    "name": "KABUPATEN KEPULAUAN ARU",
+    "provinceId": "81"
+  },
+  {
+    "id": "8108",
+    "name": "KABUPATEN MALUKU BARAT DAYA",
+    "provinceId": "81"
+  },
+  {
+    "id": "8109",
+    "name": "KABUPATEN BURU SELATAN",
+    "provinceId": "81"
+  },
+  {
+    "id": "8171",
+    "name": "KOTA AMBON",
+    "provinceId": "81"
+  },
+  {
+    "id": "8172",
+    "name": "KOTA TUAL",
+    "provinceId": "81"
+  }
+]

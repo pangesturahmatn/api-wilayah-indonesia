@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3506262001",
+    "name": "CANGGU",
+    "districtId": "350626"
+  },
+  {
+    "id": "3506262002",
+    "name": "LAMONG",
+    "districtId": "350626"
+  },
+  {
+    "id": "3506262003",
+    "name": "BRINGIN",
+    "districtId": "350626"
+  },
+  {
+    "id": "3506262004",
+    "name": "SEKOTO",
+    "districtId": "350626"
+  },
+  {
+    "id": "3506262005",
+    "name": "TUNGLUR",
+    "districtId": "350626"
+  },
+  {
+    "id": "3506262006",
+    "name": "KRECEK",
+    "districtId": "350626"
+  },
+  {
+    "id": "3506262007",
+    "name": "BLARU",
+    "districtId": "350626"
+  },
+  {
+    "id": "3506262008",
+    "name": "BADAS",
+    "districtId": "350626"
+  }
+]

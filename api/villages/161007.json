@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1610071016",
+    "name": "TIMBANGAN",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072001",
+    "name": "TANJUNG PERING",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072002",
+    "name": "BAKUNG",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072003",
+    "name": "LOROK",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072004",
+    "name": "PARIT",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072005",
+    "name": "PAYAKABUNG",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072006",
+    "name": "SUNGAI RAMBUTAN",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072007",
+    "name": "PURNA JAYA",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072008",
+    "name": "SOAK BATOK",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072009",
+    "name": "TANJUNG BARU",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072010",
+    "name": "TANJUNG PULE",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072011",
+    "name": "PERMATA BARU",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072012",
+    "name": "SUKA MULIA",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072013",
+    "name": "PULAU KABAI",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072014",
+    "name": "PULAU SEMAMBU",
+    "districtId": "161007"
+  },
+  {
+    "id": "1610072015",
+    "name": "PALEM RAYA",
+    "districtId": "161007"
+  }
+]

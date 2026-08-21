@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5208022001",
+    "name": "GONDANG",
+    "districtId": "520802"
+  },
+  {
+    "id": "5208022002",
+    "name": "BENTEK",
+    "districtId": "520802"
+  },
+  {
+    "id": "5208022003",
+    "name": "GENGGELANG",
+    "districtId": "520802"
+  },
+  {
+    "id": "5208022004",
+    "name": "REMPEK",
+    "districtId": "520802"
+  },
+  {
+    "id": "5208022005",
+    "name": "SAMBIK BANGKOL",
+    "districtId": "520802"
+  },
+  {
+    "id": "5208022006",
+    "name": "SELELOS",
+    "districtId": "520802"
+  },
+  {
+    "id": "5208022007",
+    "name": "REMPEK DARUSSALAM",
+    "districtId": "520802"
+  },
+  {
+    "id": "5208022008",
+    "name": "SEGARA KATON",
+    "districtId": "520802"
+  }
+]

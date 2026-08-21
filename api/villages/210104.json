@@ -1,0 +1,22 @@
+[
+  {
+    "id": "2101041005",
+    "name": "KAWAL",
+    "districtId": "210104"
+  },
+  {
+    "id": "2101042001",
+    "name": "GUNUNG KIJANG",
+    "districtId": "210104"
+  },
+  {
+    "id": "2101042002",
+    "name": "MALANG RAPAT",
+    "districtId": "210104"
+  },
+  {
+    "id": "2101042003",
+    "name": "TELUK BAKAU",
+    "districtId": "210104"
+  }
+]

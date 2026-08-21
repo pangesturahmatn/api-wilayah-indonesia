@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5321112001",
+    "name": "BABULU",
+    "districtId": "532111"
+  },
+  {
+    "id": "5321112002",
+    "name": "BABULU SELATAN",
+    "districtId": "532111"
+  },
+  {
+    "id": "5321112003",
+    "name": "SISI",
+    "districtId": "532111"
+  },
+  {
+    "id": "5321112004",
+    "name": "RAINAWE",
+    "districtId": "532111"
+  },
+  {
+    "id": "5321112005",
+    "name": "LITAMALI",
+    "districtId": "532111"
+  },
+  {
+    "id": "5321112006",
+    "name": "LAKEKUN UTARA",
+    "districtId": "532111"
+  },
+  {
+    "id": "5321112007",
+    "name": "LAKEKUN",
+    "districtId": "532111"
+  },
+  {
+    "id": "5321112008",
+    "name": "LAKEKUN BARAT",
+    "districtId": "532111"
+  }
+]

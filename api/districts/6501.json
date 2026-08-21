@@ -1,0 +1,52 @@
+[
+  {
+    "id": "650101",
+    "name": "TANJUNG PALAS",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650102",
+    "name": "TANJUNG PALAS BARAT",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650103",
+    "name": "TANJUNG PALAS UTARA",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650104",
+    "name": "TANJUNG PALAS TIMUR",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650105",
+    "name": "TANJUNG SELOR",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650106",
+    "name": "TANJUNG PALAS TENGAH",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650107",
+    "name": "PESO",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650108",
+    "name": "PESO HILIR",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650109",
+    "name": "SEKATAK",
+    "regencyId": "6501"
+  },
+  {
+    "id": "650110",
+    "name": "BUNYU",
+    "regencyId": "6501"
+  }
+]

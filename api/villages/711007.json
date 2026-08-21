@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7110072001",
+    "name": "MOOAT",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072002",
+    "name": "BONGKUDAI SELATAN",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072003",
+    "name": "BONGKUDAI BARU",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072004",
+    "name": "BONGKUDAI UTARA",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072005",
+    "name": "BONGKUDAI TIMUR",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072006",
+    "name": "GUAAN",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072007",
+    "name": "MOTOTOMPIAAN",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072008",
+    "name": "MOKITOMPIA",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072009",
+    "name": "KOKAPOI",
+    "districtId": "711007"
+  },
+  {
+    "id": "7110072010",
+    "name": "KOKAPOI TIMUR",
+    "districtId": "711007"
+  }
+]

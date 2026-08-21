@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3507012001",
+    "name": "TULUNGREJO",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012002",
+    "name": "BANJAREJO",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012003",
+    "name": "KEDUNGSALAM",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012004",
+    "name": "TLOGOSARI",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012005",
+    "name": "TEMPURSARI",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012006",
+    "name": "DONOMULYO",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012007",
+    "name": "PURWOREJO",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012008",
+    "name": "SUMBEROTO",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012009",
+    "name": "MENTARAMAN",
+    "districtId": "350701"
+  },
+  {
+    "id": "3507012010",
+    "name": "PURWODADI",
+    "districtId": "350701"
+  }
+]

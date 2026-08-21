@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1406061001",
+    "name": "KOTA LAMA",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062003",
+    "name": "KOTA INTAN",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062004",
+    "name": "MUARA DILAM",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062008",
+    "name": "KOTA RAYA",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062009",
+    "name": "KOTA BARU",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062010",
+    "name": "SUNGAI KUTI",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062011",
+    "name": "PASIR INDAH",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062012",
+    "name": "PASIR LUHUR",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062017",
+    "name": "BUKIT INTAN MAKMUR",
+    "districtId": "140606"
+  },
+  {
+    "id": "1406062018",
+    "name": "BAGAN TUJUH",
+    "districtId": "140606"
+  }
+]

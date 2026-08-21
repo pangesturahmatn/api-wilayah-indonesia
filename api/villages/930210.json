@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9302102001",
+    "name": "SADAR",
+    "districtId": "930210"
+  },
+  {
+    "id": "9302102002",
+    "name": "BANGUN",
+    "districtId": "930210"
+  },
+  {
+    "id": "9302102003",
+    "name": "MAKMUR",
+    "districtId": "930210"
+  },
+  {
+    "id": "9302102004",
+    "name": "SOHOKANGGO",
+    "districtId": "930210"
+  },
+  {
+    "id": "9302102005",
+    "name": "DOMO",
+    "districtId": "930210"
+  },
+  {
+    "id": "9302102006",
+    "name": "HAMKHU",
+    "districtId": "930210"
+  },
+  {
+    "id": "9302102007",
+    "name": "HELLO",
+    "districtId": "930210"
+  },
+  {
+    "id": "9302102008",
+    "name": "NAVINI",
+    "districtId": "930210"
+  }
+]

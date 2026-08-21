@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1201191001",
+    "name": "LUMUT",
+    "districtId": "120119"
+  },
+  {
+    "id": "1201192002",
+    "name": "AEK GAMBIR",
+    "districtId": "120119"
+  },
+  {
+    "id": "1201192003",
+    "name": "MASUNDUNG",
+    "districtId": "120119"
+  },
+  {
+    "id": "1201192005",
+    "name": "LUMUT NAULI",
+    "districtId": "120119"
+  },
+  {
+    "id": "1201192006",
+    "name": "LUMUT MAJU",
+    "districtId": "120119"
+  },
+  {
+    "id": "1201192007",
+    "name": "SIALOGO",
+    "districtId": "120119"
+  }
+]

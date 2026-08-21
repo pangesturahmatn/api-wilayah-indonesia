@@ -1,0 +1,57 @@
+[
+  {
+    "id": "5305061001",
+    "name": "KABIR",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062005",
+    "name": "PANDAI",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062009",
+    "name": "BANDAR",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062010",
+    "name": "BAOLANG",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062011",
+    "name": "MUNASELI",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062012",
+    "name": "HELANGDOHI",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062013",
+    "name": "WAILAWAR",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062014",
+    "name": "BANA",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062016",
+    "name": "BOUWELI",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062017",
+    "name": "BUKIT MAS",
+    "districtId": "530506"
+  },
+  {
+    "id": "5305062019",
+    "name": "MADAR",
+    "districtId": "530506"
+  }
+]

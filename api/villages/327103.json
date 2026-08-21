@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3271031001",
+    "name": "GUDANG",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031002",
+    "name": "PALEDANG",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031003",
+    "name": "PABATON",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031004",
+    "name": "CIBOGOR",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031005",
+    "name": "BABAKAN",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031006",
+    "name": "SEMPUR",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031007",
+    "name": "TEGALLEGA",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031008",
+    "name": "BABAKAN PASAR",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031009",
+    "name": "PANARAGAN",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031010",
+    "name": "CIWARINGIN",
+    "districtId": "327103"
+  },
+  {
+    "id": "3271031011",
+    "name": "KEBON KALAPA",
+    "districtId": "327103"
+  }
+]

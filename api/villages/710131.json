@@ -1,0 +1,47 @@
+[
+  {
+    "id": "7101312001",
+    "name": "AMBANG I",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312002",
+    "name": "AMBANG II",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312003",
+    "name": "TADOY",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312004",
+    "name": "BOLAANG",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312005",
+    "name": "BANTIK",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312006",
+    "name": "LOLAN",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312007",
+    "name": "TADOY I",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312008",
+    "name": "BOLAANG SATU",
+    "districtId": "710131"
+  },
+  {
+    "id": "7101312009",
+    "name": "LOLAN DUA",
+    "districtId": "710131"
+  }
+]

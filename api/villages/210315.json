@@ -1,0 +1,37 @@
+[
+  {
+    "id": "2103152001",
+    "name": "TANJUNG",
+    "districtId": "210315"
+  },
+  {
+    "id": "2103152002",
+    "name": "CERUK",
+    "districtId": "210315"
+  },
+  {
+    "id": "2103152003",
+    "name": "KELANGA",
+    "districtId": "210315"
+  },
+  {
+    "id": "2103152004",
+    "name": "PENGADAH",
+    "districtId": "210315"
+  },
+  {
+    "id": "2103152005",
+    "name": "SEBADAI ULU",
+    "districtId": "210315"
+  },
+  {
+    "id": "2103152006",
+    "name": "LIMAU MANIS",
+    "districtId": "210315"
+  },
+  {
+    "id": "2103152007",
+    "name": "SELEMAN",
+    "districtId": "210315"
+  }
+]

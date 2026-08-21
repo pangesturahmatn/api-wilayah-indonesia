@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5302232001",
+    "name": "LOTAS",
+    "districtId": "530223"
+  },
+  {
+    "id": "5302232002",
+    "name": "SABNALA",
+    "districtId": "530223"
+  },
+  {
+    "id": "5302232003",
+    "name": "KOLOTO",
+    "districtId": "530223"
+  },
+  {
+    "id": "5302232004",
+    "name": "NITI",
+    "districtId": "530223"
+  },
+  {
+    "id": "5302232005",
+    "name": "OBAKI",
+    "districtId": "530223"
+  },
+  {
+    "id": "5302232006",
+    "name": "BENEHE",
+    "districtId": "530223"
+  }
+]

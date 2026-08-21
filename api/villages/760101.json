@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7601011006",
+    "name": "BAMBALAMOTU",
+    "districtId": "760101"
+  },
+  {
+    "id": "7601012003",
+    "name": "POLEWALI",
+    "districtId": "760101"
+  },
+  {
+    "id": "7601012004",
+    "name": "RANDOMAYANG",
+    "districtId": "760101"
+  },
+  {
+    "id": "7601012007",
+    "name": "PANGIANG",
+    "districtId": "760101"
+  },
+  {
+    "id": "7601012008",
+    "name": "KALOLA",
+    "districtId": "760101"
+  },
+  {
+    "id": "7601012009",
+    "name": "WULAI",
+    "districtId": "760101"
+  }
+]

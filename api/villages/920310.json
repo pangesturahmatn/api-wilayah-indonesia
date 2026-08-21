@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9203101001",
+    "name": "WAGOM",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203101002",
+    "name": "WAGOM UTARA",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203101003",
+    "name": "DULANPOKPOK",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203102004",
+    "name": "TANAMA",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203102005",
+    "name": "KAPAURTUTIN",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203102006",
+    "name": "SEKBAN",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203102007",
+    "name": "TOREA",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203102008",
+    "name": "SEKRU",
+    "districtId": "920310"
+  },
+  {
+    "id": "9203102009",
+    "name": "SUKURU TUARE",
+    "districtId": "920310"
+  }
+]

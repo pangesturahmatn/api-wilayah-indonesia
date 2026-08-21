@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1112032001",
+    "name": "KEDAI",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032002",
+    "name": "PADANG",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032003",
+    "name": "TENGAH",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032005",
+    "name": "PAYA",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032006",
+    "name": "SEUNEULOP",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032007",
+    "name": "LHOK PUNTOY",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032009",
+    "name": "LADANG PANAH",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032010",
+    "name": "PUSU INGIN JAYA",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032011",
+    "name": "PANTON MAKMUR",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032022",
+    "name": "LHUENG BARO",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032023",
+    "name": "TOKOH",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032024",
+    "name": "BLANG MANGGENG",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032025",
+    "name": "PANTE RAJA",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032026",
+    "name": "SEJAHTERA",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032027",
+    "name": "LHOK PAWOH",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032029",
+    "name": "PANTE PIRAK",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032030",
+    "name": "UJUNG PADANG",
+    "districtId": "111203"
+  },
+  {
+    "id": "1112032031",
+    "name": "PANTE CERMIN",
+    "districtId": "111203"
+  }
+]

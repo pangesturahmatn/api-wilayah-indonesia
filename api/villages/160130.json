@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1601302001",
+    "name": "BATU MARTA I",
+    "districtId": "160130"
+  },
+  {
+    "id": "1601302002",
+    "name": "BATU MARTA II",
+    "districtId": "160130"
+  },
+  {
+    "id": "1601302003",
+    "name": "LEKIS REJO",
+    "districtId": "160130"
+  },
+  {
+    "id": "1601302004",
+    "name": "LUBUK BANJAR",
+    "districtId": "160130"
+  },
+  {
+    "id": "1601302005",
+    "name": "MARTA JAYA",
+    "districtId": "160130"
+  },
+  {
+    "id": "1601302006",
+    "name": "BATU RADEN",
+    "districtId": "160130"
+  },
+  {
+    "id": "1601302007",
+    "name": "BATTU WINANGUN",
+    "districtId": "160130"
+  }
+]

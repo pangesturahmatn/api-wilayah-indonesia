@@ -1,0 +1,72 @@
+[
+  {
+    "id": "9504162001",
+    "name": "ABENA",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162002",
+    "name": "NOGOBUMBU",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162003",
+    "name": "BILUBAGA",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162004",
+    "name": "GABUNGGOBAK",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162005",
+    "name": "WULURIK",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162006",
+    "name": "WANGGULAM",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162007",
+    "name": "BITILLABUR",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162008",
+    "name": "WINDIK",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162009",
+    "name": "YIBALO",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162010",
+    "name": "WANIA",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162011",
+    "name": "ARELAM",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162012",
+    "name": "GELALO",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162013",
+    "name": "DUMA",
+    "districtId": "950416"
+  },
+  {
+    "id": "9504162014",
+    "name": "YINAMA",
+    "districtId": "950416"
+  }
+]

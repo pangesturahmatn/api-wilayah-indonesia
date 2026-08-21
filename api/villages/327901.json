@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3279011001",
+    "name": "BANJAR",
+    "districtId": "327901"
+  },
+  {
+    "id": "3279011002",
+    "name": "MEKARSARI",
+    "districtId": "327901"
+  },
+  {
+    "id": "3279011006",
+    "name": "SITUBATU",
+    "districtId": "327901"
+  },
+  {
+    "id": "3279012003",
+    "name": "BALOKANG",
+    "districtId": "327901"
+  },
+  {
+    "id": "3279012004",
+    "name": "CIBEUREUM",
+    "districtId": "327901"
+  },
+  {
+    "id": "3279012005",
+    "name": "NEGLASARI",
+    "districtId": "327901"
+  },
+  {
+    "id": "3279012007",
+    "name": "JAJAWAR",
+    "districtId": "327901"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3502212001",
+    "name": "BARENG",
+    "districtId": "350221"
+  },
+  {
+    "id": "3502212002",
+    "name": "TAMBANG",
+    "districtId": "350221"
+  },
+  {
+    "id": "3502212003",
+    "name": "KRISIK",
+    "districtId": "350221"
+  },
+  {
+    "id": "3502212004",
+    "name": "PUDAK WETAN",
+    "districtId": "350221"
+  },
+  {
+    "id": "3502212005",
+    "name": "BANJAREJO",
+    "districtId": "350221"
+  },
+  {
+    "id": "3502212006",
+    "name": "PUDAK KULON",
+    "districtId": "350221"
+  }
+]

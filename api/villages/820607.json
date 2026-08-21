@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8206072001",
+    "name": "DODAGA",
+    "districtId": "820607"
+  },
+  {
+    "id": "8206072002",
+    "name": "DAKAINO",
+    "districtId": "820607"
+  },
+  {
+    "id": "8206072003",
+    "name": "AKEDAGA",
+    "districtId": "820607"
+  },
+  {
+    "id": "8206072004",
+    "name": "TOBOINO",
+    "districtId": "820607"
+  },
+  {
+    "id": "8206072005",
+    "name": "TUTULING JAYA",
+    "districtId": "820607"
+  },
+  {
+    "id": "8206072006",
+    "name": "WOKA JAYA",
+    "districtId": "820607"
+  },
+  {
+    "id": "8206072007",
+    "name": "RAWAMANGUN",
+    "districtId": "820607"
+  },
+  {
+    "id": "8206072008",
+    "name": "SIDOMULYO",
+    "districtId": "820607"
+  }
+]

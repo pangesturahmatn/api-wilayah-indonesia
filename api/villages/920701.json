@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9207011001",
+    "name": "WASIOR I",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012002",
+    "name": "RADO",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012003",
+    "name": "DOTIR",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012004",
+    "name": "MANIWAK",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012005",
+    "name": "WASIOR II",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012006",
+    "name": "MAIMARI",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012007",
+    "name": "MORU",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012009",
+    "name": "MANOPI",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012010",
+    "name": "RAMIKI",
+    "districtId": "920701"
+  },
+  {
+    "id": "9207012011",
+    "name": "IRIATI",
+    "districtId": "920701"
+  }
+]

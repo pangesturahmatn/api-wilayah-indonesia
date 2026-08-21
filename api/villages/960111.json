@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9601112001",
+    "name": "INDIWI",
+    "districtId": "960111"
+  },
+  {
+    "id": "9601112002",
+    "name": "KLABOT",
+    "districtId": "960111"
+  },
+  {
+    "id": "9601112003",
+    "name": "MLAT",
+    "districtId": "960111"
+  },
+  {
+    "id": "9601112004",
+    "name": "MLAWES",
+    "districtId": "960111"
+  },
+  {
+    "id": "9601112005",
+    "name": "MLASFA",
+    "districtId": "960111"
+  },
+  {
+    "id": "9601112006",
+    "name": "KANOLO",
+    "districtId": "960111"
+  },
+  {
+    "id": "9601112007",
+    "name": "SOMIR",
+    "districtId": "960111"
+  },
+  {
+    "id": "9601112008",
+    "name": "WARKTI",
+    "districtId": "960111"
+  }
+]

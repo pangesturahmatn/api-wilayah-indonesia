@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1301102001",
+    "name": "LUNANG",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102003",
+    "name": "LUNANG UTARA",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102004",
+    "name": "LUNANG SELATAN",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102005",
+    "name": "LUNANG BARAT",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102015",
+    "name": "SINDANG LUNANG",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102016",
+    "name": "PONDOK PARIAN LUNANG",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102017",
+    "name": "LUNANG TENGAH",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102018",
+    "name": "LUNANG SATU",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102019",
+    "name": "LUNANG DUA",
+    "districtId": "130110"
+  },
+  {
+    "id": "1301102020",
+    "name": "LUNANG TIGA",
+    "districtId": "130110"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7302051001",
+    "name": "TANUNTUNG",
+    "districtId": "730205"
+  },
+  {
+    "id": "7302051002",
+    "name": "BONTO KAMASE",
+    "districtId": "730205"
+  },
+  {
+    "id": "7302052003",
+    "name": "KARASSING",
+    "districtId": "730205"
+  },
+  {
+    "id": "7302052004",
+    "name": "SINGA",
+    "districtId": "730205"
+  },
+  {
+    "id": "7302052005",
+    "name": "GUNTURU",
+    "districtId": "730205"
+  },
+  {
+    "id": "7302052006",
+    "name": "BORONG",
+    "districtId": "730205"
+  },
+  {
+    "id": "7302052007",
+    "name": "TUGONDENG",
+    "districtId": "730205"
+  },
+  {
+    "id": "7302052008",
+    "name": "PATARO",
+    "districtId": "730205"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3201251010",
+    "name": "CISARUA",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252001",
+    "name": "BATULAYANG",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252002",
+    "name": "JOGJOGAN",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252003",
+    "name": "CIBEUREUM",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252004",
+    "name": "CILEMBER",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252005",
+    "name": "CITEKO",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252006",
+    "name": "TUGU SELATAN",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252007",
+    "name": "LEUWIMALANG",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252008",
+    "name": "KOPO",
+    "districtId": "320125"
+  },
+  {
+    "id": "3201252009",
+    "name": "TUGU UTARA",
+    "districtId": "320125"
+  }
+]

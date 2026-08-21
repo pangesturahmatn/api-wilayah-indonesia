@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1507041006",
+    "name": "BANDAR JAYA",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042004",
+    "name": "RANTAU RASAU I",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042005",
+    "name": "RANTAU RASAU II",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042007",
+    "name": "HARAPAN MAKMUR",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042008",
+    "name": "BANGUN KARYA",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042009",
+    "name": "RANTAU JAYA",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042011",
+    "name": "SUNGAI DUSUN",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042013",
+    "name": "KARYA BAKTI",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042014",
+    "name": "MARGA MULYA",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042015",
+    "name": "PEMATANG MAYAN",
+    "districtId": "150704"
+  },
+  {
+    "id": "1507042016",
+    "name": "TRI MULYO",
+    "districtId": "150704"
+  }
+]

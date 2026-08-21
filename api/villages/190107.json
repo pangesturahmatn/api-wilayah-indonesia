@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1901072001",
+    "name": "RIAU",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072002",
+    "name": "PANGKAL NIUR",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072003",
+    "name": "PUGUL",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072004",
+    "name": "CIT",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072005",
+    "name": "DENIANG",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072006",
+    "name": "SILIP",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072007",
+    "name": "MAPUR",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072008",
+    "name": "BANYU ASIN",
+    "districtId": "190107"
+  },
+  {
+    "id": "1901072009",
+    "name": "BERBURA",
+    "districtId": "190107"
+  }
+]

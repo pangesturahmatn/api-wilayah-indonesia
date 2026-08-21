@@ -1,0 +1,82 @@
+[
+  {
+    "id": "6206051009",
+    "name": "SAMBA KAHAYAN",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052001",
+    "name": "TUMBANG LAHANG",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052002",
+    "name": "TEWANG PANJANG",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052003",
+    "name": "PETAK PUTI",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052004",
+    "name": "TELOK",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052005",
+    "name": "SAMBA DANUM",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052006",
+    "name": "SAMBA BAKUMPAI",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052007",
+    "name": "SAMBA KATUNG",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052008",
+    "name": "NAPU SAHUR",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052010",
+    "name": "BATU BADINDING",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052011",
+    "name": "RANTAU ASEM",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052012",
+    "name": "MIRAH KALANAMAN",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052013",
+    "name": "TUMBANG KALEMEI",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052014",
+    "name": "TUMBANG MARAK",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052015",
+    "name": "TUMBANG HANGEI",
+    "districtId": "620605"
+  },
+  {
+    "id": "6206052016",
+    "name": "TUMBANG PARIYEI",
+    "districtId": "620605"
+  }
+]

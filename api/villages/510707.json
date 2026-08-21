@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5107072001",
+    "name": "MUNCAN",
+    "districtId": "510707"
+  },
+  {
+    "id": "5107072002",
+    "name": "SELAT",
+    "districtId": "510707"
+  },
+  {
+    "id": "5107072003",
+    "name": "DUDA",
+    "districtId": "510707"
+  },
+  {
+    "id": "5107072004",
+    "name": "SEBUDI",
+    "districtId": "510707"
+  },
+  {
+    "id": "5107072005",
+    "name": "DUDA UTARA",
+    "districtId": "510707"
+  },
+  {
+    "id": "5107072006",
+    "name": "DUDA TIMUR",
+    "districtId": "510707"
+  },
+  {
+    "id": "5107072007",
+    "name": "PERINGSARI",
+    "districtId": "510707"
+  },
+  {
+    "id": "5107072008",
+    "name": "AMERTA BHUANA",
+    "districtId": "510707"
+  }
+]

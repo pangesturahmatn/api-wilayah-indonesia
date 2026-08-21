@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1401212001",
+    "name": "SIBERUANG",
+    "districtId": "140121"
+  },
+  {
+    "id": "1401212002",
+    "name": "BANDUR PICAK",
+    "districtId": "140121"
+  },
+  {
+    "id": "1401212003",
+    "name": "GUNUNG MALELO",
+    "districtId": "140121"
+  },
+  {
+    "id": "1401212004",
+    "name": "TABING",
+    "districtId": "140121"
+  },
+  {
+    "id": "1401212005",
+    "name": "PONGKAI",
+    "districtId": "140121"
+  },
+  {
+    "id": "1401212006",
+    "name": "TANJUNG",
+    "districtId": "140121"
+  }
+]

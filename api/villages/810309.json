@@ -1,0 +1,27 @@
+[
+  {
+    "id": "8103092001",
+    "name": "ARMA",
+    "districtId": "810309"
+  },
+  {
+    "id": "8103092002",
+    "name": "WATMURI",
+    "districtId": "810309"
+  },
+  {
+    "id": "8103092003",
+    "name": "MANGLUSI",
+    "districtId": "810309"
+  },
+  {
+    "id": "8103092004",
+    "name": "TUTUKEMBONG",
+    "districtId": "810309"
+  },
+  {
+    "id": "8103092005",
+    "name": "WATURU",
+    "districtId": "810309"
+  }
+]

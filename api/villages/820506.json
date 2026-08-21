@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8205062001",
+    "name": "DOFA",
+    "districtId": "820506"
+  },
+  {
+    "id": "8205062002",
+    "name": "LEKOKADAI",
+    "districtId": "820506"
+  },
+  {
+    "id": "8205062003",
+    "name": "LEKOSULA",
+    "districtId": "820506"
+  },
+  {
+    "id": "8205062009",
+    "name": "PAS IPA",
+    "districtId": "820506"
+  },
+  {
+    "id": "8205062014",
+    "name": "PELITA",
+    "districtId": "820506"
+  },
+  {
+    "id": "8205062017",
+    "name": "JOHOR",
+    "districtId": "820506"
+  },
+  {
+    "id": "8205062018",
+    "name": "LELYABA",
+    "districtId": "820506"
+  }
+]

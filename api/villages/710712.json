@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7107122001",
+    "name": "WIOI",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122002",
+    "name": "WIOI SATU",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122003",
+    "name": "WIOI DUA",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122004",
+    "name": "WIOI TIGA",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122005",
+    "name": "WIOI TIMUR",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122006",
+    "name": "PANGU",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122007",
+    "name": "PANGU SATU",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122008",
+    "name": "PANGU DUA",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122009",
+    "name": "WONGKAI",
+    "districtId": "710712"
+  },
+  {
+    "id": "7107122010",
+    "name": "WONGKAI SATU",
+    "districtId": "710712"
+  }
+]

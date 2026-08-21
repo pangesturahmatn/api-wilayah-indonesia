@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3206062001",
+    "name": "CISEMPUR",
+    "districtId": "320606"
+  },
+  {
+    "id": "3206062002",
+    "name": "SETIAWARAS",
+    "districtId": "320606"
+  },
+  {
+    "id": "3206062003",
+    "name": "EUREUNPALAY",
+    "districtId": "320606"
+  },
+  {
+    "id": "3206062004",
+    "name": "CIBALONG",
+    "districtId": "320606"
+  },
+  {
+    "id": "3206062005",
+    "name": "SINGAJAYA",
+    "districtId": "320606"
+  },
+  {
+    "id": "3206062006",
+    "name": "PARUNG",
+    "districtId": "320606"
+  }
+]

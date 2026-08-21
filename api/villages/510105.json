@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5101051001",
+    "name": "PENDEM",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101051003",
+    "name": "LOLOAN TIMUR",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101051005",
+    "name": "DAUHWARU",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101051009",
+    "name": "SANGKARAGUNG",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101052002",
+    "name": "PERANCAK",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101052004",
+    "name": "BATU AGUNG",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101052006",
+    "name": "BUDENG",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101052007",
+    "name": "AIR KUNING",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101052008",
+    "name": "YEHKUNING",
+    "districtId": "510105"
+  },
+  {
+    "id": "5101052010",
+    "name": "DANGINTUKADAYA",
+    "districtId": "510105"
+  }
+]

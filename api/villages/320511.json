@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3205112001",
+    "name": "LEUWIGOONG",
+    "districtId": "320511"
+  },
+  {
+    "id": "3205112002",
+    "name": "KARANGANYAR",
+    "districtId": "320511"
+  },
+  {
+    "id": "3205112003",
+    "name": "MARGACINTA",
+    "districtId": "320511"
+  },
+  {
+    "id": "3205112004",
+    "name": "MARGAHAYU",
+    "districtId": "320511"
+  },
+  {
+    "id": "3205112005",
+    "name": "DUNGUSIKU",
+    "districtId": "320511"
+  },
+  {
+    "id": "3205112006",
+    "name": "TAMBAK SARI",
+    "districtId": "320511"
+  },
+  {
+    "id": "3205112007",
+    "name": "SINDANGSARI",
+    "districtId": "320511"
+  },
+  {
+    "id": "3205112008",
+    "name": "KARANGSARI",
+    "districtId": "320511"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3603231001",
+    "name": "CISAUK",
+    "districtId": "360323"
+  },
+  {
+    "id": "3603232003",
+    "name": "MEKAR WANGI",
+    "districtId": "360323"
+  },
+  {
+    "id": "3603232005",
+    "name": "SURADITA",
+    "districtId": "360323"
+  },
+  {
+    "id": "3603232006",
+    "name": "SAMPORA",
+    "districtId": "360323"
+  },
+  {
+    "id": "3603232009",
+    "name": "DANGDANG",
+    "districtId": "360323"
+  },
+  {
+    "id": "3603232011",
+    "name": "CIBOGO",
+    "districtId": "360323"
+  }
+]

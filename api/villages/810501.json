@@ -1,0 +1,52 @@
+[
+  {
+    "id": "8105012003",
+    "name": "BULA",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012004",
+    "name": "SALAS",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012010",
+    "name": "ENGLAS",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012011",
+    "name": "BULA AIR FATOLO",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012012",
+    "name": "SESAR",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012022",
+    "name": "TANSI AMBON",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012023",
+    "name": "KAMPUNG WAILOLA",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012024",
+    "name": "KAMPUNG GOROM",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012025",
+    "name": "LIMUMIR",
+    "districtId": "810501"
+  },
+  {
+    "id": "8105012026",
+    "name": "FATTOLO",
+    "districtId": "810501"
+  }
+]

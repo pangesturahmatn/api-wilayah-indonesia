@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9502262001",
+    "name": "KARYE",
+    "districtId": "950226"
+  },
+  {
+    "id": "9502262002",
+    "name": "BATANI",
+    "districtId": "950226"
+  },
+  {
+    "id": "9502262003",
+    "name": "SEGAME",
+    "districtId": "950226"
+  },
+  {
+    "id": "9502262004",
+    "name": "PALUR SATU",
+    "districtId": "950226"
+  },
+  {
+    "id": "9502262005",
+    "name": "PALUR DUA",
+    "districtId": "950226"
+  },
+  {
+    "id": "9502262006",
+    "name": "SOPLE",
+    "districtId": "950226"
+  },
+  {
+    "id": "9502262007",
+    "name": "BAKATA",
+    "districtId": "950226"
+  }
+]

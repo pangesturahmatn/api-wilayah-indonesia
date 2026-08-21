@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9119012003",
+    "name": "FANINDI",
+    "districtId": "911901"
+  },
+  {
+    "id": "9119012004",
+    "name": "ODORI",
+    "districtId": "911901"
+  },
+  {
+    "id": "9119012010",
+    "name": "BINIKI",
+    "districtId": "911901"
+  },
+  {
+    "id": "9119012011",
+    "name": "DIDIABOLO",
+    "districtId": "911901"
+  },
+  {
+    "id": "9119012015",
+    "name": "WARBEFONDI",
+    "districtId": "911901"
+  },
+  {
+    "id": "9119012016",
+    "name": "AWAKI",
+    "districtId": "911901"
+  },
+  {
+    "id": "9119012019",
+    "name": "MARYAIDORI",
+    "districtId": "911901"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7104162001",
+    "name": "TULE",
+    "districtId": "710416"
+  },
+  {
+    "id": "7104162002",
+    "name": "TULE TENGAH",
+    "districtId": "710416"
+  },
+  {
+    "id": "7104162003",
+    "name": "TULE UTARA",
+    "districtId": "710416"
+  },
+  {
+    "id": "7104162004",
+    "name": "BOWOMBARU",
+    "districtId": "710416"
+  },
+  {
+    "id": "7104162005",
+    "name": "BOWOMBARU TENGAH",
+    "districtId": "710416"
+  },
+  {
+    "id": "7104162006",
+    "name": "BOWOMBARU UTARA",
+    "districtId": "710416"
+  }
+]

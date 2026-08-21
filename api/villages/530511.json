@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5305111001",
+    "name": "PURA",
+    "districtId": "530511"
+  },
+  {
+    "id": "5305112002",
+    "name": "MARU",
+    "districtId": "530511"
+  },
+  {
+    "id": "5305112003",
+    "name": "PURA UTARA",
+    "districtId": "530511"
+  },
+  {
+    "id": "5305112004",
+    "name": "PURA SELATAN",
+    "districtId": "530511"
+  },
+  {
+    "id": "5305112005",
+    "name": "PURA TIMUR",
+    "districtId": "530511"
+  },
+  {
+    "id": "5305112006",
+    "name": "PURA BARAT",
+    "districtId": "530511"
+  }
+]

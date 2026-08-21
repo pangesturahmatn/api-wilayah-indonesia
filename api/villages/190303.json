@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1903032001",
+    "name": "AIRGEGAS",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032002",
+    "name": "DELAS",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032003",
+    "name": "PERGAM",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032004",
+    "name": "BENCAH",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032005",
+    "name": "NYELANDING",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032006",
+    "name": "NANGKA",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032007",
+    "name": "RANGGAS",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032008",
+    "name": "AIRBARA",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032009",
+    "name": "SIDOHARJO",
+    "districtId": "190303"
+  },
+  {
+    "id": "1903032010",
+    "name": "TEPUS",
+    "districtId": "190303"
+  }
+]

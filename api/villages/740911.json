@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7409112001",
+    "name": "TANJUNG BUNGA",
+    "districtId": "740911"
+  },
+  {
+    "id": "7409112002",
+    "name": "KAMPOH BUNGA",
+    "districtId": "740911"
+  },
+  {
+    "id": "7409112003",
+    "name": "LEMO BAJO",
+    "districtId": "740911"
+  },
+  {
+    "id": "7409112004",
+    "name": "BARASANGA",
+    "districtId": "740911"
+  },
+  {
+    "id": "7409112005",
+    "name": "WAWOLESEA",
+    "districtId": "740911"
+  },
+  {
+    "id": "7409112006",
+    "name": "TOREO",
+    "districtId": "740911"
+  },
+  {
+    "id": "7409112007",
+    "name": "OTIPULU",
+    "districtId": "740911"
+  },
+  {
+    "id": "7409112009",
+    "name": "KAMPOH CINA",
+    "districtId": "740911"
+  }
+]

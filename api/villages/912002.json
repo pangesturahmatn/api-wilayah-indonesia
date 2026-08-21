@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9120022001",
+    "name": "DABRA",
+    "districtId": "912002"
+  },
+  {
+    "id": "9120022002",
+    "name": "TAIYEVE",
+    "districtId": "912002"
+  },
+  {
+    "id": "9120022003",
+    "name": "FUAO",
+    "districtId": "912002"
+  },
+  {
+    "id": "9120022004",
+    "name": "PAPASENA I",
+    "districtId": "912002"
+  },
+  {
+    "id": "9120022005",
+    "name": "PAPASENA II",
+    "districtId": "912002"
+  },
+  {
+    "id": "9120022006",
+    "name": "DOU",
+    "districtId": "912002"
+  },
+  {
+    "id": "9120022008",
+    "name": "FOKRI",
+    "districtId": "912002"
+  },
+  {
+    "id": "9120022015",
+    "name": "TARIA",
+    "districtId": "912002"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3312251002",
+    "name": "GIRIHARJO",
+    "districtId": "331225"
+  },
+  {
+    "id": "3312252001",
+    "name": "PUHPELEM",
+    "districtId": "331225"
+  },
+  {
+    "id": "3312252003",
+    "name": "NGUNENG",
+    "districtId": "331225"
+  },
+  {
+    "id": "3312252004",
+    "name": "SUKOREJO",
+    "districtId": "331225"
+  },
+  {
+    "id": "3312252005",
+    "name": "TENGGER",
+    "districtId": "331225"
+  },
+  {
+    "id": "3312252006",
+    "name": "GOLO",
+    "districtId": "331225"
+  }
+]

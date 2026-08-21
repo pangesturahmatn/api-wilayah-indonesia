@@ -1,0 +1,217 @@
+[
+  {
+    "id": "1111022018",
+    "name": "BLANG ME TIMU",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022019",
+    "name": "LANCANG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022020",
+    "name": "BLANG LANCANG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022021",
+    "name": "TEUPIN KUPULA",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022022",
+    "name": "TANJONG BUNGONG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022023",
+    "name": "DAYAH BARO",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022024",
+    "name": "ULEE RABO",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022025",
+    "name": "LUENG TEUNGOH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022026",
+    "name": "LAMPOH OE",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022027",
+    "name": "PULO RANGKILEH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022028",
+    "name": "TUFAH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022029",
+    "name": "SAMPO AJAD",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022030",
+    "name": "DARUL AMAN",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022031",
+    "name": "LHOK KULAM",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022032",
+    "name": "ULEE BLANG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022033",
+    "name": "UTEUN PEUPALEH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022034",
+    "name": "ULEE GAJAH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022035",
+    "name": "ALUE SEUTUI",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022036",
+    "name": "BLANG NEUBOK",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022037",
+    "name": "MATANG BANGKA",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022038",
+    "name": "MATANG TEUNGOH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022039",
+    "name": "MATANG NIBONG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022040",
+    "name": "BLANG ME BARAT",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022041",
+    "name": "KEUDE JEUNIEB",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022042",
+    "name": "COT GEULUMPANG BAROH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022043",
+    "name": "COT GEULUMPANG TUNONG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022044",
+    "name": "MEUNASAH KEUTAPANG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022045",
+    "name": "MEUNASAH DAYAH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022046",
+    "name": "LHEU SIMPANG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022047",
+    "name": "LHEU BARAT",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022048",
+    "name": "JEUMPA SIKURENG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022049",
+    "name": "JANGGOT SEUNGKO",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022050",
+    "name": "MEUNASAH TAMBO",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022051",
+    "name": "MEUNASAH KEUPULA",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022052",
+    "name": "MEUNASAH TUNONG LUENG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022053",
+    "name": "MEUNASAH ALUE",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022054",
+    "name": "BLANG POHROH",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022057",
+    "name": "MEUNASAH LUENG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022058",
+    "name": "DAYAH BLANG RALEU",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022059",
+    "name": "MEUNASAH BLANG",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022060",
+    "name": "ALUE LAMSABA",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022061",
+    "name": "MEUNASAH KOTA",
+    "districtId": "111102"
+  },
+  {
+    "id": "1111022062",
+    "name": "PAYA BILI",
+    "districtId": "111102"
+  }
+]

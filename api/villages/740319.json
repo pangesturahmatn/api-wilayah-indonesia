@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7403191004",
+    "name": "DANA",
+    "districtId": "740319"
+  },
+  {
+    "id": "7403191007",
+    "name": "WALI",
+    "districtId": "740319"
+  },
+  {
+    "id": "7403192001",
+    "name": "LAKAPODO",
+    "districtId": "740319"
+  },
+  {
+    "id": "7403192002",
+    "name": "WAKADIA",
+    "districtId": "740319"
+  },
+  {
+    "id": "7403192003",
+    "name": "MATARAWA",
+    "districtId": "740319"
+  },
+  {
+    "id": "7403192005",
+    "name": "BHANGKALI BARAT",
+    "districtId": "740319"
+  },
+  {
+    "id": "7403192006",
+    "name": "BANGKALI",
+    "districtId": "740319"
+  },
+  {
+    "id": "7403192008",
+    "name": "LABAHA",
+    "districtId": "740319"
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "9503232001",
+    "name": "UBAHAK",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232002",
+    "name": "SARUK",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232003",
+    "name": "PINI",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232004",
+    "name": "SOSOMIKMA",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232005",
+    "name": "SUHUNTEK",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232006",
+    "name": "KELENG",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232007",
+    "name": "SILONG",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232008",
+    "name": "NURAP",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232009",
+    "name": "WAMUHUK",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232010",
+    "name": "WELILE",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232011",
+    "name": "MABIEN",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232012",
+    "name": "KIBIANGGEN",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232013",
+    "name": "KOLUANG",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232014",
+    "name": "TOLOMBING",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232015",
+    "name": "FURULUK",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232016",
+    "name": "OBLIN",
+    "districtId": "950323"
+  },
+  {
+    "id": "9503232017",
+    "name": "BISIFAK",
+    "districtId": "950323"
+  }
+]

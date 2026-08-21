@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5301042003",
+    "name": "BOKONUSAN",
+    "districtId": "530104"
+  },
+  {
+    "id": "5301042004",
+    "name": "OTAN",
+    "districtId": "530104"
+  },
+  {
+    "id": "5301042005",
+    "name": "UITAO",
+    "districtId": "530104"
+  },
+  {
+    "id": "5301042006",
+    "name": "UIASA",
+    "districtId": "530104"
+  },
+  {
+    "id": "5301042008",
+    "name": "HANSISI",
+    "districtId": "530104"
+  },
+  {
+    "id": "5301042009",
+    "name": "HUILELOT",
+    "districtId": "530104"
+  },
+  {
+    "id": "5301042011",
+    "name": "BATUINAN",
+    "districtId": "530104"
+  },
+  {
+    "id": "5301042013",
+    "name": "LETBAUN",
+    "districtId": "530104"
+  }
+]

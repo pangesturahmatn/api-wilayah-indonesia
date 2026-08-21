@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7502072001",
+    "name": "BUBAA",
+    "districtId": "750207"
+  },
+  {
+    "id": "7502072002",
+    "name": "LITO",
+    "districtId": "750207"
+  },
+  {
+    "id": "7502072003",
+    "name": "LIMBATIHU",
+    "districtId": "750207"
+  },
+  {
+    "id": "7502072004",
+    "name": "BUKIT KARYA",
+    "districtId": "750207"
+  },
+  {
+    "id": "7502072005",
+    "name": "APITALAWU",
+    "districtId": "750207"
+  },
+  {
+    "id": "7502072006",
+    "name": "BANGGA",
+    "districtId": "750207"
+  },
+  {
+    "id": "7502072007",
+    "name": "TOWAYU",
+    "districtId": "750207"
+  },
+  {
+    "id": "7502072008",
+    "name": "OLIBU",
+    "districtId": "750207"
+  }
+]

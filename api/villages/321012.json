@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3210122006",
+    "name": "GANDU",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122007",
+    "name": "DAWUAN",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122008",
+    "name": "GENTENG",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122010",
+    "name": "MANDAPA",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122011",
+    "name": "BALIDA",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122012",
+    "name": "KARANGANYAR",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122013",
+    "name": "SALAWANA",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122015",
+    "name": "BOJONGCIDERES",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122017",
+    "name": "SINARJATI",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122018",
+    "name": "PASIRMALATI",
+    "districtId": "321012"
+  },
+  {
+    "id": "3210122021",
+    "name": "BATURUYUK",
+    "districtId": "321012"
+  }
+]

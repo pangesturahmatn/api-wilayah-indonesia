@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1202061001",
+    "name": "SARULLA",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062002",
+    "name": "TORDOLOK NAULI",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062003",
+    "name": "SIGURUNG-GURUNG",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062004",
+    "name": "SILANGKITANG",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062005",
+    "name": "SITOLUOMPU",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062006",
+    "name": "SIOPAT BAHAL",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062007",
+    "name": "PARDOMUAN NAINGGOLAN",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062008",
+    "name": "NAHORNOP MARSADA",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062009",
+    "name": "PARSAORAN SAMOSIR",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062010",
+    "name": "SUKA MAJU",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062011",
+    "name": "SETIA",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062012",
+    "name": "PARSAORAN NAINGGOLAN",
+    "districtId": "120206"
+  },
+  {
+    "id": "1202062013",
+    "name": "PARDAMEAN NAINGGOLAN",
+    "districtId": "120206"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3210252001",
+    "name": "PASIRAYU",
+    "districtId": "321025"
+  },
+  {
+    "id": "3210252002",
+    "name": "SINDANG",
+    "districtId": "321025"
+  },
+  {
+    "id": "3210252003",
+    "name": "GARAWASTU",
+    "districtId": "321025"
+  },
+  {
+    "id": "3210252004",
+    "name": "INDRAKILA",
+    "districtId": "321025"
+  },
+  {
+    "id": "3210252005",
+    "name": "GUNUNGKUNING",
+    "districtId": "321025"
+  },
+  {
+    "id": "3210252007",
+    "name": "SANGKANHURIP",
+    "districtId": "321025"
+  },
+  {
+    "id": "3210252008",
+    "name": "BAYUREJA",
+    "districtId": "321025"
+  }
+]

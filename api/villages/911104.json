@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9111042001",
+    "name": "DUBU",
+    "districtId": "911104"
+  },
+  {
+    "id": "9111042002",
+    "name": "UMURAF",
+    "districtId": "911104"
+  },
+  {
+    "id": "9111042003",
+    "name": "SEMOGRAFI",
+    "districtId": "911104"
+  },
+  {
+    "id": "9111042005",
+    "name": "EMBI",
+    "districtId": "911104"
+  },
+  {
+    "id": "9111042015",
+    "name": "YAMRAF DUA",
+    "districtId": "911104"
+  },
+  {
+    "id": "9111042017",
+    "name": "TATAKRA",
+    "districtId": "911104"
+  }
+]

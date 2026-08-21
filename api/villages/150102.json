@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1501022001",
+    "name": "SANGGARAN AGUNG",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022002",
+    "name": "KOTA BARU SANGGARAN AGUNG",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022003",
+    "name": "PENDUNG TALANG GENTING",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022004",
+    "name": "SELEMAN",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022005",
+    "name": "TEBING TINGGI",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022006",
+    "name": "CUPAK",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022007",
+    "name": "TANJUNGTANAH",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022008",
+    "name": "KOTO TENGAH",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022013",
+    "name": "SIMPANG EMPAT",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022014",
+    "name": "TALANG KEMULUN",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022015",
+    "name": "DUSUN BARU TANJUNG TANAH",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022016",
+    "name": "PASAR SORE SELEMAN",
+    "districtId": "150102"
+  },
+  {
+    "id": "1501022018",
+    "name": "TANJUNGHARAPAN",
+    "districtId": "150102"
+  }
+]

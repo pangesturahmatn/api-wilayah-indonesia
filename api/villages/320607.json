@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3206072001",
+    "name": "PARUNGPONTENG",
+    "districtId": "320607"
+  },
+  {
+    "id": "3206072002",
+    "name": "CIGUNUNG",
+    "districtId": "320607"
+  },
+  {
+    "id": "3206072003",
+    "name": "CIBANTENG",
+    "districtId": "320607"
+  },
+  {
+    "id": "3206072004",
+    "name": "BARUMEKAR",
+    "districtId": "320607"
+  },
+  {
+    "id": "3206072005",
+    "name": "CIBUNGUR",
+    "districtId": "320607"
+  },
+  {
+    "id": "3206072006",
+    "name": "BURUJULJAYA",
+    "districtId": "320607"
+  },
+  {
+    "id": "3206072007",
+    "name": "GIRIKENCANA",
+    "districtId": "320607"
+  },
+  {
+    "id": "3206072008",
+    "name": "KARYABAKTI",
+    "districtId": "320607"
+  }
+]

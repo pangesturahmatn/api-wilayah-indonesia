@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1101142001",
+    "name": "PAYA DAPUR",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142002",
+    "name": "SAPIK",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142003",
+    "name": "ALAI",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142004",
+    "name": "DURIAN KAWAN",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142005",
+    "name": "LAWE SAWAH",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142006",
+    "name": "LAWE BULUH DIDI",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142007",
+    "name": "PUCUK LEMBANG",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142008",
+    "name": "PAYA LABA",
+    "districtId": "110114"
+  },
+  {
+    "id": "1101142009",
+    "name": "LAWE CIMANOK",
+    "districtId": "110114"
+  }
+]

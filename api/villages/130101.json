@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1301012001",
+    "name": "INDERAPURA",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012002",
+    "name": "MUARO SAKAI INDERAPURA",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012003",
+    "name": "TIGA SEPAKAT INDERAPURA",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012004",
+    "name": "INDERAPURA BARAT",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012005",
+    "name": "KUDO-KUDO INDERAPURA",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012006",
+    "name": "INDERAPURA SELATAN",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012009",
+    "name": "SIMPANG LAMA INDERAPURA",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012010",
+    "name": "TIGO SUNGAI INDERAPURA",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012011",
+    "name": "TLUK AMPLU INDERAPURA",
+    "districtId": "130101"
+  },
+  {
+    "id": "1301012012",
+    "name": "INDERAPURA TENGAH",
+    "districtId": "130101"
+  }
+]

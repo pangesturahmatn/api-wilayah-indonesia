@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3215212001",
+    "name": "MAJALAYA",
+    "districtId": "321521"
+  },
+  {
+    "id": "3215212002",
+    "name": "CIRANGGON",
+    "districtId": "321521"
+  },
+  {
+    "id": "3215212003",
+    "name": "PASIRJENGKOL",
+    "districtId": "321521"
+  },
+  {
+    "id": "3215212005",
+    "name": "SARIJAYA",
+    "districtId": "321521"
+  },
+  {
+    "id": "3215212006",
+    "name": "PASIRMULYA",
+    "districtId": "321521"
+  },
+  {
+    "id": "3215212007",
+    "name": "LEMAHMULYA",
+    "districtId": "321521"
+  },
+  {
+    "id": "3215212008",
+    "name": "BENGLE",
+    "districtId": "321521"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3203152001",
+    "name": "CIDADAP",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152002",
+    "name": "CIMENTENG",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152003",
+    "name": "SUSUKAN",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152004",
+    "name": "SUKAJADI",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152005",
+    "name": "SUKADANA",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152006",
+    "name": "MARGALUYU",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152007",
+    "name": "KARYAMUKTI",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152008",
+    "name": "CAMPAKA",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152009",
+    "name": "WANGUNJAYA",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152010",
+    "name": "GIRIMUKTI",
+    "districtId": "320315"
+  },
+  {
+    "id": "3203152011",
+    "name": "MEKARJAYA",
+    "districtId": "320315"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7603131001",
+    "name": "NOSU",
+    "districtId": "760313"
+  },
+  {
+    "id": "7603132002",
+    "name": "MINANGA",
+    "districtId": "760313"
+  },
+  {
+    "id": "7603132003",
+    "name": "BATUPAPAN",
+    "districtId": "760313"
+  },
+  {
+    "id": "7603132004",
+    "name": "MASEWWE",
+    "districtId": "760313"
+  },
+  {
+    "id": "7603132005",
+    "name": "SIWI",
+    "districtId": "760313"
+  },
+  {
+    "id": "7603132006",
+    "name": "MINANGA TIMUR",
+    "districtId": "760313"
+  },
+  {
+    "id": "7603132007",
+    "name": "PARINDING",
+    "districtId": "760313"
+  }
+]

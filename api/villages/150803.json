@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1508031006",
+    "name": "TANJUNG GEDANG",
+    "districtId": "150803"
+  },
+  {
+    "id": "1508031007",
+    "name": "BUNGO TIMUR",
+    "districtId": "150803"
+  },
+  {
+    "id": "1508031008",
+    "name": "BUNGO BARAT",
+    "districtId": "150803"
+  },
+  {
+    "id": "1508031022",
+    "name": "JAYA SETIA",
+    "districtId": "150803"
+  },
+  {
+    "id": "1508031023",
+    "name": "BATANG BUNGO",
+    "districtId": "150803"
+  }
+]

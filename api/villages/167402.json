@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1674021003",
+    "name": "KARANG RAJA",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021004",
+    "name": "TUGU KECIL",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021005",
+    "name": "PRABU JAYA",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021006",
+    "name": "MUARA DUA",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021007",
+    "name": "GUNUNG IBUL",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021008",
+    "name": "GUNUNG IBUL BARAT",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021009",
+    "name": "SUKAJADI",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021010",
+    "name": "KARANG JAYA",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021011",
+    "name": "MUARA DUA BARAT",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021012",
+    "name": "GUNUNG IBUL TIMUR",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021013",
+    "name": "GUNUNG IBUL SELATAN",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021014",
+    "name": "GUNUNG IBUL UTARA",
+    "districtId": "167402"
+  },
+  {
+    "id": "1674021015",
+    "name": "ARIMBI JAYA",
+    "districtId": "167402"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1116062001",
+    "name": "BUKIT RATA",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062002",
+    "name": "PANGKALAN",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062003",
+    "name": "TANJUNG MANCANG",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062004",
+    "name": "SIMPANG KANAN",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062005",
+    "name": "TANJUNG GENTENG",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062006",
+    "name": "GERENGGAM",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062007",
+    "name": "SUKA MAKMUR",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062008",
+    "name": "ALUR SELEBU",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062010",
+    "name": "SUNGAI LIPUT",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062011",
+    "name": "KEBUN SUNGAI LIPUT",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062012",
+    "name": "PURWODADI",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062013",
+    "name": "JAWA",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062014",
+    "name": "SIDODADI",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062015",
+    "name": "KARANG JADI",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062016",
+    "name": "SEUMADAM",
+    "districtId": "111606"
+  },
+  {
+    "id": "1116062021",
+    "name": "ALUR MENTAWAK",
+    "districtId": "111606"
+  }
+]

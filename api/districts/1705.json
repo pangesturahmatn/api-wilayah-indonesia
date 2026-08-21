@@ -1,0 +1,72 @@
+[
+  {
+    "id": "170501",
+    "name": "SUKARAJA",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170502",
+    "name": "SELUMA",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170503",
+    "name": "TALO",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170504",
+    "name": "SEMIDANG ALAS",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170505",
+    "name": "SEMIDANG ALAS MARAS",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170506",
+    "name": "AIR PERIUKAN",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170507",
+    "name": "LUBUK SANDI",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170508",
+    "name": "SELUMA BARAT",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170509",
+    "name": "SELUMA TIMUR",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170510",
+    "name": "SELUMA UTARA",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170511",
+    "name": "SELUMA SELATAN",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170512",
+    "name": "TALO KECIL",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170513",
+    "name": "ULU TALO",
+    "regencyId": "1705"
+  },
+  {
+    "id": "170514",
+    "name": "ILIR TALO",
+    "regencyId": "1705"
+  }
+]

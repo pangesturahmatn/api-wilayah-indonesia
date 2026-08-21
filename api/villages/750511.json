@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7505112001",
+    "name": "DEME I",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112002",
+    "name": "BULUWATU",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112003",
+    "name": "DULUKAPA",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112004",
+    "name": "DEME II",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112005",
+    "name": "BULADU",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112006",
+    "name": "HULAWA",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112007",
+    "name": "WUBUDU",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112008",
+    "name": "BUBALANGO",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112009",
+    "name": "MOTIHELUMO",
+    "districtId": "750511"
+  },
+  {
+    "id": "7505112010",
+    "name": "KOLUWOKA",
+    "districtId": "750511"
+  }
+]

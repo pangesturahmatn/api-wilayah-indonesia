@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9110011001",
+    "name": "MARARENA",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110011002",
+    "name": "SARMI KOTA",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012003",
+    "name": "SARMO",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012004",
+    "name": "LIKI",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012006",
+    "name": "SAWAR",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012007",
+    "name": "BAGAISERWAR",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012014",
+    "name": "ARMO",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012018",
+    "name": "BAGAISEWAR II",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012019",
+    "name": "PULAU ARMO",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012020",
+    "name": "LEMBAH NEIDAM",
+    "districtId": "911001"
+  },
+  {
+    "id": "9110012021",
+    "name": "TEFAREWAR",
+    "districtId": "911001"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "5107041002",
+    "name": "SUBAGAN",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107041003",
+    "name": "PADANGKERTA",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107041004",
+    "name": "KARANGASEM",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042001",
+    "name": "BUGBUG",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042005",
+    "name": "TUMBU",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042006",
+    "name": "SERAYA",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042007",
+    "name": "SERAYA BARAT",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042008",
+    "name": "SERAYA TIMUR",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042009",
+    "name": "PERTIMA",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042010",
+    "name": "TEGALINGGAH",
+    "districtId": "510704"
+  },
+  {
+    "id": "5107042011",
+    "name": "BUKIT",
+    "districtId": "510704"
+  }
+]

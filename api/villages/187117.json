@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1871171001",
+    "name": "ENGGAL",
+    "districtId": "187117"
+  },
+  {
+    "id": "1871171002",
+    "name": "PELITA",
+    "districtId": "187117"
+  },
+  {
+    "id": "1871171003",
+    "name": "TANJUNGKARANG",
+    "districtId": "187117"
+  },
+  {
+    "id": "1871171004",
+    "name": "GUNUNGSARI",
+    "districtId": "187117"
+  },
+  {
+    "id": "1871171005",
+    "name": "RAWALAUT",
+    "districtId": "187117"
+  },
+  {
+    "id": "1871171006",
+    "name": "PAHOMAN",
+    "districtId": "187117"
+  }
+]

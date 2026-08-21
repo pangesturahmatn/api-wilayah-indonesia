@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7111042001",
+    "name": "MATAINDO",
+    "districtId": "711104"
+  },
+  {
+    "id": "7111042002",
+    "name": "ADOW",
+    "districtId": "711104"
+  },
+  {
+    "id": "7111042003",
+    "name": "TOROSIK",
+    "districtId": "711104"
+  },
+  {
+    "id": "7111042004",
+    "name": "TOBAYAGAN",
+    "districtId": "711104"
+  },
+  {
+    "id": "7111042005",
+    "name": "DEAGA",
+    "districtId": "711104"
+  },
+  {
+    "id": "7111042006",
+    "name": "ADOW SELATAN",
+    "districtId": "711104"
+  },
+  {
+    "id": "7111042007",
+    "name": "MATAINDO UTARA",
+    "districtId": "711104"
+  },
+  {
+    "id": "7111042008",
+    "name": "TOBAYAGAN SELATAN",
+    "districtId": "711104"
+  }
+]

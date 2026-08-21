@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9602102001",
+    "name": "MUGIM",
+    "districtId": "960210"
+  },
+  {
+    "id": "9602102002",
+    "name": "NUSA",
+    "districtId": "960210"
+  },
+  {
+    "id": "9602102003",
+    "name": "SAGA",
+    "districtId": "960210"
+  },
+  {
+    "id": "9602102004",
+    "name": "PURAGI",
+    "districtId": "960210"
+  },
+  {
+    "id": "9602102005",
+    "name": "TAWANGGIRE",
+    "districtId": "960210"
+  },
+  {
+    "id": "9602102006",
+    "name": "BEDARE",
+    "districtId": "960210"
+  }
+]

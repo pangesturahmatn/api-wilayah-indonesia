@@ -1,0 +1,27 @@
+[
+  {
+    "id": "3510012001",
+    "name": "SARONGAN",
+    "districtId": "351001"
+  },
+  {
+    "id": "3510012002",
+    "name": "PESANGGARAN",
+    "districtId": "351001"
+  },
+  {
+    "id": "3510012004",
+    "name": "SUMBERAGUNG",
+    "districtId": "351001"
+  },
+  {
+    "id": "3510012009",
+    "name": "KANDANGAN",
+    "districtId": "351001"
+  },
+  {
+    "id": "3510012010",
+    "name": "SUMBERMULYO",
+    "districtId": "351001"
+  }
+]

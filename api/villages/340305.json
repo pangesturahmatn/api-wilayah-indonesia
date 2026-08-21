@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3403052001",
+    "name": "SODO",
+    "districtId": "340305"
+  },
+  {
+    "id": "3403052002",
+    "name": "PAMPANG",
+    "districtId": "340305"
+  },
+  {
+    "id": "3403052003",
+    "name": "GROGOL",
+    "districtId": "340305"
+  },
+  {
+    "id": "3403052004",
+    "name": "KARANGDUWET",
+    "districtId": "340305"
+  },
+  {
+    "id": "3403052005",
+    "name": "KARANGASEM",
+    "districtId": "340305"
+  },
+  {
+    "id": "3403052006",
+    "name": "MULUSAN",
+    "districtId": "340305"
+  },
+  {
+    "id": "3403052007",
+    "name": "GIRING",
+    "districtId": "340305"
+  }
+]

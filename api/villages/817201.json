@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8172012001",
+    "name": "FIDITAN",
+    "districtId": "817201"
+  },
+  {
+    "id": "8172012002",
+    "name": "NGADI",
+    "districtId": "817201"
+  },
+  {
+    "id": "8172012003",
+    "name": "DULLAH",
+    "districtId": "817201"
+  },
+  {
+    "id": "8172012004",
+    "name": "LABETAWI",
+    "districtId": "817201"
+  },
+  {
+    "id": "8172012005",
+    "name": "TAMEDAN",
+    "districtId": "817201"
+  },
+  {
+    "id": "8172012006",
+    "name": "OHOITAHIT",
+    "districtId": "817201"
+  },
+  {
+    "id": "8172012007",
+    "name": "OHOITEL",
+    "districtId": "817201"
+  },
+  {
+    "id": "8172012008",
+    "name": "DULLAH LAUT",
+    "districtId": "817201"
+  }
+]

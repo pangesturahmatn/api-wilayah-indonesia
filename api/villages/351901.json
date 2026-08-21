@@ -1,0 +1,72 @@
+[
+  {
+    "id": "3519012001",
+    "name": "TAMBAKMAS",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012002",
+    "name": "TANJUNGREJO",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012003",
+    "name": "SUKOREJO",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012004",
+    "name": "PUCANGANOM",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012005",
+    "name": "KRANDEGAN",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012006",
+    "name": "SINGGAHAN",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012007",
+    "name": "SIDOREJO",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012008",
+    "name": "PALUR",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012009",
+    "name": "MOJOREJO",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012010",
+    "name": "REJOSARI",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012011",
+    "name": "KEBONSARI",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012012",
+    "name": "BALEREJO",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012013",
+    "name": "KEDONDONG",
+    "districtId": "351901"
+  },
+  {
+    "id": "3519012014",
+    "name": "BACEM",
+    "districtId": "351901"
+  }
+]

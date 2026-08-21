@@ -1,0 +1,27 @@
+[
+  {
+    "id": "6107012001",
+    "name": "SUNGAI DURI",
+    "districtId": "610701"
+  },
+  {
+    "id": "6107012004",
+    "name": "SUNGAI JAGA A",
+    "districtId": "610701"
+  },
+  {
+    "id": "6107012005",
+    "name": "SUNGAI JAGA B",
+    "districtId": "610701"
+  },
+  {
+    "id": "6107012006",
+    "name": "SUNGAI PANGKALAN I",
+    "districtId": "610701"
+  },
+  {
+    "id": "6107012007",
+    "name": "SUNGAI PANGKALAN II",
+    "districtId": "610701"
+  }
+]

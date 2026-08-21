@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1407091005",
+    "name": "MELAYU BESAR KOTA",
+    "districtId": "140709"
+  },
+  {
+    "id": "1407092001",
+    "name": "MELAYU BESAR",
+    "districtId": "140709"
+  },
+  {
+    "id": "1407092002",
+    "name": "MELAYU TENGAH",
+    "districtId": "140709"
+  },
+  {
+    "id": "1407092003",
+    "name": "BATU HAMPAR",
+    "districtId": "140709"
+  },
+  {
+    "id": "1407092004",
+    "name": "MESAH",
+    "districtId": "140709"
+  },
+  {
+    "id": "1407092006",
+    "name": "LABUHAN PAPAN",
+    "districtId": "140709"
+  }
+]

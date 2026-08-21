@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1205201001",
+    "name": "SAWIT SEBERANG",
+    "districtId": "120520"
+  },
+  {
+    "id": "1205202002",
+    "name": "ALUR GADUNG",
+    "districtId": "120520"
+  },
+  {
+    "id": "1205202003",
+    "name": "SIMPANG TIGA",
+    "districtId": "120520"
+  },
+  {
+    "id": "1205202004",
+    "name": "SEI LITUR TASIK",
+    "districtId": "120520"
+  },
+  {
+    "id": "1205202005",
+    "name": "SAWIT HULU",
+    "districtId": "120520"
+  },
+  {
+    "id": "1205202006",
+    "name": "MEKAR SAWIT",
+    "districtId": "120520"
+  },
+  {
+    "id": "1205202007",
+    "name": "ALUR MELATI",
+    "districtId": "120520"
+  }
+]

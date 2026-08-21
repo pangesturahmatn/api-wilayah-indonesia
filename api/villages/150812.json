@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1508121001",
+    "name": "SUNGAI PINANG",
+    "districtId": "150812"
+  },
+  {
+    "id": "1508121002",
+    "name": "SUNGAI KERJAN",
+    "districtId": "150812"
+  },
+  {
+    "id": "1508122003",
+    "name": "TALANG PANTAI",
+    "districtId": "150812"
+  },
+  {
+    "id": "1508122004",
+    "name": "SUNGAI ARANG",
+    "districtId": "150812"
+  },
+  {
+    "id": "1508122005",
+    "name": "PULAU PEKAN",
+    "districtId": "150812"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9503142001",
+    "name": "PAIMA",
+    "districtId": "950314"
+  },
+  {
+    "id": "9503142002",
+    "name": "DUGUMHAD",
+    "districtId": "950314"
+  },
+  {
+    "id": "9503142003",
+    "name": "LELEAK",
+    "districtId": "950314"
+  },
+  {
+    "id": "9503142004",
+    "name": "SUBSAL",
+    "districtId": "950314"
+  },
+  {
+    "id": "9503142005",
+    "name": "SENGSENAGAIK",
+    "districtId": "950314"
+  },
+  {
+    "id": "9503142006",
+    "name": "SIPNIDIPMU",
+    "districtId": "950314"
+  },
+  {
+    "id": "9503142007",
+    "name": "HOGIO I",
+    "districtId": "950314"
+  },
+  {
+    "id": "9503142008",
+    "name": "HOGIO II",
+    "districtId": "950314"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3310232001",
+    "name": "JIMBUNG",
+    "districtId": "331023"
+  },
+  {
+    "id": "3310232002",
+    "name": "NGEMPLAK",
+    "districtId": "331023"
+  },
+  {
+    "id": "3310232003",
+    "name": "KALIKOTES",
+    "districtId": "331023"
+  },
+  {
+    "id": "3310232004",
+    "name": "KRAJAN",
+    "districtId": "331023"
+  },
+  {
+    "id": "3310232005",
+    "name": "TAMBONGWETAN",
+    "districtId": "331023"
+  },
+  {
+    "id": "3310232006",
+    "name": "JOGOSETRAN",
+    "districtId": "331023"
+  },
+  {
+    "id": "3310232007",
+    "name": "GEMBLEGAN",
+    "districtId": "331023"
+  }
+]

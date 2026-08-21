@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9110142001",
+    "name": "ARARE",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142002",
+    "name": "WAKDE",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142003",
+    "name": "TIMRON/KEDER",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142004",
+    "name": "DABE",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142005",
+    "name": "NENGKE",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142006",
+    "name": "FINYABOR",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142012",
+    "name": "TAMBRAWAR",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142013",
+    "name": "KEDER LAMA",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142014",
+    "name": "FINYABOR DUA",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142015",
+    "name": "DABE DUA",
+    "districtId": "911014"
+  },
+  {
+    "id": "9110142016",
+    "name": "NENGKE DUA",
+    "districtId": "911014"
+  }
+]

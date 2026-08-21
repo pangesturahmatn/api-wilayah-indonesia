@@ -1,0 +1,87 @@
+[
+  {
+    "id": "9407012001",
+    "name": "EMONDI",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012002",
+    "name": "MINDAU",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012003",
+    "name": "SAMBILI",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012004",
+    "name": "YOPARU",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012005",
+    "name": "YOKATAPA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012006",
+    "name": "BILOGAI",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012007",
+    "name": "PUYAGIA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012008",
+    "name": "JALAE",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012009",
+    "name": "MAMBA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012010",
+    "name": "TITIGI",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012011",
+    "name": "EKNEMBA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012012",
+    "name": "WANDOGA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012013",
+    "name": "PESIGA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012014",
+    "name": "MBLUSIGA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012015",
+    "name": "NDUGUSIGA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012016",
+    "name": "KUMBALAGUPA",
+    "districtId": "940701"
+  },
+  {
+    "id": "9407012017",
+    "name": "BUWISIGA",
+    "districtId": "940701"
+  }
+]

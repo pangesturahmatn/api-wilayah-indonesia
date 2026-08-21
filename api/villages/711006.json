@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7110062001",
+    "name": "MOTONGKAD UTARA",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062002",
+    "name": "MOTONGKAD",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062003",
+    "name": "MOTONGKAD SELATAN",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062004",
+    "name": "ATOGA",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062005",
+    "name": "ATOGA TIMUR",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062006",
+    "name": "MOTONGKAD TENGAH",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062007",
+    "name": "MOLOBOG",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062008",
+    "name": "MOLOBOG BARAT",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062009",
+    "name": "JIKO",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062010",
+    "name": "JIKO UTARA",
+    "districtId": "711006"
+  },
+  {
+    "id": "7110062011",
+    "name": "MOLOBOG TIMUR",
+    "districtId": "711006"
+  }
+]

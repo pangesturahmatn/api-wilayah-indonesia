@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1404201001",
+    "name": "BENTENG",
+    "districtId": "140420"
+  },
+  {
+    "id": "1404202002",
+    "name": "BENTENG UTARA",
+    "districtId": "140420"
+  },
+  {
+    "id": "1404202003",
+    "name": "PASENGGERAHAN",
+    "districtId": "140420"
+  },
+  {
+    "id": "1404202004",
+    "name": "KUALA SUNGAI BATANG",
+    "districtId": "140420"
+  },
+  {
+    "id": "1404202005",
+    "name": "KUALA PATAH PARANG",
+    "districtId": "140420"
+  },
+  {
+    "id": "1404202006",
+    "name": "BENTENG BARAT",
+    "districtId": "140420"
+  },
+  {
+    "id": "1404202007",
+    "name": "PANDAN SARI",
+    "districtId": "140420"
+  },
+  {
+    "id": "1404202008",
+    "name": "MUGO MULYO",
+    "districtId": "140420"
+  }
+]

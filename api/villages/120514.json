@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1205141001",
+    "name": "PELAWI UTARA",
+    "districtId": "120514"
+  },
+  {
+    "id": "1205141006",
+    "name": "BERANDAN BARAT",
+    "districtId": "120514"
+  },
+  {
+    "id": "1205141007",
+    "name": "BERANDAN TIMUR BARU",
+    "districtId": "120514"
+  },
+  {
+    "id": "1205141008",
+    "name": "BERANDAN TIMUR",
+    "districtId": "120514"
+  },
+  {
+    "id": "1205142002",
+    "name": "SECURAI UTARA",
+    "districtId": "120514"
+  },
+  {
+    "id": "1205142003",
+    "name": "TELUK MEKU",
+    "districtId": "120514"
+  },
+  {
+    "id": "1205142004",
+    "name": "PELAWI SELATAN",
+    "districtId": "120514"
+  },
+  {
+    "id": "1205142005",
+    "name": "SECURAI SELATAN",
+    "districtId": "120514"
+  }
+]

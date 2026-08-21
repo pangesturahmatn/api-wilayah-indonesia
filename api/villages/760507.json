@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7605072001",
+    "name": "ONANG",
+    "districtId": "760507"
+  },
+  {
+    "id": "7605072002",
+    "name": "TUBO",
+    "districtId": "760507"
+  },
+  {
+    "id": "7605072003",
+    "name": "ONANG UTARA",
+    "districtId": "760507"
+  },
+  {
+    "id": "7605072004",
+    "name": "TUBO SELATAN",
+    "districtId": "760507"
+  },
+  {
+    "id": "7605072005",
+    "name": "BONDE BONDE",
+    "districtId": "760507"
+  },
+  {
+    "id": "7605072006",
+    "name": "TUBO TENGAH",
+    "districtId": "760507"
+  },
+  {
+    "id": "7605072007",
+    "name": "TUBO POANG",
+    "districtId": "760507"
+  }
+]

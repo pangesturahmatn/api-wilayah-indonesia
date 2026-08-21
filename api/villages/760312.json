@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7603122001",
+    "name": "BALLA",
+    "districtId": "760312"
+  },
+  {
+    "id": "7603122002",
+    "name": "BALLA BARAT",
+    "districtId": "760312"
+  },
+  {
+    "id": "7603122003",
+    "name": "BALLA SATANETEAN",
+    "districtId": "760312"
+  },
+  {
+    "id": "7603122004",
+    "name": "BALLA TUMUKA",
+    "districtId": "760312"
+  },
+  {
+    "id": "7603122005",
+    "name": "SEPAKUAN",
+    "districtId": "760312"
+  },
+  {
+    "id": "7603122006",
+    "name": "PIDARA",
+    "districtId": "760312"
+  },
+  {
+    "id": "7603122007",
+    "name": "BAMBAPUANG",
+    "districtId": "760312"
+  },
+  {
+    "id": "7603122008",
+    "name": "BALLA TIMUR",
+    "districtId": "760312"
+  }
+]

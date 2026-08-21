@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7602011002",
+    "name": "BINANGA",
+    "districtId": "760201"
+  },
+  {
+    "id": "7602011003",
+    "name": "MAMUNYU",
+    "districtId": "760201"
+  },
+  {
+    "id": "7602011012",
+    "name": "KAREMA",
+    "districtId": "760201"
+  },
+  {
+    "id": "7602011013",
+    "name": "RIMUKU",
+    "districtId": "760201"
+  },
+  {
+    "id": "7602012005",
+    "name": "BAMBU",
+    "districtId": "760201"
+  },
+  {
+    "id": "7602012006",
+    "name": "KARAMPUANG",
+    "districtId": "760201"
+  },
+  {
+    "id": "7602012010",
+    "name": "TADUI",
+    "districtId": "760201"
+  },
+  {
+    "id": "7602012014",
+    "name": "BATU PANNU",
+    "districtId": "760201"
+  }
+]

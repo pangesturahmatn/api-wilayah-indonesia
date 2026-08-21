@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9601082001",
+    "name": "SEGUN",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082002",
+    "name": "GISIM",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082003",
+    "name": "WAIMON",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082004",
+    "name": "KLASEGUN",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082005",
+    "name": "WAIMLABAT",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082006",
+    "name": "MAJEMAU",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082007",
+    "name": "KLASIN",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082008",
+    "name": "KLAJARING",
+    "districtId": "960108"
+  },
+  {
+    "id": "9601082009",
+    "name": "MALAMAS",
+    "districtId": "960108"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3603272001",
+    "name": "BENDA",
+    "districtId": "360327"
+  },
+  {
+    "id": "3603272002",
+    "name": "SUKAMULYA",
+    "districtId": "360327"
+  },
+  {
+    "id": "3603272003",
+    "name": "KALIASIN",
+    "districtId": "360327"
+  },
+  {
+    "id": "3603272004",
+    "name": "BUNIAYU",
+    "districtId": "360327"
+  },
+  {
+    "id": "3603272005",
+    "name": "PARAHU",
+    "districtId": "360327"
+  },
+  {
+    "id": "3603272006",
+    "name": "MERAK",
+    "districtId": "360327"
+  },
+  {
+    "id": "3603272007",
+    "name": "BUNAR",
+    "districtId": "360327"
+  },
+  {
+    "id": "3603272008",
+    "name": "KUBANG",
+    "districtId": "360327"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "8105082001",
+    "name": "SELOR",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082002",
+    "name": "NEKAN",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082003",
+    "name": "AFANG KOTA",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082004",
+    "name": "AFANG DEFOL",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082005",
+    "name": "KUMELANG",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082006",
+    "name": "UNDUR",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082007",
+    "name": "KAMAR",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082008",
+    "name": "GUNAK",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082009",
+    "name": "SUMBAWA",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082010",
+    "name": "KILMURY",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082011",
+    "name": "KILBON KWAY",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082012",
+    "name": "MISING",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082013",
+    "name": "BITORIK",
+    "districtId": "810508"
+  },
+  {
+    "id": "8105082014",
+    "name": "TAA",
+    "districtId": "810508"
+  }
+]

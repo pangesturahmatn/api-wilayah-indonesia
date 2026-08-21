@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6302182001",
+    "name": "SIAYUH",
+    "districtId": "630218"
+  },
+  {
+    "id": "6302182002",
+    "name": "BUNGKUKAN",
+    "districtId": "630218"
+  },
+  {
+    "id": "6302182003",
+    "name": "BATANG KULUR",
+    "districtId": "630218"
+  },
+  {
+    "id": "6302182004",
+    "name": "TANJUNG SARI",
+    "districtId": "630218"
+  },
+  {
+    "id": "6302182005",
+    "name": "MAGALAU HILIR",
+    "districtId": "630218"
+  },
+  {
+    "id": "6302182006",
+    "name": "MAGALAU HULU",
+    "districtId": "630218"
+  }
+]

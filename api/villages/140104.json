@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1401041018",
+    "name": "BATU BERSURAT",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042004",
+    "name": "GUNUNG BUNGSU",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042005",
+    "name": "KOTO TUO",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042006",
+    "name": "BALUNG",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042007",
+    "name": "MUARA TAKUS",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042010",
+    "name": "PULAU GADANG",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042011",
+    "name": "TANJUNG ALAI",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042012",
+    "name": "RANAH SUNGKAI",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042013",
+    "name": "LUBUK AGUNG",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042014",
+    "name": "KOTO MESJID",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042016",
+    "name": "PONGKAI ISTIQOMAH",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042017",
+    "name": "BINAMANG",
+    "districtId": "140104"
+  },
+  {
+    "id": "1401042019",
+    "name": "KOTO TUO BARAT",
+    "districtId": "140104"
+  }
+]

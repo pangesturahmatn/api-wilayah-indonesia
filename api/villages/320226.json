@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3202262001",
+    "name": "CIRACAP",
+    "districtId": "320226"
+  },
+  {
+    "id": "3202262002",
+    "name": "CIKANGKUNG",
+    "districtId": "320226"
+  },
+  {
+    "id": "3202262003",
+    "name": "GUNUNGBATU",
+    "districtId": "320226"
+  },
+  {
+    "id": "3202262004",
+    "name": "PURWASEDAR",
+    "districtId": "320226"
+  },
+  {
+    "id": "3202262005",
+    "name": "PASIRPANJANG",
+    "districtId": "320226"
+  },
+  {
+    "id": "3202262006",
+    "name": "MEKARSARI",
+    "districtId": "320226"
+  },
+  {
+    "id": "3202262007",
+    "name": "UJUNGGENTENG",
+    "districtId": "320226"
+  },
+  {
+    "id": "3202262008",
+    "name": "PANGUMBAHAN",
+    "districtId": "320226"
+  }
+]

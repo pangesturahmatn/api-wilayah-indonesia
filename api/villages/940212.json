@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9402122001",
+    "name": "KULIRIK",
+    "districtId": "940212"
+  },
+  {
+    "id": "9402122002",
+    "name": "DOLIGOBAK",
+    "districtId": "940212"
+  },
+  {
+    "id": "9402122003",
+    "name": "YALINGGUA",
+    "districtId": "940212"
+  },
+  {
+    "id": "9402122004",
+    "name": "TALILOME",
+    "districtId": "940212"
+  },
+  {
+    "id": "9402122005",
+    "name": "MUARA",
+    "districtId": "940212"
+  },
+  {
+    "id": "9402122006",
+    "name": "KARUBATE",
+    "districtId": "940212"
+  },
+  {
+    "id": "9402122007",
+    "name": "DOLOGOBAK",
+    "districtId": "940212"
+  },
+  {
+    "id": "9402122008",
+    "name": "YAMBIDUGUM",
+    "districtId": "940212"
+  }
+]

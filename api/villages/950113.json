@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9501132001",
+    "name": "NAPUA",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132002",
+    "name": "HOLIMA",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132003",
+    "name": "LANI MATUAN",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132004",
+    "name": "OKILIK",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132005",
+    "name": "HEALEKMA",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132006",
+    "name": "YELEKAMA",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132007",
+    "name": "SAPALEK",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132008",
+    "name": "YOMAIMA",
+    "districtId": "950113"
+  },
+  {
+    "id": "9501132009",
+    "name": "WILEKAMA",
+    "districtId": "950113"
+  }
+]

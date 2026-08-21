@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7312021001",
+    "name": "APPANANG",
+    "districtId": "731202"
+  },
+  {
+    "id": "7312021002",
+    "name": "JENNAE",
+    "districtId": "731202"
+  },
+  {
+    "id": "7312021003",
+    "name": "GALUNG",
+    "districtId": "731202"
+  },
+  {
+    "id": "7312022005",
+    "name": "JAMPU",
+    "districtId": "731202"
+  },
+  {
+    "id": "7312022006",
+    "name": "PATTOJO",
+    "districtId": "731202"
+  },
+  {
+    "id": "7312022009",
+    "name": "TIMUSU",
+    "districtId": "731202"
+  },
+  {
+    "id": "7312022010",
+    "name": "ROMPEGADING",
+    "districtId": "731202"
+  },
+  {
+    "id": "7312022011",
+    "name": "BARANG",
+    "districtId": "731202"
+  }
+]

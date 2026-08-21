@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3206082001",
+    "name": "SIMPANG",
+    "districtId": "320608"
+  },
+  {
+    "id": "3206082002",
+    "name": "PARAKANHONJE",
+    "districtId": "320608"
+  },
+  {
+    "id": "3206082003",
+    "name": "PAMIJAHAN",
+    "districtId": "320608"
+  },
+  {
+    "id": "3206082004",
+    "name": "SUKAMAJU",
+    "districtId": "320608"
+  },
+  {
+    "id": "3206082005",
+    "name": "WANGUNSARI",
+    "districtId": "320608"
+  },
+  {
+    "id": "3206082006",
+    "name": "HEGARWANGI",
+    "districtId": "320608"
+  },
+  {
+    "id": "3206082007",
+    "name": "WAKAP",
+    "districtId": "320608"
+  },
+  {
+    "id": "3206082008",
+    "name": "SIRNAGALIH",
+    "districtId": "320608"
+  }
+]

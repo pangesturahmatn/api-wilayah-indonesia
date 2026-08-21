@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3501122001",
+    "name": "PAGERKIDUL",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122002",
+    "name": "PAGERLOR",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122003",
+    "name": "SUKOREJO",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122004",
+    "name": "SUDIMORO",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122005",
+    "name": "KETANGGUNG",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122006",
+    "name": "KLEPU",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122007",
+    "name": "SEMBOWO",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122008",
+    "name": "KARANGMULYO",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122009",
+    "name": "GUNUNGREJO",
+    "districtId": "350112"
+  },
+  {
+    "id": "3501122010",
+    "name": "SUMBEREJO",
+    "districtId": "350112"
+  }
+]

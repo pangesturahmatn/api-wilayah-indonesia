@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9105042003",
+    "name": "MENAWI",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042004",
+    "name": "WADAPI",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042009",
+    "name": "KAINUI I",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042010",
+    "name": "AITIRI",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042011",
+    "name": "WAWUTI",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042015",
+    "name": "ROIPI",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042016",
+    "name": "RANSARNONI",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042021",
+    "name": "KAINUI II",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042024",
+    "name": "WANAMPOMPI",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042028",
+    "name": "MANANAYAM",
+    "districtId": "910504"
+  },
+  {
+    "id": "9105042030",
+    "name": "ROIPI DUA",
+    "districtId": "910504"
+  }
+]

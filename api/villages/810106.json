@@ -1,0 +1,102 @@
+[
+  {
+    "id": "8101062001",
+    "name": "WAHAI",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062002",
+    "name": "AIR BESAR",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062003",
+    "name": "PASAHARI",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062007",
+    "name": "MANUSELA",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062009",
+    "name": "KALOA",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062010",
+    "name": "KANIKEH",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062011",
+    "name": "ROHO",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062012",
+    "name": "HUAULU",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062021",
+    "name": "RUMAHSOKAT",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062022",
+    "name": "SAWAI",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062044",
+    "name": "BESI",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062045",
+    "name": "MALAKU",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062046",
+    "name": "MARAINA",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062047",
+    "name": "SOLEA",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062048",
+    "name": "ELEMATA",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062049",
+    "name": "HATUOLO",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062050",
+    "name": "SIATELE",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062051",
+    "name": "MASIHULAN",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062052",
+    "name": "OPING",
+    "districtId": "810106"
+  },
+  {
+    "id": "8101062053",
+    "name": "OLONG",
+    "districtId": "810106"
+  }
+]

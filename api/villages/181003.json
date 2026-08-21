@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1810032001",
+    "name": "AMBARAWA",
+    "districtId": "181003"
+  },
+  {
+    "id": "1810032002",
+    "name": "AMBARAWA BARAT",
+    "districtId": "181003"
+  },
+  {
+    "id": "1810032003",
+    "name": "KRESNO MULYO",
+    "districtId": "181003"
+  },
+  {
+    "id": "1810032004",
+    "name": "SUMBER AGUNG",
+    "districtId": "181003"
+  },
+  {
+    "id": "1810032005",
+    "name": "TANJUNG ANOM",
+    "districtId": "181003"
+  },
+  {
+    "id": "1810032006",
+    "name": "JATI AGUNG",
+    "districtId": "181003"
+  },
+  {
+    "id": "1810032007",
+    "name": "MARGODADI",
+    "districtId": "181003"
+  },
+  {
+    "id": "1810032008",
+    "name": "AMBARAWA TIMUR",
+    "districtId": "181003"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "7101092001",
+    "name": "MATAYANGAN",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092002",
+    "name": "UUAN",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092003",
+    "name": "IKHWAN",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092004",
+    "name": "DOLODUO",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092005",
+    "name": "WANGGA BARU",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092010",
+    "name": "TORAUT",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092011",
+    "name": "MEKARUO",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092017",
+    "name": "TORAUT UTARA",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092018",
+    "name": "DOLODUO SATU",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092019",
+    "name": "DOLODUO DUA",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092020",
+    "name": "DOLODUO TIGA",
+    "districtId": "710109"
+  },
+  {
+    "id": "7101092022",
+    "name": "TORAUT TENGAH",
+    "districtId": "710109"
+  }
+]

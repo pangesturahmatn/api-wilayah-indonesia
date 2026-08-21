@@ -1,0 +1,57 @@
+[
+  {
+    "id": "5307092001",
+    "name": "RUNUT",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092002",
+    "name": "EGON",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092003",
+    "name": "POGON",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092004",
+    "name": "AIBURA",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092005",
+    "name": "WAIRBLELER",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092006",
+    "name": "HODER",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092007",
+    "name": "WAIRTERANG",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092008",
+    "name": "NANGATOBONG",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092009",
+    "name": "WATUDIRAN",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092010",
+    "name": "MAHE KELAN",
+    "districtId": "530709"
+  },
+  {
+    "id": "5307092011",
+    "name": "EGON BULUK",
+    "districtId": "530709"
+  }
+]

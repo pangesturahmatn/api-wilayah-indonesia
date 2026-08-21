@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6210111005",
+    "name": "TEHANG",
+    "districtId": "621011"
+  },
+  {
+    "id": "6210112002",
+    "name": "TUMBANG SAMUI",
+    "districtId": "621011"
+  },
+  {
+    "id": "6210112003",
+    "name": "TUMBANG OROI",
+    "districtId": "621011"
+  },
+  {
+    "id": "6210112004",
+    "name": "LUWUK TUKAU",
+    "districtId": "621011"
+  },
+  {
+    "id": "6210112006",
+    "name": "PUTAT DUREI",
+    "districtId": "621011"
+  },
+  {
+    "id": "6210112007",
+    "name": "TUMBANG MANTUHE",
+    "districtId": "621011"
+  }
+]

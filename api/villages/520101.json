@@ -1,0 +1,72 @@
+[
+  {
+    "id": "5201011001",
+    "name": "GERUNG UTARA",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201011004",
+    "name": "DASAN GERES",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201011011",
+    "name": "GERUNG SELATAN",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012002",
+    "name": "KEBON AYU",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012003",
+    "name": "GAPUK",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012005",
+    "name": "SUKA MAKMUR",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012006",
+    "name": "BANYU URIP",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012007",
+    "name": "BABUSSALAM",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012008",
+    "name": "DASAN TAPEN",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012009",
+    "name": "BELEKA",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012010",
+    "name": "TEMPOS",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012012",
+    "name": "MESANGGOK",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012013",
+    "name": "TAMAN AYU",
+    "districtId": "520101"
+  },
+  {
+    "id": "5201012014",
+    "name": "GIRI TEMBESI",
+    "districtId": "520101"
+  }
+]

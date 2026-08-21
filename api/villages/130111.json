@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1301112001",
+    "name": "TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112002",
+    "name": "PASAR TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112007",
+    "name": "BATANG ARAH TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112008",
+    "name": "AMPANG TULAK TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112009",
+    "name": "TANJUNG PONDOK TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112010",
+    "name": "BATANG BETUNG TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112016",
+    "name": "BUKIT BUAI TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112017",
+    "name": "RIAK DANAU TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112018",
+    "name": "KOTO ANAU TAPAN",
+    "districtId": "130111"
+  },
+  {
+    "id": "1301112019",
+    "name": "DUSUN BARU TAPAN",
+    "districtId": "130111"
+  }
+]

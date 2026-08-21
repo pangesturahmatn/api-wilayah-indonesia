@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9115012003",
+    "name": "WAREN I",
+    "districtId": "911501"
+  },
+  {
+    "id": "9115012004",
+    "name": "WAREN II",
+    "districtId": "911501"
+  },
+  {
+    "id": "9115012011",
+    "name": "NONOMI",
+    "districtId": "911501"
+  },
+  {
+    "id": "9115012020",
+    "name": "SARAFAMBAI",
+    "districtId": "911501"
+  },
+  {
+    "id": "9115012025",
+    "name": "URI",
+    "districtId": "911501"
+  },
+  {
+    "id": "9115012027",
+    "name": "BATU ZAMAN",
+    "districtId": "911501"
+  },
+  {
+    "id": "9115012029",
+    "name": "SAWARA JAYA",
+    "districtId": "911501"
+  }
+]

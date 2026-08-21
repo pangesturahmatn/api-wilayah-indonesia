@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9502102001",
+    "name": "BIME",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102002",
+    "name": "BOB",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102003",
+    "name": "KAMEME",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102004",
+    "name": "CALAB",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102005",
+    "name": "LIMIRI",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102006",
+    "name": "TELI",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102007",
+    "name": "LIM LIM",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102008",
+    "name": "BUNGGON",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102009",
+    "name": "PEREM",
+    "districtId": "950210"
+  },
+  {
+    "id": "9502102010",
+    "name": "TURWE",
+    "districtId": "950210"
+  }
+]

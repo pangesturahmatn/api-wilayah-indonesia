@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3201011001",
+    "name": "PONDOK RAJEG",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011002",
+    "name": "KARADENAN",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011003",
+    "name": "HARAPANJAYA",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011004",
+    "name": "NANGGEWER",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011005",
+    "name": "NANGGEWER MEKAR",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011006",
+    "name": "CIBINONG",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011007",
+    "name": "PAKANSARI",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011008",
+    "name": "TENGAH",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011009",
+    "name": "SUKAHATI",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011010",
+    "name": "CIRIUNG",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011011",
+    "name": "CIRIMEKAR",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011012",
+    "name": "PABUARAN",
+    "districtId": "320101"
+  },
+  {
+    "id": "3201011013",
+    "name": "PABUARAN MEKAR",
+    "districtId": "320101"
+  }
+]

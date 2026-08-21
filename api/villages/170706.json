@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1707061001",
+    "name": "TOPOS",
+    "districtId": "170706"
+  },
+  {
+    "id": "1707062002",
+    "name": "TIK SIRONG",
+    "districtId": "170706"
+  },
+  {
+    "id": "1707062003",
+    "name": "SUKA NEGERI",
+    "districtId": "170706"
+  },
+  {
+    "id": "1707062004",
+    "name": "AJAI SIANG",
+    "districtId": "170706"
+  },
+  {
+    "id": "1707062005",
+    "name": "TALANG DONOK",
+    "districtId": "170706"
+  },
+  {
+    "id": "1707062006",
+    "name": "TALANG DONOK I",
+    "districtId": "170706"
+  },
+  {
+    "id": "1707062007",
+    "name": "TALANG BARU I",
+    "districtId": "170706"
+  },
+  {
+    "id": "1707062008",
+    "name": "TALANG BARU II",
+    "districtId": "170706"
+  }
+]

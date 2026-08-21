@@ -1,0 +1,47 @@
+[
+  {
+    "id": "6501051001",
+    "name": "TANJUNG SELOR HULU",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501051002",
+    "name": "TANJUNG SELOR HILIR",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501051008",
+    "name": "TANJUNG SELOR TIMUR",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501052003",
+    "name": "JELARAI SELOR",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501052004",
+    "name": "GUNUNG SERIANG",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501052005",
+    "name": "BUMI RAHAYU",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501052006",
+    "name": "GUNUNG SARI",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501052007",
+    "name": "APUNG",
+    "districtId": "650105"
+  },
+  {
+    "id": "6501052009",
+    "name": "TENGKAPAK",
+    "districtId": "650105"
+  }
+]

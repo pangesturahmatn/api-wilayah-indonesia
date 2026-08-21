@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1271031001",
+    "name": "HELVETIA",
+    "districtId": "127103"
+  },
+  {
+    "id": "1271031002",
+    "name": "HELVETIA TENGAH",
+    "districtId": "127103"
+  },
+  {
+    "id": "1271031003",
+    "name": "HELVETIA TIMUR",
+    "districtId": "127103"
+  },
+  {
+    "id": "1271031004",
+    "name": "TANJUNG GUSTA",
+    "districtId": "127103"
+  },
+  {
+    "id": "1271031005",
+    "name": "CINTA DAMAI",
+    "districtId": "127103"
+  },
+  {
+    "id": "1271031006",
+    "name": "DWI KORA",
+    "districtId": "127103"
+  },
+  {
+    "id": "1271031007",
+    "name": "SEI SIKAMBING C II",
+    "districtId": "127103"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7504022001",
+    "name": "LEMITO",
+    "districtId": "750402"
+  },
+  {
+    "id": "7504022002",
+    "name": "WONGGARASI BARAT",
+    "districtId": "750402"
+  },
+  {
+    "id": "7504022004",
+    "name": "LOMULI",
+    "districtId": "750402"
+  },
+  {
+    "id": "7504022008",
+    "name": "LEMITO UTARA",
+    "districtId": "750402"
+  },
+  {
+    "id": "7504022009",
+    "name": "KENARI",
+    "districtId": "750402"
+  },
+  {
+    "id": "7504022010",
+    "name": "WONGGARASI TENGAH",
+    "districtId": "750402"
+  },
+  {
+    "id": "7504022011",
+    "name": "SUKA DAMAI",
+    "districtId": "750402"
+  },
+  {
+    "id": "7504022012",
+    "name": "BABALONGE",
+    "districtId": "750402"
+  }
+]

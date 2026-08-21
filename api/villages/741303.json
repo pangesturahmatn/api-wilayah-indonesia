@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7413031007",
+    "name": "WAMELAI",
+    "districtId": "741303"
+  },
+  {
+    "id": "7413031008",
+    "name": "LAPADAKU",
+    "districtId": "741303"
+  },
+  {
+    "id": "7413032001",
+    "name": "LAGADI",
+    "districtId": "741303"
+  },
+  {
+    "id": "7413032002",
+    "name": "LATUGHO",
+    "districtId": "741303"
+  },
+  {
+    "id": "7413032003",
+    "name": "LATOMPE",
+    "districtId": "741303"
+  },
+  {
+    "id": "7413032004",
+    "name": "LALEMBA",
+    "districtId": "741303"
+  },
+  {
+    "id": "7413032005",
+    "name": "MADAMPI",
+    "districtId": "741303"
+  },
+  {
+    "id": "7413032006",
+    "name": "WATUMELA",
+    "districtId": "741303"
+  }
+]

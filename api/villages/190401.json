@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1904011001",
+    "name": "KOBA",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904011002",
+    "name": "ARUNG DALAM",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904011017",
+    "name": "BEROK",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904011018",
+    "name": "PADANG MULIA",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904011019",
+    "name": "SIMPANG PERLANG",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904012003",
+    "name": "NIBUNG",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904012005",
+    "name": "KURAU (TIMUR)",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904012006",
+    "name": "GUNTUNG",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904012007",
+    "name": "PENYAK",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904012008",
+    "name": "TERENTANG III",
+    "districtId": "190401"
+  },
+  {
+    "id": "1904012010",
+    "name": "KURAU BARAT",
+    "districtId": "190401"
+  }
+]

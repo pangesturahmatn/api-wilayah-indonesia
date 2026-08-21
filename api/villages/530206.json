@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5302062001",
+    "name": "POLLO",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062002",
+    "name": "OEKIU",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062003",
+    "name": "OEBELO",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062004",
+    "name": "NOEMUKE",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062010",
+    "name": "KIUBAAT",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062011",
+    "name": "LINAMNUTU",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062014",
+    "name": "MIO",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062015",
+    "name": "BATNUN",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062018",
+    "name": "BENA",
+    "districtId": "530206"
+  },
+  {
+    "id": "5302062019",
+    "name": "ENO NETEN",
+    "districtId": "530206"
+  }
+]

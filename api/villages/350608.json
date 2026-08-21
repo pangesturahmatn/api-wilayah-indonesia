@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3506082001",
+    "name": "PUNCU",
+    "districtId": "350608"
+  },
+  {
+    "id": "3506082002",
+    "name": "ASMOROBANGUN",
+    "districtId": "350608"
+  },
+  {
+    "id": "3506082003",
+    "name": "MANGGIS",
+    "districtId": "350608"
+  },
+  {
+    "id": "3506082004",
+    "name": "SIDOMULYO",
+    "districtId": "350608"
+  },
+  {
+    "id": "3506082005",
+    "name": "WATUGEDE",
+    "districtId": "350608"
+  },
+  {
+    "id": "3506082006",
+    "name": "GADUNGAN",
+    "districtId": "350608"
+  },
+  {
+    "id": "3506082007",
+    "name": "WONOREJO",
+    "districtId": "350608"
+  },
+  {
+    "id": "3506082008",
+    "name": "SATAK",
+    "districtId": "350608"
+  }
+]

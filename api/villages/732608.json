@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7326081002",
+    "name": "NONONGAN UTARA",
+    "districtId": "732608"
+  },
+  {
+    "id": "7326082001",
+    "name": "SALU",
+    "districtId": "732608"
+  },
+  {
+    "id": "7326082003",
+    "name": "SALU SOPAI",
+    "districtId": "732608"
+  },
+  {
+    "id": "7326082004",
+    "name": "TOMBANG LANGDA",
+    "districtId": "732608"
+  },
+  {
+    "id": "7326082005",
+    "name": "MARANTE",
+    "districtId": "732608"
+  },
+  {
+    "id": "7326082006",
+    "name": "LANGDA",
+    "districtId": "732608"
+  },
+  {
+    "id": "7326082007",
+    "name": "NONONGAN SELATAN",
+    "districtId": "732608"
+  },
+  {
+    "id": "7326082008",
+    "name": "SALU SARRE",
+    "districtId": "732608"
+  }
+]

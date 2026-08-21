@@ -1,0 +1,432 @@
+[
+  {
+    "id": "1220022001",
+    "name": "SIGUGA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022002",
+    "name": "SINGANYAL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022003",
+    "name": "BINANGA PANASAHAN",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022004",
+    "name": "AEK HARUAYA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022005",
+    "name": "TANJUNG BARU B",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022006",
+    "name": "PASAR SIPIONGOT",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022007",
+    "name": "BINTAIS JULU",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022008",
+    "name": "BUNUT",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022009",
+    "name": "PAYA OMBIK",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022010",
+    "name": "AEK SUHAT JAE",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022011",
+    "name": "HUTA BARU SIL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022012",
+    "name": "SIJORANG",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022013",
+    "name": "SIMANINGGIR SIP",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022014",
+    "name": "PANGARAN JULU I",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022015",
+    "name": "MOMPANG LOMBANG",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022016",
+    "name": "JANJI MANAHAN SIL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022017",
+    "name": "BARINGIN SIP",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022018",
+    "name": "GUNUNG MARIA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022019",
+    "name": "MOMPANG DOLOK",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022020",
+    "name": "AEK RAO TN",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022021",
+    "name": "SIJANTUNG JULU",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022022",
+    "name": "BATU RUNDING",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022023",
+    "name": "LUBUK GODANG",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022024",
+    "name": "BAHAP",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022025",
+    "name": "AEK ILUNG",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022026",
+    "name": "TARUTUNG BOLAK",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022027",
+    "name": "SUNGAI PINING",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022028",
+    "name": "SILOUNG",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022029",
+    "name": "HUTAIMBARU GUL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022030",
+    "name": "SIPIONGOT",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022031",
+    "name": "GUMBOT",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022032",
+    "name": "GUNUNG SELAMAT",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022033",
+    "name": "SILOGO LOGO",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022034",
+    "name": "LUBUK KUNDUR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022035",
+    "name": "JAMBUR BATU",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022036",
+    "name": "SIMATORKIS",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022037",
+    "name": "RANCARAN",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022038",
+    "name": "NAGA SARIBU",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022039",
+    "name": "SIMATANIARI JAE",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022040",
+    "name": "JANJI MANAHAN GUL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022041",
+    "name": "SIMATANIARI",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022042",
+    "name": "PARMERAAN",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022043",
+    "name": "PANCA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022044",
+    "name": "DALIHAN NATOLU",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022045",
+    "name": "SUNGAI DATAR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022046",
+    "name": "LUBUK LANJANG",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022047",
+    "name": "ARSE",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022048",
+    "name": "SIMANGAMBAT TUA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022049",
+    "name": "SIGALA GALA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022050",
+    "name": "SIBAYO JAE",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022051",
+    "name": "DOLOK SANGGUL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022052",
+    "name": "SILANGGE",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022053",
+    "name": "PIJOR KOLING",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022054",
+    "name": "PAGARAN JULU II",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022055",
+    "name": "SIALA GUNDI",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022056",
+    "name": "SIRAGA HP",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022057",
+    "name": "AEK SUNDUR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022058",
+    "name": "BARINGIN SIL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022059",
+    "name": "HULA BARINGIN",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022060",
+    "name": "NABONGGAL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022061",
+    "name": "PURBA TUA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022062",
+    "name": "TANJUNG LONGAT",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022063",
+    "name": "SIBIO BIO",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022064",
+    "name": "SITUMBAGA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022065",
+    "name": "SIJARA JARA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022066",
+    "name": "HUTA BARU SIP",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022067",
+    "name": "PAGARAN SIREGAR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022068",
+    "name": "PARIGI",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022069",
+    "name": "NAPASUNDALI",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022070",
+    "name": "AEK SUHAT TR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022071",
+    "name": "GUMARUNTAR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022072",
+    "name": "SIJANTUNG JAE",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022073",
+    "name": "JANJI MATOGU",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022074",
+    "name": "SIALANG DOLOK",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022075",
+    "name": "BINANGA GUMBOT",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022076",
+    "name": "SIMANOSOR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022077",
+    "name": "BUKIT TINGGI",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022078",
+    "name": "SIMAMBAL",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022079",
+    "name": "BANDAR NAULI",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022080",
+    "name": "SIBAYO",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022081",
+    "name": "SINABONGAN",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022082",
+    "name": "SIRANAP",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022083",
+    "name": "AEK TANGGA",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022084",
+    "name": "RONGKARE",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022085",
+    "name": "SIBURBUR",
+    "districtId": "122002"
+  },
+  {
+    "id": "1220022086",
+    "name": "PINTU PADANG MERDEKA",
+    "districtId": "122002"
+  }
+]

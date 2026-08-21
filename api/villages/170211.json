@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1702111004",
+    "name": "AIR DUKU",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702111006",
+    "name": "CAWANG BARU",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702111008",
+    "name": "SIMPANG NANGKA",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112001",
+    "name": "AIR PUTIH KALI BANDUNG",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112002",
+    "name": "AIR MELES ATAS",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112003",
+    "name": "SAMBIREJO",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112005",
+    "name": "SUBAN AYAM",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112007",
+    "name": "CAWANG LAMA",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112009",
+    "name": "SUMBER URIP",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112010",
+    "name": "SUMBER BENING",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112011",
+    "name": "KARANG JAYA",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112012",
+    "name": "KAYU MANIS",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112013",
+    "name": "KAMPUNG BARU",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112014",
+    "name": "KALI PADANG",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112015",
+    "name": "MOJOREJO",
+    "districtId": "170211"
+  },
+  {
+    "id": "1702112016",
+    "name": "TALANG LAHAT",
+    "districtId": "170211"
+  }
+]

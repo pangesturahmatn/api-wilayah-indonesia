@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1312072001",
+    "name": "BATAHAN",
+    "districtId": "131207"
+  },
+  {
+    "id": "1312072002",
+    "name": "DESA BARU",
+    "districtId": "131207"
+  },
+  {
+    "id": "1312072003",
+    "name": "BATAHAN UTARA",
+    "districtId": "131207"
+  },
+  {
+    "id": "1312072004",
+    "name": "BATAHAN TENGAH",
+    "districtId": "131207"
+  },
+  {
+    "id": "1312072005",
+    "name": "BATAHAN BARAT",
+    "districtId": "131207"
+  },
+  {
+    "id": "1312072006",
+    "name": "BATAHAN SELATAN",
+    "districtId": "131207"
+  },
+  {
+    "id": "1312072007",
+    "name": "DESA BARU BARAT",
+    "districtId": "131207"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9405222001",
+    "name": "JIWOT",
+    "districtId": "940522"
+  },
+  {
+    "id": "9405222002",
+    "name": "GUNALUK",
+    "districtId": "940522"
+  },
+  {
+    "id": "9405222003",
+    "name": "KUGIAME",
+    "districtId": "940522"
+  },
+  {
+    "id": "9405222004",
+    "name": "WUYUNGGAME",
+    "districtId": "940522"
+  },
+  {
+    "id": "9405222005",
+    "name": "DEOGI",
+    "districtId": "940522"
+  },
+  {
+    "id": "9405222006",
+    "name": "JUGUMI",
+    "districtId": "940522"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3403132001",
+    "name": "TANCEP",
+    "districtId": "340313"
+  },
+  {
+    "id": "3403132002",
+    "name": "SAMBIREJO",
+    "districtId": "340313"
+  },
+  {
+    "id": "3403132003",
+    "name": "JURANGJERO",
+    "districtId": "340313"
+  },
+  {
+    "id": "3403132004",
+    "name": "KAMPUNG",
+    "districtId": "340313"
+  },
+  {
+    "id": "3403132005",
+    "name": "BEJI",
+    "districtId": "340313"
+  },
+  {
+    "id": "3403132006",
+    "name": "WATUSIGAR",
+    "districtId": "340313"
+  }
+]

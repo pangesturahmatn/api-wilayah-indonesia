@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3401072001",
+    "name": "TAWANGSARI",
+    "districtId": "340107"
+  },
+  {
+    "id": "3401072002",
+    "name": "KARANGSARI",
+    "districtId": "340107"
+  },
+  {
+    "id": "3401072003",
+    "name": "KEDUNGSARI",
+    "districtId": "340107"
+  },
+  {
+    "id": "3401072004",
+    "name": "MARGOSARI",
+    "districtId": "340107"
+  },
+  {
+    "id": "3401072005",
+    "name": "PENGASIH",
+    "districtId": "340107"
+  },
+  {
+    "id": "3401072006",
+    "name": "SENDANGSARI",
+    "districtId": "340107"
+  },
+  {
+    "id": "3401072007",
+    "name": "SIDOMULYO",
+    "districtId": "340107"
+  }
+]

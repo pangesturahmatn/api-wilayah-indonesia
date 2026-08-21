@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3510211001",
+    "name": "KALIPURO",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510211002",
+    "name": "KLATAK",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510211006",
+    "name": "GOMBENGSARI",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510211007",
+    "name": "BULUSAN",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510212003",
+    "name": "KETAPANG",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510212004",
+    "name": "PESUCEN",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510212005",
+    "name": "KELIR",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510212008",
+    "name": "TELEMUNG",
+    "districtId": "351021"
+  },
+  {
+    "id": "3510212009",
+    "name": "BULUSARI",
+    "districtId": "351021"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3509042001",
+    "name": "KEPANJEN",
+    "districtId": "350904"
+  },
+  {
+    "id": "3509042002",
+    "name": "MAYANGAN",
+    "districtId": "350904"
+  },
+  {
+    "id": "3509042003",
+    "name": "GUMUKMAS",
+    "districtId": "350904"
+  },
+  {
+    "id": "3509042004",
+    "name": "MENAMPU",
+    "districtId": "350904"
+  },
+  {
+    "id": "3509042005",
+    "name": "TEMBOKREJO",
+    "districtId": "350904"
+  },
+  {
+    "id": "3509042006",
+    "name": "PURWOASRI",
+    "districtId": "350904"
+  },
+  {
+    "id": "3509042007",
+    "name": "BAGOREJO",
+    "districtId": "350904"
+  },
+  {
+    "id": "3509042008",
+    "name": "KARANGREJO",
+    "districtId": "350904"
+  }
+]

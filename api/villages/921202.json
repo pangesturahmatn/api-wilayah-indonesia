@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9212022001",
+    "name": "SIBIOGUD",
+    "districtId": "921202"
+  },
+  {
+    "id": "9212022002",
+    "name": "KROBUT",
+    "districtId": "921202"
+  },
+  {
+    "id": "9212022003",
+    "name": "TUBYAM",
+    "districtId": "921202"
+  },
+  {
+    "id": "9212022004",
+    "name": "SAKUMI",
+    "districtId": "921202"
+  },
+  {
+    "id": "9212022005",
+    "name": "TOMBROK",
+    "districtId": "921202"
+  },
+  {
+    "id": "9212022006",
+    "name": "SISRANG",
+    "districtId": "921202"
+  },
+  {
+    "id": "9212022007",
+    "name": "NGISROW",
+    "districtId": "921202"
+  },
+  {
+    "id": "9212022008",
+    "name": "ITKAU",
+    "districtId": "921202"
+  }
+]

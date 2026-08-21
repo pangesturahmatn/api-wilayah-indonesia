@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1705101003",
+    "name": "PUGUK",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102001",
+    "name": "TALANG RAMI",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102002",
+    "name": "TALANG BERINGIN",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102004",
+    "name": "PANDAN",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102005",
+    "name": "SELINSINGAN",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102006",
+    "name": "SIMPANG",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102007",
+    "name": "SEKALAK",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102008",
+    "name": "LUBUK RESAM",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102009",
+    "name": "SINAR PAGI",
+    "districtId": "170510"
+  },
+  {
+    "id": "1705102010",
+    "name": "TALANG EMPAT",
+    "districtId": "170510"
+  }
+]

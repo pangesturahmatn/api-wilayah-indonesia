@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1506101001",
+    "name": "TUNGKAL V",
+    "districtId": "150610"
+  },
+  {
+    "id": "1506102002",
+    "name": "TUNGKAL IV DESA",
+    "districtId": "150610"
+  },
+  {
+    "id": "1506102003",
+    "name": "KUALA BARU",
+    "districtId": "150610"
+  },
+  {
+    "id": "1506102004",
+    "name": "TELUK PULAI RAYA",
+    "districtId": "150610"
+  },
+  {
+    "id": "1506102005",
+    "name": "MEKAR ALAM",
+    "districtId": "150610"
+  },
+  {
+    "id": "1506102006",
+    "name": "HARAPAN JAYA",
+    "districtId": "150610"
+  },
+  {
+    "id": "1506102007",
+    "name": "KUALA KAHAR",
+    "districtId": "150610"
+  },
+  {
+    "id": "1506102008",
+    "name": "MUARA SEBERANG",
+    "districtId": "150610"
+  }
+]

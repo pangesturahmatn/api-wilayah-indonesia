@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1306112001",
+    "name": "BARINGIN",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112002",
+    "name": "SIPINANG",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112003",
+    "name": "SUNGAI PUAR",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112004",
+    "name": "AMPEK KOTO PALEMBAYAN",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112005",
+    "name": "TIGO KOTO SILUNGKANG",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112006",
+    "name": "SALAREH AIA",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112007",
+    "name": "SALAREH AIA TIMUR",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112008",
+    "name": "SALAREH AIA UTARA",
+    "districtId": "130611"
+  },
+  {
+    "id": "1306112009",
+    "name": "SALAREH AIA BARAT",
+    "districtId": "130611"
+  }
+]

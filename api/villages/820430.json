@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8204302001",
+    "name": "CAP",
+    "districtId": "820430"
+  },
+  {
+    "id": "8204302002",
+    "name": "MADOPOLO",
+    "districtId": "820430"
+  },
+  {
+    "id": "8204302003",
+    "name": "GALALA",
+    "districtId": "820430"
+  },
+  {
+    "id": "8204302004",
+    "name": "MADOPOLO BARAT",
+    "districtId": "820430"
+  },
+  {
+    "id": "8204302005",
+    "name": "WARINGI",
+    "districtId": "820430"
+  },
+  {
+    "id": "8204302006",
+    "name": "PASIR PUTIH",
+    "districtId": "820430"
+  },
+  {
+    "id": "8204302007",
+    "name": "MADOPOLO TIMUR",
+    "districtId": "820430"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "190101",
+    "name": "SUNGAILIAT",
+    "regencyId": "1901"
+  },
+  {
+    "id": "190102",
+    "name": "BELINYU",
+    "regencyId": "1901"
+  },
+  {
+    "id": "190103",
+    "name": "MERAWANG",
+    "regencyId": "1901"
+  },
+  {
+    "id": "190104",
+    "name": "MENDO BARAT",
+    "regencyId": "1901"
+  },
+  {
+    "id": "190105",
+    "name": "PEMALI",
+    "regencyId": "1901"
+  },
+  {
+    "id": "190106",
+    "name": "BAKAM",
+    "regencyId": "1901"
+  },
+  {
+    "id": "190107",
+    "name": "RIAU SILIP",
+    "regencyId": "1901"
+  },
+  {
+    "id": "190108",
+    "name": "PUDING BESAR",
+    "regencyId": "1901"
+  }
+]

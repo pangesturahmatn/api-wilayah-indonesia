@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7504042003",
+    "name": "MARISA SELATAN",
+    "districtId": "750404"
+  },
+  {
+    "id": "7504042004",
+    "name": "MARISA UTARA",
+    "districtId": "750404"
+  },
+  {
+    "id": "7504042007",
+    "name": "TERATAI",
+    "districtId": "750404"
+  },
+  {
+    "id": "7504042008",
+    "name": "POHUWATO",
+    "districtId": "750404"
+  },
+  {
+    "id": "7504042015",
+    "name": "BOTUBILOTAHU",
+    "districtId": "750404"
+  },
+  {
+    "id": "7504042016",
+    "name": "PALOPO",
+    "districtId": "750404"
+  },
+  {
+    "id": "7504042017",
+    "name": "POHUWATO TIMUR",
+    "districtId": "750404"
+  },
+  {
+    "id": "7504042018",
+    "name": "BULANGITA",
+    "districtId": "750404"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3204112001",
+    "name": "SANGKANHURIP",
+    "districtId": "320411"
+  },
+  {
+    "id": "3204112002",
+    "name": "KATAPANG",
+    "districtId": "320411"
+  },
+  {
+    "id": "3204112004",
+    "name": "GANDASARI",
+    "districtId": "320411"
+  },
+  {
+    "id": "3204112006",
+    "name": "SUKAMUKTI",
+    "districtId": "320411"
+  },
+  {
+    "id": "3204112007",
+    "name": "CILAMPENI",
+    "districtId": "320411"
+  },
+  {
+    "id": "3204112008",
+    "name": "PANGAUBAN",
+    "districtId": "320411"
+  },
+  {
+    "id": "3204112009",
+    "name": "BANYUSARI",
+    "districtId": "320411"
+  }
+]

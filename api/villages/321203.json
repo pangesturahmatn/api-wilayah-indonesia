@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3212032001",
+    "name": "KEDUNGDAWA",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032002",
+    "name": "BABAKANJAYA",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032003",
+    "name": "GABUS KULON",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032004",
+    "name": "SEKARMULYA",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032005",
+    "name": "KEDOKANGABUS",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032006",
+    "name": "RANCAMULYA",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032007",
+    "name": "RANCAHAN",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032008",
+    "name": "GABUSWETAN",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032009",
+    "name": "DRUNTEN WETAN",
+    "districtId": "321203"
+  },
+  {
+    "id": "3212032010",
+    "name": "DRUNTEN KULON",
+    "districtId": "321203"
+  }
+]

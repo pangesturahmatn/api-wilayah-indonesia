@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1206021006",
+    "name": "TAMBAK LAU MULGAB I",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206021007",
+    "name": "TAMBAK LAU MULGAB II",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206021008",
+    "name": "GUNDALING I",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206021009",
+    "name": "GUNDALING II",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206022001",
+    "name": "DAULU",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206022002",
+    "name": "GURUSINGA",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206022003",
+    "name": "RAYA",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206022004",
+    "name": "RUMAH BERASTAGI",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206022005",
+    "name": "SEMPAJAYA",
+    "districtId": "120602"
+  },
+  {
+    "id": "1206022010",
+    "name": "LAU GUMBA",
+    "districtId": "120602"
+  }
+]

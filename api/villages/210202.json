@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2102021001",
+    "name": "TANJUNG BATU BARAT",
+    "districtId": "210202"
+  },
+  {
+    "id": "2102021002",
+    "name": "TANJUNG BATU KOTA",
+    "districtId": "210202"
+  },
+  {
+    "id": "2102021009",
+    "name": "GADING SARI",
+    "districtId": "210202"
+  },
+  {
+    "id": "2102022004",
+    "name": "SUNGAI SEBESI",
+    "districtId": "210202"
+  },
+  {
+    "id": "2102022005",
+    "name": "SUNGAI UNGAR",
+    "districtId": "210202"
+  },
+  {
+    "id": "2102022006",
+    "name": "LUBUK",
+    "districtId": "210202"
+  }
+]

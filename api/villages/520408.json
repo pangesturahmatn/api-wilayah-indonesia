@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5204081001",
+    "name": "SAMAPUIN",
+    "districtId": "520408"
+  },
+  {
+    "id": "5204081002",
+    "name": "BRANG BARA",
+    "districtId": "520408"
+  },
+  {
+    "id": "5204081003",
+    "name": "PEKAT",
+    "districtId": "520408"
+  },
+  {
+    "id": "5204081004",
+    "name": "SEKETENG",
+    "districtId": "520408"
+  },
+  {
+    "id": "5204081005",
+    "name": "BUGIS",
+    "districtId": "520408"
+  },
+  {
+    "id": "5204081006",
+    "name": "LEMPEH",
+    "districtId": "520408"
+  },
+  {
+    "id": "5204081007",
+    "name": "BRANG BIJI",
+    "districtId": "520408"
+  },
+  {
+    "id": "5204081008",
+    "name": "UMA SIMA",
+    "districtId": "520408"
+  }
+]

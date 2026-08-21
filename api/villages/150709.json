@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1507091001",
+    "name": "SIMPANG TUAN",
+    "districtId": "150709"
+  },
+  {
+    "id": "1507092002",
+    "name": "PEMATANG RAHIM",
+    "districtId": "150709"
+  },
+  {
+    "id": "1507092003",
+    "name": "SUNGAI TOMAN",
+    "districtId": "150709"
+  },
+  {
+    "id": "1507092004",
+    "name": "BUKIT TEMPURUNG",
+    "districtId": "150709"
+  },
+  {
+    "id": "1507092005",
+    "name": "SINAR WAJO",
+    "districtId": "150709"
+  },
+  {
+    "id": "1507092006",
+    "name": "SUNGAI BERAS",
+    "districtId": "150709"
+  },
+  {
+    "id": "1507092007",
+    "name": "MENCOLOK",
+    "districtId": "150709"
+  }
+]

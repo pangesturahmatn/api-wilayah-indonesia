@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1207221004",
+    "name": "DELI TUA",
+    "districtId": "120722"
+  },
+  {
+    "id": "1207221005",
+    "name": "DELI TUA TIMUR",
+    "districtId": "120722"
+  },
+  {
+    "id": "1207221006",
+    "name": "DELI TUA BARAT",
+    "districtId": "120722"
+  },
+  {
+    "id": "1207222001",
+    "name": "KEDAI DURIAN",
+    "districtId": "120722"
+  },
+  {
+    "id": "1207222002",
+    "name": "SUKA MAKMUR",
+    "districtId": "120722"
+  },
+  {
+    "id": "1207222003",
+    "name": "MEKAR SARI",
+    "districtId": "120722"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3601202002",
+    "name": "CITALAHAB",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202004",
+    "name": "KADULIMUS",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202005",
+    "name": "BANDUNG",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202006",
+    "name": "MOGANA",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202007",
+    "name": "BANJAR",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202008",
+    "name": "GUNUNGPUTRI",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202010",
+    "name": "CIBODAS",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202011",
+    "name": "KADUBALE",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202012",
+    "name": "CIBEUREUM",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202013",
+    "name": "KADUMANEUH",
+    "districtId": "360120"
+  },
+  {
+    "id": "3601202014",
+    "name": "PASIRAWI",
+    "districtId": "360120"
+  }
+]

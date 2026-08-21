@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3510151002",
+    "name": "BAKUNGAN",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510151003",
+    "name": "BANJARSARI",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152001",
+    "name": "REJOSARI",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152004",
+    "name": "KEMIREN",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152005",
+    "name": "OLEHSARI",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152006",
+    "name": "GLAGAH",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152007",
+    "name": "PASPAN",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152010",
+    "name": "TAMANSURUH",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152011",
+    "name": "KENJO",
+    "districtId": "351015"
+  },
+  {
+    "id": "3510152012",
+    "name": "KAMPUNGANYAR",
+    "districtId": "351015"
+  }
+]

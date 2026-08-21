@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1371051001",
+    "name": "BUNGUS TIMUR",
+    "districtId": "137105"
+  },
+  {
+    "id": "1371051002",
+    "name": "BUNGUS BARAT",
+    "districtId": "137105"
+  },
+  {
+    "id": "1371051003",
+    "name": "BUNGUS SELATAN",
+    "districtId": "137105"
+  },
+  {
+    "id": "1371051004",
+    "name": "TELUK KABUNG UTARA",
+    "districtId": "137105"
+  },
+  {
+    "id": "1371051005",
+    "name": "TELUK KABUNG TENGAH",
+    "districtId": "137105"
+  },
+  {
+    "id": "1371051006",
+    "name": "TELUK KABUNG SELATAN",
+    "districtId": "137105"
+  }
+]

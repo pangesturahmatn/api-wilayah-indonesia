@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1902032001",
+    "name": "SELAT NASIK",
+    "districtId": "190203"
+  },
+  {
+    "id": "1902032002",
+    "name": "PETALING",
+    "districtId": "190203"
+  },
+  {
+    "id": "1902032003",
+    "name": "SUAK GUAL",
+    "districtId": "190203"
+  },
+  {
+    "id": "1902032004",
+    "name": "PULAU GERSIK",
+    "districtId": "190203"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6112072001",
+    "name": "RASAU JAYA UMUM",
+    "districtId": "611207"
+  },
+  {
+    "id": "6112072002",
+    "name": "RASAU JAYA SATU",
+    "districtId": "611207"
+  },
+  {
+    "id": "6112072003",
+    "name": "RASAU JAYA DUA",
+    "districtId": "611207"
+  },
+  {
+    "id": "6112072004",
+    "name": "RASAU JAYA TIGA",
+    "districtId": "611207"
+  },
+  {
+    "id": "6112072005",
+    "name": "BINTANG MAS",
+    "districtId": "611207"
+  },
+  {
+    "id": "6112072006",
+    "name": "PEMATANG TUJUH",
+    "districtId": "611207"
+  }
+]

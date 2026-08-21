@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1607022001",
+    "name": "SUNGSANG I",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022002",
+    "name": "SUNGSANG II",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022003",
+    "name": "SUNGSANG III",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022004",
+    "name": "SUNGSANG IV",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022010",
+    "name": "TELUK PAYO",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022013",
+    "name": "TANAH PILIH",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022015",
+    "name": "PERAJEN JAYA",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022016",
+    "name": "RIMAU SUNGSANG",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022018",
+    "name": "MARGA SUNGSANG",
+    "districtId": "160702"
+  },
+  {
+    "id": "1607022019",
+    "name": "MUARA SUNGSANG",
+    "districtId": "160702"
+  }
+]

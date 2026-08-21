@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9501401001",
+    "name": "ILOKAMA",
+    "districtId": "950140"
+  },
+  {
+    "id": "9501402002",
+    "name": "KAMA",
+    "districtId": "950140"
+  },
+  {
+    "id": "9501402003",
+    "name": "YALOAPUT",
+    "districtId": "950140"
+  },
+  {
+    "id": "9501402004",
+    "name": "MAWAMPI",
+    "districtId": "950140"
+  },
+  {
+    "id": "9501402005",
+    "name": "PAREMA",
+    "districtId": "950140"
+  },
+  {
+    "id": "9501402006",
+    "name": "AGAMOA",
+    "districtId": "950140"
+  },
+  {
+    "id": "9501402007",
+    "name": "SILUMAREK",
+    "districtId": "950140"
+  },
+  {
+    "id": "9501402008",
+    "name": "WESAGANYA",
+    "districtId": "950140"
+  }
+]

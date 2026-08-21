@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1901",
+    "name": "KABUPATEN BANGKA",
+    "provinceId": "19"
+  },
+  {
+    "id": "1902",
+    "name": "KABUPATEN BELITUNG",
+    "provinceId": "19"
+  },
+  {
+    "id": "1903",
+    "name": "KABUPATEN BANGKA SELATAN",
+    "provinceId": "19"
+  },
+  {
+    "id": "1904",
+    "name": "KABUPATEN BANGKA TENGAH",
+    "provinceId": "19"
+  },
+  {
+    "id": "1905",
+    "name": "KABUPATEN BANGKA BARAT",
+    "provinceId": "19"
+  },
+  {
+    "id": "1906",
+    "name": "KABUPATEN BELITUNG TIMUR",
+    "provinceId": "19"
+  },
+  {
+    "id": "1971",
+    "name": "KOTA PANGKAL PINANG",
+    "provinceId": "19"
+  }
+]

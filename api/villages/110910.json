@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1109102001",
+    "name": "BUBUHAN",
+    "districtId": "110910"
+  },
+  {
+    "id": "1109102002",
+    "name": "AMARABU",
+    "districtId": "110910"
+  },
+  {
+    "id": "1109102003",
+    "name": "KUTA INANG",
+    "districtId": "110910"
+  },
+  {
+    "id": "1109102004",
+    "name": "KUTA PADANG",
+    "districtId": "110910"
+  },
+  {
+    "id": "1109102005",
+    "name": "SIBULUH",
+    "districtId": "110910"
+  },
+  {
+    "id": "1109102006",
+    "name": "LATAK AYAH",
+    "districtId": "110910"
+  },
+  {
+    "id": "1109102007",
+    "name": "BORENGAN",
+    "districtId": "110910"
+  },
+  {
+    "id": "1109102008",
+    "name": "UJUNG PADANG",
+    "districtId": "110910"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7202202001",
+    "name": "TAIPA",
+    "districtId": "720220"
+  },
+  {
+    "id": "7202202002",
+    "name": "MEKO",
+    "districtId": "720220"
+  },
+  {
+    "id": "7202202003",
+    "name": "TOINASA",
+    "districtId": "720220"
+  },
+  {
+    "id": "7202202004",
+    "name": "SALUKAIA",
+    "districtId": "720220"
+  },
+  {
+    "id": "7202202005",
+    "name": "URANOSARI",
+    "districtId": "720220"
+  },
+  {
+    "id": "7202202006",
+    "name": "OWINI",
+    "districtId": "720220"
+  }
+]

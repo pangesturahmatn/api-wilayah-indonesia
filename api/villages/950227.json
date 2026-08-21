@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9502272001",
+    "name": "MERPASIKNE",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272002",
+    "name": "TARAMLU",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272003",
+    "name": "WEIME",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272004",
+    "name": "MERYANG",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272005",
+    "name": "LIMREPASIKNE",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272006",
+    "name": "YOULBAN",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272007",
+    "name": "MEKDAMGON",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272008",
+    "name": "DALUBAN",
+    "districtId": "950227"
+  },
+  {
+    "id": "9502272009",
+    "name": "NOMTEREN",
+    "districtId": "950227"
+  }
+]

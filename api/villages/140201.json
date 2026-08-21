@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1402011004",
+    "name": "KAMPUNG DAGANG",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402011006",
+    "name": "PASAR KOTA",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402011007",
+    "name": "KAMPUNG BESAR KOTA",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402011008",
+    "name": "SEKIP HULU",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402011011",
+    "name": "KAMPUNG BESAR SEBERANG",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402011018",
+    "name": "SEKIP HILIR",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012001",
+    "name": "SUNGAI GUNTUNG TENGAH",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012002",
+    "name": "SUNGAI GUNTUNG HILIR",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012003",
+    "name": "KUANTAN BABU",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012005",
+    "name": "KAMPUNG PULAU",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012009",
+    "name": "SUNGAI BERINGIN",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012010",
+    "name": "PASIR KEMILU",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012012",
+    "name": "RANTAU MAPESAI",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012013",
+    "name": "PULAU GAJAH",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012014",
+    "name": "SUNGAI RAYA",
+    "districtId": "140201"
+  },
+  {
+    "id": "1402012023",
+    "name": "RAWA BANGUN",
+    "districtId": "140201"
+  }
+]

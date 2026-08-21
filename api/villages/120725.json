@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1207252001",
+    "name": "HELVETIA",
+    "districtId": "120725"
+  },
+  {
+    "id": "1207252002",
+    "name": "MANUNGGAL",
+    "districtId": "120725"
+  },
+  {
+    "id": "1207252003",
+    "name": "PEMATANG JOHAR",
+    "districtId": "120725"
+  },
+  {
+    "id": "1207252004",
+    "name": "KARANG GADING",
+    "districtId": "120725"
+  },
+  {
+    "id": "1207252005",
+    "name": "TELAGA TUJUH",
+    "districtId": "120725"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1471071005",
+    "name": "SIMPANG TIGA",
+    "districtId": "147107"
+  },
+  {
+    "id": "1471071006",
+    "name": "TANGKERANG SELATAN",
+    "districtId": "147107"
+  },
+  {
+    "id": "1471071008",
+    "name": "TANGKERANG UTARA",
+    "districtId": "147107"
+  },
+  {
+    "id": "1471071011",
+    "name": "TANGKERANG LABUAI",
+    "districtId": "147107"
+  },
+  {
+    "id": "1471071012",
+    "name": "AIRDINGIN",
+    "districtId": "147107"
+  }
+]

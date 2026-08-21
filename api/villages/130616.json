@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1306162001",
+    "name": "MALALAK UTARA",
+    "districtId": "130616"
+  },
+  {
+    "id": "1306162002",
+    "name": "MALALAK TIMUR",
+    "districtId": "130616"
+  },
+  {
+    "id": "1306162003",
+    "name": "MALALAK SELATAN",
+    "districtId": "130616"
+  },
+  {
+    "id": "1306162004",
+    "name": "MALALAK BARAT",
+    "districtId": "130616"
+  }
+]

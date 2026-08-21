@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9120052001",
+    "name": "BAUDI",
+    "districtId": "912005"
+  },
+  {
+    "id": "9120052002",
+    "name": "TRIMURIS",
+    "districtId": "912005"
+  },
+  {
+    "id": "9120052003",
+    "name": "BAGUSA",
+    "districtId": "912005"
+  },
+  {
+    "id": "9120052004",
+    "name": "KAPESO",
+    "districtId": "912005"
+  },
+  {
+    "id": "9120052005",
+    "name": "SUASESO",
+    "districtId": "912005"
+  },
+  {
+    "id": "9120052006",
+    "name": "WAREMBORI",
+    "districtId": "912005"
+  },
+  {
+    "id": "9120052007",
+    "name": "YOKE",
+    "districtId": "912005"
+  },
+  {
+    "id": "9120052008",
+    "name": "TAYA",
+    "districtId": "912005"
+  }
+]

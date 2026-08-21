@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1217092001",
+    "name": "HOLBUNG",
+    "districtId": "121709"
+  },
+  {
+    "id": "1217092002",
+    "name": "JANJI RAJA",
+    "districtId": "121709"
+  },
+  {
+    "id": "1217092003",
+    "name": "SABULAN",
+    "districtId": "121709"
+  },
+  {
+    "id": "1217092004",
+    "name": "BUNTU MAULI",
+    "districtId": "121709"
+  },
+  {
+    "id": "1217092005",
+    "name": "TAMBA DOLOK",
+    "districtId": "121709"
+  },
+  {
+    "id": "1217092006",
+    "name": "CINTA MAJU",
+    "districtId": "121709"
+  },
+  {
+    "id": "1217092007",
+    "name": "PARSAORAN",
+    "districtId": "121709"
+  },
+  {
+    "id": "1217092008",
+    "name": "JANJI MARIA",
+    "districtId": "121709"
+  }
+]

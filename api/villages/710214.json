@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7102142001",
+    "name": "KEMBES II",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142002",
+    "name": "KEMBES I",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142003",
+    "name": "TOUMBULUAN",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142004",
+    "name": "KOKA",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142005",
+    "name": "SULUAN",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142006",
+    "name": "KAMANGTA",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142007",
+    "name": "SAWANGAN",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142008",
+    "name": "RUMENGKOR",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142009",
+    "name": "TIKELA",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142010",
+    "name": "RUMENGKOR SATU",
+    "districtId": "710214"
+  },
+  {
+    "id": "7102142011",
+    "name": "RUMENGKOR DUA",
+    "districtId": "710214"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5306172001",
+    "name": "SAGU",
+    "districtId": "530617"
+  },
+  {
+    "id": "5306172002",
+    "name": "KOLIMASANG",
+    "districtId": "530617"
+  },
+  {
+    "id": "5306172003",
+    "name": "KOLILANANG",
+    "districtId": "530617"
+  },
+  {
+    "id": "5306172004",
+    "name": "TIKATUKANG",
+    "districtId": "530617"
+  },
+  {
+    "id": "5306172005",
+    "name": "NISANULAN",
+    "districtId": "530617"
+  },
+  {
+    "id": "5306172006",
+    "name": "LAMAHODA",
+    "districtId": "530617"
+  },
+  {
+    "id": "5306172007",
+    "name": "ADONARA",
+    "districtId": "530617"
+  },
+  {
+    "id": "5306172008",
+    "name": "KOLIPETUNG",
+    "districtId": "530617"
+  }
+]

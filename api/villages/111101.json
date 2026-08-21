@@ -1,0 +1,232 @@
+[
+  {
+    "id": "1111012001",
+    "name": "KEUDE ACEH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012002",
+    "name": "SANGSO",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012003",
+    "name": "PANTE RHENG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012004",
+    "name": "MEULIEK",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012005",
+    "name": "NAMPLOH BARO",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012006",
+    "name": "NAMPLOH MANYANG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012007",
+    "name": "NAMPLOH BLANGGARANG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012008",
+    "name": "NAMPLOH KRUENG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012009",
+    "name": "NAMPLOH PAPEUN",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012010",
+    "name": "MEUNASAH LUENG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012011",
+    "name": "LHOK SEUMIRA",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012012",
+    "name": "ULEE JEUMATAN",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012013",
+    "name": "LANCOK",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012014",
+    "name": "PALOH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012015",
+    "name": "MESJID BARO",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012016",
+    "name": "BATEE ILIEK",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012017",
+    "name": "PULO BAROH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012018",
+    "name": "MATANG WAKEUH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012019",
+    "name": "DARUSSALAM",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012020",
+    "name": "MATANG JAREUNG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012021",
+    "name": "MATANG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012022",
+    "name": "COT MANE",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012023",
+    "name": "ALUE BARAT",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012024",
+    "name": "COT SIREN",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012025",
+    "name": "ULEE ALUE",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012026",
+    "name": "PINEUNG SIRIBEE",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012027",
+    "name": "GAMPONG BARO",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012028",
+    "name": "KANDANG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012029",
+    "name": "GAMPONG PUTOH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012030",
+    "name": "MIDEUN JOK",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012031",
+    "name": "MIDEUN GEUDONG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012032",
+    "name": "LUENG KEUBEU",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012033",
+    "name": "GLUMPANG BUNGKOK",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012034",
+    "name": "GAMPONG MEULUM",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012035",
+    "name": "COT MEURAK BAROH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012036",
+    "name": "COT MEURAK BLANG",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012037",
+    "name": "MEURAH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012038",
+    "name": "ULEE UE",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012039",
+    "name": "MATANG TEUNGOH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012040",
+    "name": "TANJONG BARO",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012041",
+    "name": "ANGKIENG BARAT",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012042",
+    "name": "MEUNASAH LINCAH",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012043",
+    "name": "MEUNASAH LANCOK",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012044",
+    "name": "MEUNASAH PUUK",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012045",
+    "name": "TANJONGAN IDEM",
+    "districtId": "111101"
+  },
+  {
+    "id": "1111012084",
+    "name": "GEULUMPANG PAYONG",
+    "districtId": "111101"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1703192001",
+    "name": "KOTA LEKAT",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192002",
+    "name": "PADANG BENDAR",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192003",
+    "name": "TABA PADANG R",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192004",
+    "name": "TABA PADANG KOL",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192005",
+    "name": "AIR BANAI",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192006",
+    "name": "BATU RAJA R",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192007",
+    "name": "BATU RAJA KOL",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192008",
+    "name": "BATU LAYANG",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192009",
+    "name": "BATU ROTO",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192012",
+    "name": "PEMATANG BALAM",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192013",
+    "name": "TALANG RENDAH",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192014",
+    "name": "SUMBER REJO",
+    "districtId": "170319"
+  },
+  {
+    "id": "1703192015",
+    "name": "KOTA LEKAT MUDIK",
+    "districtId": "170319"
+  }
+]

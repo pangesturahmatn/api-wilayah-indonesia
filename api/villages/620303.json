@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6203032001",
+    "name": "ANJIR SERAPAT TIMUR",
+    "districtId": "620303"
+  },
+  {
+    "id": "6203032002",
+    "name": "ANJIR SERAPAT TENGAH",
+    "districtId": "620303"
+  },
+  {
+    "id": "6203032003",
+    "name": "ANJIR SERAPAT BARAT",
+    "districtId": "620303"
+  },
+  {
+    "id": "6203032004",
+    "name": "ANJIR MAMBULAU TIMUR",
+    "districtId": "620303"
+  },
+  {
+    "id": "6203032005",
+    "name": "ANJIR MAMBULAU TENGAH",
+    "districtId": "620303"
+  },
+  {
+    "id": "6203032006",
+    "name": "ANJIR MAMBULAU BARAT",
+    "districtId": "620303"
+  },
+  {
+    "id": "6203032007",
+    "name": "ANJIR SERAPAT BARU",
+    "districtId": "620303"
+  }
+]

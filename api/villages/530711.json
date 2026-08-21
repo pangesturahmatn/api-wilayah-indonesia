@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5307112001",
+    "name": "HOKOR",
+    "districtId": "530711"
+  },
+  {
+    "id": "5307112002",
+    "name": "WOLONWALU",
+    "districtId": "530711"
+  },
+  {
+    "id": "5307112003",
+    "name": "WOLOKOLI",
+    "districtId": "530711"
+  },
+  {
+    "id": "5307112004",
+    "name": "BOLA",
+    "districtId": "530711"
+  },
+  {
+    "id": "5307112005",
+    "name": "UMAUTA",
+    "districtId": "530711"
+  },
+  {
+    "id": "5307112006",
+    "name": "IPIR",
+    "districtId": "530711"
+  },
+  {
+    "id": "5307112018",
+    "name": "BURA BEKOR",
+    "districtId": "530711"
+  },
+  {
+    "id": "5307112019",
+    "name": "WATUKRUS",
+    "districtId": "530711"
+  }
+]

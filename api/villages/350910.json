@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3509102001",
+    "name": "KARANGDUREN",
+    "districtId": "350910"
+  },
+  {
+    "id": "3509102002",
+    "name": "KARANG SEMANDING",
+    "districtId": "350910"
+  },
+  {
+    "id": "3509102003",
+    "name": "TUTUL",
+    "districtId": "350910"
+  },
+  {
+    "id": "3509102004",
+    "name": "BALUNGKULON",
+    "districtId": "350910"
+  },
+  {
+    "id": "3509102005",
+    "name": "BALUNGLOR",
+    "districtId": "350910"
+  },
+  {
+    "id": "3509102006",
+    "name": "BALUNGKIDUL",
+    "districtId": "350910"
+  },
+  {
+    "id": "3509102007",
+    "name": "CURAHLELE",
+    "districtId": "350910"
+  },
+  {
+    "id": "3509102008",
+    "name": "GUMELAR",
+    "districtId": "350910"
+  }
+]

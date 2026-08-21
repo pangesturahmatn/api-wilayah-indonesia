@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3216111007",
+    "name": "SERTAJAYA",
+    "districtId": "321611"
+  },
+  {
+    "id": "3216112001",
+    "name": "TANJUNGBARU",
+    "districtId": "321611"
+  },
+  {
+    "id": "3216112002",
+    "name": "CIPAYUNG",
+    "districtId": "321611"
+  },
+  {
+    "id": "3216112003",
+    "name": "HEGARMANAH",
+    "districtId": "321611"
+  },
+  {
+    "id": "3216112004",
+    "name": "JATIREJA",
+    "districtId": "321611"
+  },
+  {
+    "id": "3216112005",
+    "name": "JATIBARU",
+    "districtId": "321611"
+  },
+  {
+    "id": "3216112006",
+    "name": "LABANSARI",
+    "districtId": "321611"
+  },
+  {
+    "id": "3216112008",
+    "name": "KARANGSARI",
+    "districtId": "321611"
+  }
+]

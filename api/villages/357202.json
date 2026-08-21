@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3572021001",
+    "name": "PAKUNDEN",
+    "districtId": "357202"
+  },
+  {
+    "id": "3572021002",
+    "name": "BLITAR",
+    "districtId": "357202"
+  },
+  {
+    "id": "3572021003",
+    "name": "TLUMPU",
+    "districtId": "357202"
+  },
+  {
+    "id": "3572021004",
+    "name": "TURI",
+    "districtId": "357202"
+  },
+  {
+    "id": "3572021005",
+    "name": "KARANGSARI",
+    "districtId": "357202"
+  },
+  {
+    "id": "3572021006",
+    "name": "SUKOREJO",
+    "districtId": "357202"
+  },
+  {
+    "id": "3572021007",
+    "name": "TANJUNGSARI",
+    "districtId": "357202"
+  }
+]

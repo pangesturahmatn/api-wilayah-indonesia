@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7172071001",
+    "name": "BITUNG BARAT SATU",
+    "districtId": "717207"
+  },
+  {
+    "id": "7172071002",
+    "name": "PAKADOODAN",
+    "districtId": "717207"
+  },
+  {
+    "id": "7172071003",
+    "name": "BITUNG BARAT DUA",
+    "districtId": "717207"
+  },
+  {
+    "id": "7172071004",
+    "name": "BITUNG TENGAH",
+    "districtId": "717207"
+  },
+  {
+    "id": "7172071005",
+    "name": "BITUNG TIMUR",
+    "districtId": "717207"
+  },
+  {
+    "id": "7172071006",
+    "name": "KAKENTURAN SATU",
+    "districtId": "717207"
+  },
+  {
+    "id": "7172071007",
+    "name": "KEKENTURAN DUA",
+    "districtId": "717207"
+  },
+  {
+    "id": "7172071008",
+    "name": "PATETEN TIGA",
+    "districtId": "717207"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2102051001",
+    "name": "TEBING",
+    "districtId": "210205"
+  },
+  {
+    "id": "2102051002",
+    "name": "TELUK UMA",
+    "districtId": "210205"
+  },
+  {
+    "id": "2102051003",
+    "name": "KAPLING",
+    "districtId": "210205"
+  },
+  {
+    "id": "2102051004",
+    "name": "PAMAK",
+    "districtId": "210205"
+  },
+  {
+    "id": "2102051008",
+    "name": "HARJOSARI",
+    "districtId": "210205"
+  },
+  {
+    "id": "2102052007",
+    "name": "PONGKAR",
+    "districtId": "210205"
+  }
+]

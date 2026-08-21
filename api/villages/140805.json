@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1408052001",
+    "name": "MUARA KELANTAN",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052002",
+    "name": "TELUK LANCANG",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052003",
+    "name": "SUNGAI SELODANG",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052004",
+    "name": "OLAK",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052005",
+    "name": "LUBUK JERING",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052006",
+    "name": "MUARA BUNGKAL",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052007",
+    "name": "LUBUK UMBUT",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052008",
+    "name": "BENCAH UMBAI",
+    "districtId": "140805"
+  },
+  {
+    "id": "1408052009",
+    "name": "TASIK BETUNG",
+    "districtId": "140805"
+  }
+]

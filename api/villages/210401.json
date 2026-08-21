@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2104011001",
+    "name": "DABO",
+    "districtId": "210401"
+  },
+  {
+    "id": "2104011007",
+    "name": "DABO LAMA",
+    "districtId": "210401"
+  },
+  {
+    "id": "2104011012",
+    "name": "SUNGAILUMPUR",
+    "districtId": "210401"
+  },
+  {
+    "id": "2104012008",
+    "name": "BATU BERDAUN",
+    "districtId": "210401"
+  },
+  {
+    "id": "2104012009",
+    "name": "TANJUNG HARAPAN",
+    "districtId": "210401"
+  },
+  {
+    "id": "2104012010",
+    "name": "BATU KACANG",
+    "districtId": "210401"
+  }
+]

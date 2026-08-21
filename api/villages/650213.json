@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6502132001",
+    "name": "SETULANG",
+    "districtId": "650213"
+  },
+  {
+    "id": "6502132002",
+    "name": "SETARAP",
+    "districtId": "650213"
+  },
+  {
+    "id": "6502132003",
+    "name": "PUNAN SETARAP",
+    "districtId": "650213"
+  },
+  {
+    "id": "6502132004",
+    "name": "BATU KAJANG",
+    "districtId": "650213"
+  },
+  {
+    "id": "6502132005",
+    "name": "GONG SOLOK",
+    "districtId": "650213"
+  },
+  {
+    "id": "6502132006",
+    "name": "PUNAN GONG SOLOK",
+    "districtId": "650213"
+  },
+  {
+    "id": "6502132007",
+    "name": "LONG ADIU",
+    "districtId": "650213"
+  },
+  {
+    "id": "6502132008",
+    "name": "PUNAN LONG ADIU",
+    "districtId": "650213"
+  }
+]

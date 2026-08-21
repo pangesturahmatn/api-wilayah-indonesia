@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3171011001",
+    "name": "GAMBIR",
+    "districtId": "317101"
+  },
+  {
+    "id": "3171011002",
+    "name": "CIDENG",
+    "districtId": "317101"
+  },
+  {
+    "id": "3171011003",
+    "name": "PETOJO UTARA",
+    "districtId": "317101"
+  },
+  {
+    "id": "3171011004",
+    "name": "PETOJO SELATAN",
+    "districtId": "317101"
+  },
+  {
+    "id": "3171011005",
+    "name": "KEBON KELAPA",
+    "districtId": "317101"
+  },
+  {
+    "id": "3171011006",
+    "name": "DURI PULO",
+    "districtId": "317101"
+  }
+]

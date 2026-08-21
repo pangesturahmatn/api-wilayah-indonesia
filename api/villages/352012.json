@@ -1,0 +1,72 @@
+[
+  {
+    "id": "3520121005",
+    "name": "MANGGE",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520121006",
+    "name": "TEBON",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122001",
+    "name": "BOGOREJO",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122002",
+    "name": "BANJAREJO",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122003",
+    "name": "KARANGSONO",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122004",
+    "name": "PURWODADI",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122007",
+    "name": "MANJUNG",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122008",
+    "name": "NGUMPUL",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122009",
+    "name": "PANGGUNG",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122010",
+    "name": "BLARAN",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122011",
+    "name": "JONGGRANG",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122012",
+    "name": "REJOMULYO",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122013",
+    "name": "BANGUNASRI",
+    "districtId": "352012"
+  },
+  {
+    "id": "3520122014",
+    "name": "KLAGEN",
+    "districtId": "352012"
+  }
+]

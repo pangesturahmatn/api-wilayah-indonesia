@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9111032001",
+    "name": "MOLOF",
+    "districtId": "911103"
+  },
+  {
+    "id": "9111032002",
+    "name": "SENGGI",
+    "districtId": "911103"
+  },
+  {
+    "id": "9111032003",
+    "name": "WARLEF",
+    "districtId": "911103"
+  },
+  {
+    "id": "9111032005",
+    "name": "USKU",
+    "districtId": "911103"
+  },
+  {
+    "id": "9111032006",
+    "name": "WOSLAY",
+    "districtId": "911103"
+  },
+  {
+    "id": "9111032010",
+    "name": "NAMLA",
+    "districtId": "911103"
+  },
+  {
+    "id": "9111032011",
+    "name": "WALEY",
+    "districtId": "911103"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3216052001",
+    "name": "SATRIAJAYA",
+    "districtId": "321605"
+  },
+  {
+    "id": "3216052002",
+    "name": "JEJALENJAYA",
+    "districtId": "321605"
+  },
+  {
+    "id": "3216052003",
+    "name": "SATRIAMEKAR",
+    "districtId": "321605"
+  },
+  {
+    "id": "3216052004",
+    "name": "SRIAMUR",
+    "districtId": "321605"
+  },
+  {
+    "id": "3216052005",
+    "name": "SRIMUKTI",
+    "districtId": "321605"
+  },
+  {
+    "id": "3216052006",
+    "name": "SRIJAYA",
+    "districtId": "321605"
+  },
+  {
+    "id": "3216052007",
+    "name": "SRIMAHI",
+    "districtId": "321605"
+  },
+  {
+    "id": "3216052008",
+    "name": "KARANGSATRIA",
+    "districtId": "321605"
+  }
+]

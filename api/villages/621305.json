@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6213051011",
+    "name": "AMPAH KOTA",
+    "districtId": "621305"
+  },
+  {
+    "id": "6213052008",
+    "name": "SAING",
+    "districtId": "621305"
+  },
+  {
+    "id": "6213052009",
+    "name": "RODOK",
+    "districtId": "621305"
+  },
+  {
+    "id": "6213052010",
+    "name": "AMPAH II",
+    "districtId": "621305"
+  },
+  {
+    "id": "6213052012",
+    "name": "PUTAI",
+    "districtId": "621305"
+  },
+  {
+    "id": "6213052018",
+    "name": "NETAMPIN",
+    "districtId": "621305"
+  },
+  {
+    "id": "6213052024",
+    "name": "SUMBER GARUNGGUNG",
+    "districtId": "621305"
+  },
+  {
+    "id": "6213052025",
+    "name": "MUARA AWANG",
+    "districtId": "621305"
+  }
+]

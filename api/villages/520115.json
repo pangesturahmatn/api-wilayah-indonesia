@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5201152001",
+    "name": "KURIPAN",
+    "districtId": "520115"
+  },
+  {
+    "id": "5201152002",
+    "name": "JAGARAGA",
+    "districtId": "520115"
+  },
+  {
+    "id": "5201152003",
+    "name": "KURIPAN UTARA",
+    "districtId": "520115"
+  },
+  {
+    "id": "5201152004",
+    "name": "KURIPAN SELATAN",
+    "districtId": "520115"
+  },
+  {
+    "id": "5201152005",
+    "name": "KURIPAN TIMUR",
+    "districtId": "520115"
+  },
+  {
+    "id": "5201152006",
+    "name": "GIRI SASAK",
+    "districtId": "520115"
+  }
+]

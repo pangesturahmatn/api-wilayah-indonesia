@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9604052001",
+    "name": "SAUSAPOR",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052002",
+    "name": "EMAOS",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052003",
+    "name": "JOKTE",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052004",
+    "name": "UIGWEM",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052005",
+    "name": "SUNGGUWAN",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052006",
+    "name": "SAU URAM",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052007",
+    "name": "NANGGOU",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052008",
+    "name": "BONDEK",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052009",
+    "name": "BONDONGGWAN",
+    "districtId": "960405"
+  },
+  {
+    "id": "9604052010",
+    "name": "SYURAUW",
+    "districtId": "960405"
+  }
+]

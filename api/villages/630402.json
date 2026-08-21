@@ -1,0 +1,82 @@
+[
+  {
+    "id": "6304022001",
+    "name": "PURWOSARI II",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022002",
+    "name": "PURWOSARI I",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022003",
+    "name": "TAMBAN BANGUN",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022004",
+    "name": "TAMBAN MUARA",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022005",
+    "name": "TAMBAN KECIL",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022006",
+    "name": "TINGGIRAN II LUAR",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022007",
+    "name": "JELAPAT I",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022008",
+    "name": "TAMBAN MUARA BARU",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022009",
+    "name": "PURWOSARI BARU",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022010",
+    "name": "SEKATA BARU",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022011",
+    "name": "KOANDA",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022012",
+    "name": "DAMSARI",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022013",
+    "name": "SIDOREJO",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022014",
+    "name": "JELAPAT BARU",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022015",
+    "name": "TAMBAN BANGUN BARU",
+    "districtId": "630402"
+  },
+  {
+    "id": "6304022016",
+    "name": "TAMBAN SARI BARU",
+    "districtId": "630402"
+  }
+]

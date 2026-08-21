@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3203322001",
+    "name": "SIMPANG",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322002",
+    "name": "KALIBARU",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322003",
+    "name": "PUSAKAJAYA",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322004",
+    "name": "KUBANG",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322005",
+    "name": "GIRIMUKTI",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322006",
+    "name": "KARANGJAYA",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322007",
+    "name": "MEKARMULYA",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322008",
+    "name": "GIRIJAYA",
+    "districtId": "320332"
+  },
+  {
+    "id": "3203322009",
+    "name": "PADAMULYA",
+    "districtId": "320332"
+  }
+]

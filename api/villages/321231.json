@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3212312001",
+    "name": "LIMPAS",
+    "districtId": "321231"
+  },
+  {
+    "id": "3212312002",
+    "name": "MEKARSARI",
+    "districtId": "321231"
+  },
+  {
+    "id": "3212312003",
+    "name": "PATROL BARU",
+    "districtId": "321231"
+  },
+  {
+    "id": "3212312004",
+    "name": "PATROL LOR",
+    "districtId": "321231"
+  },
+  {
+    "id": "3212312005",
+    "name": "PATROL",
+    "districtId": "321231"
+  },
+  {
+    "id": "3212312006",
+    "name": "BUGEL",
+    "districtId": "321231"
+  },
+  {
+    "id": "3212312007",
+    "name": "ARJASARI",
+    "districtId": "321231"
+  },
+  {
+    "id": "3212312008",
+    "name": "SUKAHAJI",
+    "districtId": "321231"
+  }
+]

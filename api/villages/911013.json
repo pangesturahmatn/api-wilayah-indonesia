@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9110132001",
+    "name": "HOLMAFEN",
+    "districtId": "911013"
+  },
+  {
+    "id": "9110132002",
+    "name": "SEWAN",
+    "districtId": "911013"
+  },
+  {
+    "id": "9110132003",
+    "name": "WASKEY/TANJUNG BATU",
+    "districtId": "911013"
+  },
+  {
+    "id": "9110132004",
+    "name": "EBRAM",
+    "districtId": "911013"
+  },
+  {
+    "id": "9110132005",
+    "name": "BINYER",
+    "districtId": "911013"
+  },
+  {
+    "id": "9110132006",
+    "name": "BAGAISERWAR DUA",
+    "districtId": "911013"
+  },
+  {
+    "id": "9110132007",
+    "name": "WASKEY",
+    "districtId": "911013"
+  },
+  {
+    "id": "9110132008",
+    "name": "TANJUNG BATU",
+    "districtId": "911013"
+  }
+]

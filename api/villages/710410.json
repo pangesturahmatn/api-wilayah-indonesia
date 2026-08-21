@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7104102001",
+    "name": "TUABATU",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102002",
+    "name": "DAPALAN",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102003",
+    "name": "RIUNG",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102004",
+    "name": "AMMAT",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102005",
+    "name": "BINALANG",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102006",
+    "name": "GANALO",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102007",
+    "name": "DAPIHE",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102008",
+    "name": "TUABATU BARAT",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102009",
+    "name": "AMMAT SELATAN",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102010",
+    "name": "BINALANG TIMUR",
+    "districtId": "710410"
+  },
+  {
+    "id": "7104102011",
+    "name": "RIUNG UTARA",
+    "districtId": "710410"
+  }
+]

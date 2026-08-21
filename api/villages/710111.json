@@ -1,0 +1,82 @@
+[
+  {
+    "id": "7101112001",
+    "name": "TUMOKANG BARU",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112002",
+    "name": "MOPUGAD UTARA",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112003",
+    "name": "MOPUGAD SELATAN",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112004",
+    "name": "MOPUYA UTARA",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112005",
+    "name": "MOPUYA SELATAN",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112007",
+    "name": "DONDOMON",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112014",
+    "name": "MOPUGAD UTARA SATU",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112015",
+    "name": "MOPUGAD UTARA DUA",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112016",
+    "name": "MOPUGAD SELATAN SATU",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112017",
+    "name": "MOPUYA UTARA SATU",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112018",
+    "name": "MOPUYA UTARA DUA",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112019",
+    "name": "MOPUYA SELATAN SATU",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112020",
+    "name": "MOPUYA SELATAN DUA",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112024",
+    "name": "DONDOMON UTARA",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112025",
+    "name": "DONDOMON SELATAN",
+    "districtId": "710111"
+  },
+  {
+    "id": "7101112026",
+    "name": "TUMOKANG TIMUR",
+    "districtId": "710111"
+  }
+]

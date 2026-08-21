@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1401132001",
+    "name": "SALO",
+    "districtId": "140113"
+  },
+  {
+    "id": "1401132002",
+    "name": "SIABU",
+    "districtId": "140113"
+  },
+  {
+    "id": "1401132003",
+    "name": "SALO TIMUR",
+    "districtId": "140113"
+  },
+  {
+    "id": "1401132004",
+    "name": "SIPUNGGUK",
+    "districtId": "140113"
+  },
+  {
+    "id": "1401132005",
+    "name": "GANTING DAMAI",
+    "districtId": "140113"
+  },
+  {
+    "id": "1401132006",
+    "name": "GANTING",
+    "districtId": "140113"
+  }
+]

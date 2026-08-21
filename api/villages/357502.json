@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3575021001",
+    "name": "POHJENTREK",
+    "districtId": "357502"
+  },
+  {
+    "id": "3575021002",
+    "name": "WIROGUNAN",
+    "districtId": "357502"
+  },
+  {
+    "id": "3575021003",
+    "name": "TEMBOKREJO",
+    "districtId": "357502"
+  },
+  {
+    "id": "3575021004",
+    "name": "PURUTREJO",
+    "districtId": "357502"
+  },
+  {
+    "id": "3575021005",
+    "name": "KEBONAGUNG",
+    "districtId": "357502"
+  },
+  {
+    "id": "3575021006",
+    "name": "PURWOREJO",
+    "districtId": "357502"
+  },
+  {
+    "id": "3575021011",
+    "name": "SEKARGADUNG",
+    "districtId": "357502"
+  }
+]

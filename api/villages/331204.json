@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3312041008",
+    "name": "SELOPURO",
+    "districtId": "331204"
+  },
+  {
+    "id": "3312042001",
+    "name": "SENDANGSARI",
+    "districtId": "331204"
+  },
+  {
+    "id": "3312042002",
+    "name": "TEGIRI",
+    "districtId": "331204"
+  },
+  {
+    "id": "3312042003",
+    "name": "BATUWARNO",
+    "districtId": "331204"
+  },
+  {
+    "id": "3312042004",
+    "name": "SUMBEREJO",
+    "districtId": "331204"
+  },
+  {
+    "id": "3312042005",
+    "name": "RONGGOJATI",
+    "districtId": "331204"
+  },
+  {
+    "id": "3312042006",
+    "name": "SUMBERAGUNG",
+    "districtId": "331204"
+  },
+  {
+    "id": "3312042007",
+    "name": "KUDI",
+    "districtId": "331204"
+  }
+]

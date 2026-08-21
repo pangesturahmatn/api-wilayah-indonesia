@@ -1,0 +1,52 @@
+[
+  {
+    "id": "8105032001",
+    "name": "BATUASA",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032002",
+    "name": "HATUIMETEN",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032003",
+    "name": "WERINAMA",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032004",
+    "name": "BEMO",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032015",
+    "name": "TUM",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032016",
+    "name": "GUSALAUT",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032017",
+    "name": "OSONG",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032018",
+    "name": "TOBO",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032021",
+    "name": "BEMO PERAK",
+    "districtId": "810503"
+  },
+  {
+    "id": "8105032022",
+    "name": "FUNA NAIBAYA",
+    "districtId": "810503"
+  }
+]

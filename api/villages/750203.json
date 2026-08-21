@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7502032001",
+    "name": "DULUPI",
+    "districtId": "750203"
+  },
+  {
+    "id": "7502032002",
+    "name": "TABONGO",
+    "districtId": "750203"
+  },
+  {
+    "id": "7502032003",
+    "name": "KOTARAJA",
+    "districtId": "750203"
+  },
+  {
+    "id": "7502032004",
+    "name": "POLOHUNGO",
+    "districtId": "750203"
+  },
+  {
+    "id": "7502032005",
+    "name": "PANGI",
+    "districtId": "750203"
+  },
+  {
+    "id": "7502032006",
+    "name": "TANGGA JAYA",
+    "districtId": "750203"
+  },
+  {
+    "id": "7502032007",
+    "name": "TANAH PUTIH",
+    "districtId": "750203"
+  },
+  {
+    "id": "7502032008",
+    "name": "TANGGA BARITO",
+    "districtId": "750203"
+  }
+]

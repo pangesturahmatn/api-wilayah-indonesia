@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1503102001",
+    "name": "KAMPUNG TUJUH",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102002",
+    "name": "LUBUK RESAM",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102003",
+    "name": "TELUK RENDAH",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102004",
+    "name": "TELUK TIGO",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102005",
+    "name": "LUBUK RESAM HILIR",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102006",
+    "name": "PEMUNCAK",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102007",
+    "name": "TAMBANG TINGGI",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102008",
+    "name": "TENDAH",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102009",
+    "name": "SUNGAI KERAMAT",
+    "districtId": "150310"
+  },
+  {
+    "id": "1503102010",
+    "name": "SEKAMIS",
+    "districtId": "150310"
+  }
+]

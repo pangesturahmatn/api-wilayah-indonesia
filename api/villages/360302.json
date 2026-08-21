@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3603022001",
+    "name": "PANGKAT",
+    "districtId": "360302"
+  },
+  {
+    "id": "3603022002",
+    "name": "PABUARAN",
+    "districtId": "360302"
+  },
+  {
+    "id": "3603022004",
+    "name": "PASIR MUNCANG",
+    "districtId": "360302"
+  },
+  {
+    "id": "3603022005",
+    "name": "SUMUR BANDUNG",
+    "districtId": "360302"
+  },
+  {
+    "id": "3603022006",
+    "name": "JAYANTI",
+    "districtId": "360302"
+  },
+  {
+    "id": "3603022007",
+    "name": "DANGDEUR",
+    "districtId": "360302"
+  },
+  {
+    "id": "3603022008",
+    "name": "CIKANDE",
+    "districtId": "360302"
+  },
+  {
+    "id": "3603022009",
+    "name": "PASIR GINTUNG",
+    "districtId": "360302"
+  }
+]

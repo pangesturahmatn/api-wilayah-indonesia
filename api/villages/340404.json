@@ -1,0 +1,27 @@
+[
+  {
+    "id": "3404042001",
+    "name": "SENDANGARUM",
+    "districtId": "340404"
+  },
+  {
+    "id": "3404042002",
+    "name": "SENDANGMULYO",
+    "districtId": "340404"
+  },
+  {
+    "id": "3404042003",
+    "name": "SENDANGAGUNG",
+    "districtId": "340404"
+  },
+  {
+    "id": "3404042004",
+    "name": "SENDANGSARI",
+    "districtId": "340404"
+  },
+  {
+    "id": "3404042005",
+    "name": "SENDANGREJO",
+    "districtId": "340404"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1401112001",
+    "name": "KOTO GARO",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112002",
+    "name": "SEKIJANG",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112003",
+    "name": "BERINGIN LESTARI",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112004",
+    "name": "KOTA BANGUN",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112005",
+    "name": "CINTA DAMAI",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112006",
+    "name": "SUKA MAJU",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112007",
+    "name": "KOTA BARU",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112008",
+    "name": "TEBING LESTARI",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112009",
+    "name": "TANAH TINGGI",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112010",
+    "name": "KOTO AMAN",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112011",
+    "name": "TAPUNG LESTARI",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112012",
+    "name": "TAPUNG MAKMUR",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112013",
+    "name": "TANDAN SARI",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112014",
+    "name": "GERBANG SARI",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112015",
+    "name": "KIJANG JAYA",
+    "districtId": "140111"
+  },
+  {
+    "id": "1401112016",
+    "name": "KIJANG MAKMUR",
+    "districtId": "140111"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1610121007",
+    "name": "SUNGAI PINANG",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122001",
+    "name": "SERIJABO",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122002",
+    "name": "SUNGAI PINANG II",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122003",
+    "name": "TALANG DUKUN",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122004",
+    "name": "TANJUNG SERIAN",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122005",
+    "name": "PENYANDINGAN",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122006",
+    "name": "SUNGAI PINANG III",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122008",
+    "name": "PINANG JAYA",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122009",
+    "name": "SUNGAI PINANG I",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122010",
+    "name": "PINANG MAS",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122011",
+    "name": "S. PINANG LAGATI",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122012",
+    "name": "S. PINANG NIBUNG",
+    "districtId": "161012"
+  },
+  {
+    "id": "1610122013",
+    "name": "SERI JABO BARU",
+    "districtId": "161012"
+  }
+]

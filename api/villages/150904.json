@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1509041001",
+    "name": "WIROTHO AGUNG",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509041009",
+    "name": "SARANA AGUNG",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509041010",
+    "name": "MANDIRI AGUNG",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042002",
+    "name": "PERINTIS",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042003",
+    "name": "RIMBO MULYO",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042004",
+    "name": "PURWO HARJO",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042005",
+    "name": "TEGAL ARUM",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042006",
+    "name": "TIRTA KENCANA",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042007",
+    "name": "SAPTA MULIA",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042008",
+    "name": "PEMATANG SAPAT",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042011",
+    "name": "MEKAR KENCANA",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042012",
+    "name": "PURWO DADI",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042013",
+    "name": "TEGAL ASRI",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042014",
+    "name": "PERINTIS JAYA",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042015",
+    "name": "PERINTIS MAKMUR",
+    "districtId": "150904"
+  },
+  {
+    "id": "1509042016",
+    "name": "JAYA MULYA",
+    "districtId": "150904"
+  }
+]

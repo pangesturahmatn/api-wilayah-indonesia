@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7602021001",
+    "name": "GALUNG",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602021002",
+    "name": "KASAMBANG",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602021014",
+    "name": "DAYANGINNA",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602022003",
+    "name": "OROBATU",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602022006",
+    "name": "TAKANDEANG",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602022009",
+    "name": "BELA",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602022010",
+    "name": "TAAN",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602022011",
+    "name": "TAMPALANG",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602022012",
+    "name": "RANTEDODA",
+    "districtId": "760202"
+  },
+  {
+    "id": "7602022013",
+    "name": "KOPEANG",
+    "districtId": "760202"
+  }
+]

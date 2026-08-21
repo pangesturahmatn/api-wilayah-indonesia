@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9301092001",
+    "name": "SELIL",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092002",
+    "name": "KINDIKI",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092003",
+    "name": "KUMAAF",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092004",
+    "name": "NGGAYU",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092005",
+    "name": "KAFYAMKE",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092006",
+    "name": "MANDEKMAN",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092007",
+    "name": "RAWAHAYU",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092008",
+    "name": "BELBELAND",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092009",
+    "name": "KIR-ELY",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092010",
+    "name": "KANDRAKAY",
+    "districtId": "930109"
+  },
+  {
+    "id": "9301092011",
+    "name": "BAIDUB",
+    "districtId": "930109"
+  }
+]

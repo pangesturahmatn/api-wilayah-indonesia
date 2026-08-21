@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3312061004",
+    "name": "KEDUNGREJO",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312061008",
+    "name": "BEJI",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062001",
+    "name": "WONOHARJO",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062002",
+    "name": "BULUREJO",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062003",
+    "name": "KULUREJO",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062005",
+    "name": "SEMIN",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062006",
+    "name": "BUMIHARJO",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062007",
+    "name": "GEBANG",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062009",
+    "name": "PONDOKSARI",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062010",
+    "name": "NGADIROYO",
+    "districtId": "331206"
+  },
+  {
+    "id": "3312062011",
+    "name": "NGADIPIRO",
+    "districtId": "331206"
+  }
+]

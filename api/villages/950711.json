@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9507112001",
+    "name": "DUGUME",
+    "districtId": "950711"
+  },
+  {
+    "id": "9507112002",
+    "name": "WULUNDIA",
+    "districtId": "950711"
+  },
+  {
+    "id": "9507112003",
+    "name": "DAPOGI",
+    "districtId": "950711"
+  },
+  {
+    "id": "9507112004",
+    "name": "KULUMBURU",
+    "districtId": "950711"
+  },
+  {
+    "id": "9507112005",
+    "name": "MOLOBOK",
+    "districtId": "950711"
+  },
+  {
+    "id": "9507112006",
+    "name": "TUGUNAKWI",
+    "districtId": "950711"
+  },
+  {
+    "id": "9507112007",
+    "name": "YANURU",
+    "districtId": "950711"
+  }
+]

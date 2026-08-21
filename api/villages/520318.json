@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5203182001",
+    "name": "GELANGGANG",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182002",
+    "name": "SURABAYA",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182003",
+    "name": "LEPAK",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182004",
+    "name": "GERENENG",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182005",
+    "name": "MONTONG TANGI",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182006",
+    "name": "MENCEH",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182007",
+    "name": "LEPAK TIMUR",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182008",
+    "name": "SURABAYA UTARA",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182009",
+    "name": "GERENENG TIMUR",
+    "districtId": "520318"
+  },
+  {
+    "id": "5203182010",
+    "name": "LENTING",
+    "districtId": "520318"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3304022001",
+    "name": "SIRKANDI",
+    "districtId": "330402"
+  },
+  {
+    "id": "3304022002",
+    "name": "PAGAK",
+    "districtId": "330402"
+  },
+  {
+    "id": "3304022003",
+    "name": "KECITRAN",
+    "districtId": "330402"
+  },
+  {
+    "id": "3304022004",
+    "name": "PURWAREJA",
+    "districtId": "330402"
+  },
+  {
+    "id": "3304022005",
+    "name": "KLAMPOK",
+    "districtId": "330402"
+  },
+  {
+    "id": "3304022006",
+    "name": "KALILANDAK",
+    "districtId": "330402"
+  },
+  {
+    "id": "3304022007",
+    "name": "KALIMANDI",
+    "districtId": "330402"
+  },
+  {
+    "id": "3304022008",
+    "name": "KALIWINASUH",
+    "districtId": "330402"
+  }
+]

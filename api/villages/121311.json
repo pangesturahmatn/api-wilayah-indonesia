@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1213111003",
+    "name": "HUTA GODANG",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112001",
+    "name": "ALAHAN KAE",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112002",
+    "name": "HABINCARAN",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112004",
+    "name": "HUTA PADANG UP",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112005",
+    "name": "HUTAIMBARU UP",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112006",
+    "name": "MUARA SALADI",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112007",
+    "name": "PATAHAJANG",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112008",
+    "name": "SIMPANG BANYAK JAE",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112009",
+    "name": "SIMPANG BANYAK JULU",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112010",
+    "name": "SIMPANG DUHU DOLOK",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112011",
+    "name": "SIMPANG DUHU LOMBANG",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112012",
+    "name": "SIMPANG PINING",
+    "districtId": "121311"
+  },
+  {
+    "id": "1213112013",
+    "name": "TOLANG",
+    "districtId": "121311"
+  }
+]

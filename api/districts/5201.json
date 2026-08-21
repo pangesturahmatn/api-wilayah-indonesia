@@ -1,0 +1,52 @@
+[
+  {
+    "id": "520101",
+    "name": "GERUNG",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520102",
+    "name": "KEDIRI",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520103",
+    "name": "NARMADA",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520107",
+    "name": "SEKOTONG",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520108",
+    "name": "LABUAPI",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520109",
+    "name": "GUNUNGSARI",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520112",
+    "name": "LINGSAR",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520113",
+    "name": "LEMBAR",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520114",
+    "name": "BATU LAYAR",
+    "regencyId": "5201"
+  },
+  {
+    "id": "520115",
+    "name": "KURIPAN",
+    "regencyId": "5201"
+  }
+]

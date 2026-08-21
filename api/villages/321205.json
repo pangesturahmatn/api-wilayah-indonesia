@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3212052001",
+    "name": "TUNGGULPAYUNG",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052002",
+    "name": "TUGU",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052003",
+    "name": "NUNUK",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052004",
+    "name": "TEMPEL",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052005",
+    "name": "PANGAUBAN",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052006",
+    "name": "TELAGASARI",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052007",
+    "name": "LANGGENGSARI",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052008",
+    "name": "TAMANSARI",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052009",
+    "name": "LELEA",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052010",
+    "name": "CEMPEH",
+    "districtId": "321205"
+  },
+  {
+    "id": "3212052011",
+    "name": "TEMPEL KULON",
+    "districtId": "321205"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1407171001",
+    "name": "BAGAN SINEMBAH KOTA",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172002",
+    "name": "BAGAN SINEMBAH",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172003",
+    "name": "HARAPAN MAKMUR SELATAN",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172004",
+    "name": "HARAPAN MAKMUR",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172005",
+    "name": "MAKMUR JAYA",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172006",
+    "name": "SALAK",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172007",
+    "name": "PANCA MUKTI",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172008",
+    "name": "BAGANSINEMBAH TIMUR",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172009",
+    "name": "BAGANSINEMBAH UTARA",
+    "districtId": "140717"
+  },
+  {
+    "id": "1407172010",
+    "name": "BAGANSINEMBAH BARAT",
+    "districtId": "140717"
+  }
+]

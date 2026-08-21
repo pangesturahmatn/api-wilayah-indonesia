@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1705132001",
+    "name": "PAGAR",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132002",
+    "name": "MUARA SIMPUR",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132003",
+    "name": "PAGAR AGUNG",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132004",
+    "name": "PAGAR BANYU",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132005",
+    "name": "SIMPUR IJANG",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132006",
+    "name": "AIR KERUH",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132007",
+    "name": "HARGO BINANGUN",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132008",
+    "name": "MEKAR JAYA",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132009",
+    "name": "GIRI NANTO",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132010",
+    "name": "BANYU KENCANA",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132011",
+    "name": "MUARA NIBUNG",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132012",
+    "name": "TANJUNG AGUNG",
+    "districtId": "170513"
+  },
+  {
+    "id": "1705132013",
+    "name": "GIRI MULYA",
+    "districtId": "170513"
+  }
+]

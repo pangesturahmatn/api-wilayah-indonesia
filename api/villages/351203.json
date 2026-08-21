@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3512032001",
+    "name": "CEMARA",
+    "districtId": "351203"
+  },
+  {
+    "id": "3512032002",
+    "name": "MOJODUNGKOL",
+    "districtId": "351203"
+  },
+  {
+    "id": "3512032003",
+    "name": "GUNUNG MALANG",
+    "districtId": "351203"
+  },
+  {
+    "id": "3512032004",
+    "name": "GUNUNG PUTRI",
+    "districtId": "351203"
+  },
+  {
+    "id": "3512032005",
+    "name": "SUBOH",
+    "districtId": "351203"
+  },
+  {
+    "id": "3512032006",
+    "name": "DAWUAN",
+    "districtId": "351203"
+  },
+  {
+    "id": "3512032007",
+    "name": "BUDUAN",
+    "districtId": "351203"
+  },
+  {
+    "id": "3512032008",
+    "name": "KETAH",
+    "districtId": "351203"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7102252001",
+    "name": "PINAESAAN",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252002",
+    "name": "TOMPASO DUA",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252003",
+    "name": "TOMPASO II UTARA",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252004",
+    "name": "PINABETENGAN UTARA",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252005",
+    "name": "PINABETENGAN",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252006",
+    "name": "PINABETENGAN SELATAN",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252007",
+    "name": "TONSEWER",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252008",
+    "name": "TONSEWER SELATAN",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252009",
+    "name": "TOUURE",
+    "districtId": "710225"
+  },
+  {
+    "id": "7102252010",
+    "name": "TOUURE DUA",
+    "districtId": "710225"
+  }
+]

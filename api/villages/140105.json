@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1401052001",
+    "name": "KUOK",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052005",
+    "name": "MERANGIN",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052006",
+    "name": "EMPAT BALAI",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052007",
+    "name": "PULAU JAMBU",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052008",
+    "name": "SILAM",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052010",
+    "name": "BUKIT MELINTANG",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052011",
+    "name": "PULAU TERAP",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052012",
+    "name": "LERENG",
+    "districtId": "140105"
+  },
+  {
+    "id": "1401052013",
+    "name": "BATU LANGKA KECIL",
+    "districtId": "140105"
+  }
+]

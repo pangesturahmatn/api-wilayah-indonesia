@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7102032001",
+    "name": "TELAP",
+    "districtId": "710203"
+  },
+  {
+    "id": "7102032002",
+    "name": "WATUMEA",
+    "districtId": "710203"
+  },
+  {
+    "id": "7102032003",
+    "name": "ERIS",
+    "districtId": "710203"
+  },
+  {
+    "id": "7102032004",
+    "name": "MAUMBI",
+    "districtId": "710203"
+  },
+  {
+    "id": "7102032005",
+    "name": "TANDENGAN",
+    "districtId": "710203"
+  },
+  {
+    "id": "7102032006",
+    "name": "RANOMERUT",
+    "districtId": "710203"
+  },
+  {
+    "id": "7102032007",
+    "name": "TOULIANG OKI",
+    "districtId": "710203"
+  },
+  {
+    "id": "7102032008",
+    "name": "TANDENGAN SATU",
+    "districtId": "710203"
+  }
+]

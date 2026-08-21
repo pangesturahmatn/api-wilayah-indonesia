@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5303192001",
+    "name": "FAFINESU A",
+    "districtId": "530319"
+  },
+  {
+    "id": "5303192002",
+    "name": "FAFINESU B",
+    "districtId": "530319"
+  },
+  {
+    "id": "5303192003",
+    "name": "FAFINESU C",
+    "districtId": "530319"
+  },
+  {
+    "id": "5303192004",
+    "name": "OENAIN",
+    "districtId": "530319"
+  },
+  {
+    "id": "5303192005",
+    "name": "BAUNUAN",
+    "districtId": "530319"
+  },
+  {
+    "id": "5303192006",
+    "name": "FAFINESU",
+    "districtId": "530319"
+  }
+]

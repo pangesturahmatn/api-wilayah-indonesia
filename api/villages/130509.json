@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1305092001",
+    "name": "III KOTO AUR MALINTANG",
+    "districtId": "130509"
+  },
+  {
+    "id": "1305092002",
+    "name": "III KOTO AUR MALINTANG UTARA",
+    "districtId": "130509"
+  },
+  {
+    "id": "1305092003",
+    "name": "III KOTO AUR MALINTANG TIMUR",
+    "districtId": "130509"
+  },
+  {
+    "id": "1305092004",
+    "name": "III KOTO AUR MALINTANG SELATAN",
+    "districtId": "130509"
+  },
+  {
+    "id": "1305092005",
+    "name": "BALAI BAIAK MALAI III KOTO",
+    "districtId": "130509"
+  }
+]

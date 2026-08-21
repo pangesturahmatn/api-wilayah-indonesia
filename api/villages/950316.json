@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9503162001",
+    "name": "SOBA",
+    "districtId": "950316"
+  },
+  {
+    "id": "9503162002",
+    "name": "HEPINIS",
+    "districtId": "950316"
+  },
+  {
+    "id": "9503162003",
+    "name": "AGULUNTIPMU",
+    "districtId": "950316"
+  },
+  {
+    "id": "9503162004",
+    "name": "NILEN",
+    "districtId": "950316"
+  },
+  {
+    "id": "9503162005",
+    "name": "SURUKMU",
+    "districtId": "950316"
+  },
+  {
+    "id": "9503162006",
+    "name": "TANDA",
+    "districtId": "950316"
+  }
+]

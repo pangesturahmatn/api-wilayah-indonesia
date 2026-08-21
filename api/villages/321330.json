@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3213302001",
+    "name": "KEBONDANAS",
+    "districtId": "321330"
+  },
+  {
+    "id": "3213302002",
+    "name": "PUSAKAJAYA",
+    "districtId": "321330"
+  },
+  {
+    "id": "3213302003",
+    "name": "KARANGANYAR",
+    "districtId": "321330"
+  },
+  {
+    "id": "3213302004",
+    "name": "BOJONGTENGAH",
+    "districtId": "321330"
+  },
+  {
+    "id": "3213302005",
+    "name": "BOJONGJAYA",
+    "districtId": "321330"
+  },
+  {
+    "id": "3213302006",
+    "name": "CIGUGUR",
+    "districtId": "321330"
+  },
+  {
+    "id": "3213302007",
+    "name": "CIGUGUR KALER",
+    "districtId": "321330"
+  },
+  {
+    "id": "3213302008",
+    "name": "RANGDU",
+    "districtId": "321330"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "2101",
+    "name": "KABUPATEN BINTAN",
+    "provinceId": "21"
+  },
+  {
+    "id": "2102",
+    "name": "KABUPATEN KARIMUN",
+    "provinceId": "21"
+  },
+  {
+    "id": "2103",
+    "name": "KABUPATEN NATUNA",
+    "provinceId": "21"
+  },
+  {
+    "id": "2104",
+    "name": "KABUPATEN LINGGA",
+    "provinceId": "21"
+  },
+  {
+    "id": "2105",
+    "name": "KABUPATEN KEPULAUAN ANAMBAS",
+    "provinceId": "21"
+  },
+  {
+    "id": "2171",
+    "name": "KOTA BATAM",
+    "provinceId": "21"
+  },
+  {
+    "id": "2172",
+    "name": "KOTA TANJUNG PINANG",
+    "provinceId": "21"
+  }
+]

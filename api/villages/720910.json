@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7209101001",
+    "name": "UENTANAGA BAWAH",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209101002",
+    "name": "UENTANAGA ATAS",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209101003",
+    "name": "DONDO",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209101007",
+    "name": "UAMALINGKU",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209101008",
+    "name": "DONDO BARAT",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209101009",
+    "name": "MUARA TOBA",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209102004",
+    "name": "SUMOLI",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209102005",
+    "name": "SABULIRA TOBA",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209102006",
+    "name": "LABUAN",
+    "districtId": "720910"
+  },
+  {
+    "id": "7209102010",
+    "name": "PATINGKO",
+    "districtId": "720910"
+  }
+]

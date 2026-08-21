@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1110042001",
+    "name": "PASAR",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042002",
+    "name": "UJUNG",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042003",
+    "name": "PULO SAROK",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042004",
+    "name": "KILANGAN",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042005",
+    "name": "KUTA SIMBOLING",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042007",
+    "name": "TELUK AMBUN",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042008",
+    "name": "RANTAU GEDANG",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042009",
+    "name": "TELUK RUMBIA",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042010",
+    "name": "PEA BUMBUNG",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042011",
+    "name": "PEMUKA",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042012",
+    "name": "TAKAL PASIR",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042014",
+    "name": "SELOK ACEH",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042016",
+    "name": "SUKA MAKMUR",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042017",
+    "name": "UJUNG BAWANG",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042019",
+    "name": "SITI AMBIA",
+    "districtId": "111004"
+  },
+  {
+    "id": "1110042020",
+    "name": "SUKA DAMAI",
+    "districtId": "111004"
+  }
+]

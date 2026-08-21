@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1609172001",
+    "name": "TEKANA",
+    "districtId": "160917"
+  },
+  {
+    "id": "1609172002",
+    "name": "TANJUNG BERINGIN",
+    "districtId": "160917"
+  },
+  {
+    "id": "1609172003",
+    "name": "BANDAR",
+    "districtId": "160917"
+  },
+  {
+    "id": "1609172004",
+    "name": "JAGARAGA",
+    "districtId": "160917"
+  },
+  {
+    "id": "1609172005",
+    "name": "DAMARPURA",
+    "districtId": "160917"
+  },
+  {
+    "id": "1609172006",
+    "name": "TUNAS JAYA",
+    "districtId": "160917"
+  },
+  {
+    "id": "1609172007",
+    "name": "SINAR DANAU",
+    "districtId": "160917"
+  },
+  {
+    "id": "1609172008",
+    "name": "GEMIUNG",
+    "districtId": "160917"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3671131001",
+    "name": "LARANGAN UTARA",
+    "districtId": "367113"
+  },
+  {
+    "id": "3671131002",
+    "name": "LARANGAN SELATAN",
+    "districtId": "367113"
+  },
+  {
+    "id": "3671131003",
+    "name": "CIPADU",
+    "districtId": "367113"
+  },
+  {
+    "id": "3671131004",
+    "name": "KREO",
+    "districtId": "367113"
+  },
+  {
+    "id": "3671131005",
+    "name": "LARANGAN INDAH",
+    "districtId": "367113"
+  },
+  {
+    "id": "3671131006",
+    "name": "GAGA",
+    "districtId": "367113"
+  },
+  {
+    "id": "3671131007",
+    "name": "CIPADU JAYA",
+    "districtId": "367113"
+  },
+  {
+    "id": "3671131008",
+    "name": "KREO SELATAN",
+    "districtId": "367113"
+  }
+]

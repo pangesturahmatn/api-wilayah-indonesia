@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1804051016",
+    "name": "TUGU SARI",
+    "districtId": "180405"
+  },
+  {
+    "id": "1804052001",
+    "name": "SIMPANGSARI",
+    "districtId": "180405"
+  },
+  {
+    "id": "1804052010",
+    "name": "SUKAJAYA",
+    "districtId": "180405"
+  },
+  {
+    "id": "1804052011",
+    "name": "SINDANG PAGAR",
+    "districtId": "180405"
+  },
+  {
+    "id": "1804052012",
+    "name": "SUKAPURA",
+    "districtId": "180405"
+  },
+  {
+    "id": "1804052013",
+    "name": "WAY PETAI",
+    "districtId": "180405"
+  }
+]

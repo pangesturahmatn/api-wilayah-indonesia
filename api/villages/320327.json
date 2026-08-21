@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3203272001",
+    "name": "BANGBAYANG",
+    "districtId": "320327"
+  },
+  {
+    "id": "3203272002",
+    "name": "SONGGOM",
+    "districtId": "320327"
+  },
+  {
+    "id": "3203272003",
+    "name": "SUKARATU",
+    "districtId": "320327"
+  },
+  {
+    "id": "3203272004",
+    "name": "CIKANCANA",
+    "districtId": "320327"
+  },
+  {
+    "id": "3203272005",
+    "name": "KEBONPEUTEUY",
+    "districtId": "320327"
+  },
+  {
+    "id": "3203272006",
+    "name": "GEKBRONG",
+    "districtId": "320327"
+  },
+  {
+    "id": "3203272007",
+    "name": "CIKAHURIPAN",
+    "districtId": "320327"
+  },
+  {
+    "id": "3203272008",
+    "name": "CINTAASIH",
+    "districtId": "320327"
+  }
+]

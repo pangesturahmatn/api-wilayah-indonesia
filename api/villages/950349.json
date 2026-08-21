@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9503492001",
+    "name": "YOGOSEM",
+    "districtId": "950349"
+  },
+  {
+    "id": "9503492002",
+    "name": "KIROMA",
+    "districtId": "950349"
+  },
+  {
+    "id": "9503492003",
+    "name": "SOGASIO",
+    "districtId": "950349"
+  },
+  {
+    "id": "9503492004",
+    "name": "SAIKAMA",
+    "districtId": "950349"
+  },
+  {
+    "id": "9503492005",
+    "name": "HOKOLEKMA",
+    "districtId": "950349"
+  },
+  {
+    "id": "9503492006",
+    "name": "ESAHAPUK",
+    "districtId": "950349"
+  },
+  {
+    "id": "9503492007",
+    "name": "MESAHAPUT",
+    "districtId": "950349"
+  }
+]

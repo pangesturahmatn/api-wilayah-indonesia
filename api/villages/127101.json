@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1271011001",
+    "name": "PASAR BARU",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011002",
+    "name": "PUSAT PASAR",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011003",
+    "name": "SEI RENGAS I",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011004",
+    "name": "MESJID",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011005",
+    "name": "PANDAU HULU I",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011006",
+    "name": "KOTAMATSUM III",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011007",
+    "name": "PASAR MERAH BARAT",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011008",
+    "name": "TELADAN TIMUR",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011009",
+    "name": "TELADAN BARAT",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011010",
+    "name": "SUDIREJO 1",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011011",
+    "name": "SUDIREJO II",
+    "districtId": "127101"
+  },
+  {
+    "id": "1271011012",
+    "name": "SITIREJO I",
+    "districtId": "127101"
+  }
+]

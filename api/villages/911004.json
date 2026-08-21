@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9110042001",
+    "name": "ANSUDU",
+    "districtId": "911004"
+  },
+  {
+    "id": "9110042002",
+    "name": "BETAF",
+    "districtId": "911004"
+  },
+  {
+    "id": "9110042003",
+    "name": "YAMBEN",
+    "districtId": "911004"
+  },
+  {
+    "id": "9110042010",
+    "name": "SUNUM",
+    "districtId": "911004"
+  },
+  {
+    "id": "9110042011",
+    "name": "KOMRA",
+    "districtId": "911004"
+  },
+  {
+    "id": "9110042013",
+    "name": "BETAF DUA",
+    "districtId": "911004"
+  },
+  {
+    "id": "9110042014",
+    "name": "ANSUDU DUA",
+    "districtId": "911004"
+  }
+]

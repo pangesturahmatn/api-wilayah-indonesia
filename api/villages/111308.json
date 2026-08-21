@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1113082001",
+    "name": "PANGUR",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082002",
+    "name": "BADAK",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082003",
+    "name": "KENDAWI",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082004",
+    "name": "SANGIR",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082005",
+    "name": "PANGLIMA LINTING",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082006",
+    "name": "BLANGTEMUNG",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082007",
+    "name": "REREBE",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082008",
+    "name": "UNING GELUNG",
+    "districtId": "111308"
+  },
+  {
+    "id": "1113082009",
+    "name": "UNING SEPAKAT",
+    "districtId": "111308"
+  }
+]

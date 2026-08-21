@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1812032001",
+    "name": "KARTA",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032002",
+    "name": "KARTA SARI",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032003",
+    "name": "KARTA RAHARJA",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032004",
+    "name": "GUNUNG KATUN TANJUNGAN",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032005",
+    "name": "GUNUNG KATUN MALAI",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032006",
+    "name": "GEDUNG RATU",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032007",
+    "name": "KAGUNGAN RATU",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032008",
+    "name": "MARGA KENCANA",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032009",
+    "name": "WAY SIDO",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032010",
+    "name": "KAGUNGAN RATU AGUNG",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032011",
+    "name": "GADING KENCANA",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032012",
+    "name": "KARTA RAYA",
+    "districtId": "181203"
+  },
+  {
+    "id": "1812032013",
+    "name": "KARTA TANJUNG SELAMAT",
+    "districtId": "181203"
+  }
+]

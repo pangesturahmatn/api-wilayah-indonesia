@@ -1,0 +1,72 @@
+[
+  {
+    "id": "7212042001",
+    "name": "BETELEME",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042002",
+    "name": "ULUANSO",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042003",
+    "name": "MORA",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042004",
+    "name": "WARAA",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042005",
+    "name": "TINGKEAO",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042006",
+    "name": "WAWOPADA",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042007",
+    "name": "KOROWALELO",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042008",
+    "name": "TINOMPO",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042009",
+    "name": "KUMPI",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042010",
+    "name": "KOROMPEELI",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042011",
+    "name": "LEMBOROMA",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042012",
+    "name": "KOROWOU",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042013",
+    "name": "LEMBOBARU",
+    "districtId": "721204"
+  },
+  {
+    "id": "7212042014",
+    "name": "KOROBONDE",
+    "districtId": "721204"
+  }
+]

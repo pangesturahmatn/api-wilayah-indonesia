@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3508012001",
+    "name": "TEGALREJO",
+    "districtId": "350801"
+  },
+  {
+    "id": "3508012002",
+    "name": "BULUREJO",
+    "districtId": "350801"
+  },
+  {
+    "id": "3508012003",
+    "name": "PUROREJO",
+    "districtId": "350801"
+  },
+  {
+    "id": "3508012004",
+    "name": "TEMPUREJO",
+    "districtId": "350801"
+  },
+  {
+    "id": "3508012005",
+    "name": "TEMPURSARI",
+    "districtId": "350801"
+  },
+  {
+    "id": "3508012006",
+    "name": "PUNDUNGSARI",
+    "districtId": "350801"
+  },
+  {
+    "id": "3508012007",
+    "name": "KALIULING",
+    "districtId": "350801"
+  }
+]

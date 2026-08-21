@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1305022001",
+    "name": "KATAPIANG",
+    "districtId": "130502"
+  },
+  {
+    "id": "1305022002",
+    "name": "KASANG",
+    "districtId": "130502"
+  },
+  {
+    "id": "1305022003",
+    "name": "SUNGAI BULUAH",
+    "districtId": "130502"
+  },
+  {
+    "id": "1305022004",
+    "name": "BUAYAN LUBUK ALUNG",
+    "districtId": "130502"
+  },
+  {
+    "id": "1305022005",
+    "name": "SUNGAI BULUAH TIMUR",
+    "districtId": "130502"
+  },
+  {
+    "id": "1305022006",
+    "name": "SUNGAI BULUAH BARAT",
+    "districtId": "130502"
+  },
+  {
+    "id": "1305022007",
+    "name": "SUNGAI BULUAH UTARA",
+    "districtId": "130502"
+  },
+  {
+    "id": "1305022008",
+    "name": "SUNGAI BULUAH SELATAN",
+    "districtId": "130502"
+  }
+]

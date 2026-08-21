@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1171012001",
+    "name": "KAMPUNG BARU",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012002",
+    "name": "NEUSU JAYA",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012003",
+    "name": "SUKARAMAI",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012004",
+    "name": "SEUTUI",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012005",
+    "name": "PEUNITI",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012006",
+    "name": "NEUSU ACEH",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012007",
+    "name": "ATEUK PAHLAWAN",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012008",
+    "name": "ATEUK JAWO",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012009",
+    "name": "ATEUK DEAH TANOH",
+    "districtId": "117101"
+  },
+  {
+    "id": "1171012010",
+    "name": "ATEUK MUNJENG",
+    "districtId": "117101"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8108011001",
+    "name": "TIAKUR",
+    "districtId": "810801"
+  },
+  {
+    "id": "8108012001",
+    "name": "KLIS",
+    "districtId": "810801"
+  },
+  {
+    "id": "8108012002",
+    "name": "PATTI",
+    "districtId": "810801"
+  },
+  {
+    "id": "8108012003",
+    "name": "WAKARLELI",
+    "districtId": "810801"
+  },
+  {
+    "id": "8108012004",
+    "name": "KAIWATU",
+    "districtId": "810801"
+  },
+  {
+    "id": "8108012005",
+    "name": "WERWARU",
+    "districtId": "810801"
+  },
+  {
+    "id": "8108012006",
+    "name": "TOUNWAWAN",
+    "districtId": "810801"
+  },
+  {
+    "id": "8108012007",
+    "name": "MOAIN",
+    "districtId": "810801"
+  }
+]

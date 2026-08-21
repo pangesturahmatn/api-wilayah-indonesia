@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1215032001",
+    "name": "SALAK I",
+    "districtId": "121503"
+  },
+  {
+    "id": "1215032002",
+    "name": "SALAK II",
+    "districtId": "121503"
+  },
+  {
+    "id": "1215032003",
+    "name": "BOANGMANALU",
+    "districtId": "121503"
+  },
+  {
+    "id": "1215032009",
+    "name": "SIBONGKARAS",
+    "districtId": "121503"
+  },
+  {
+    "id": "1215032013",
+    "name": "KUTA TINGGI",
+    "districtId": "121503"
+  },
+  {
+    "id": "1215032014",
+    "name": "PENANGGALAN BINANGA BOANG",
+    "districtId": "121503"
+  }
+]

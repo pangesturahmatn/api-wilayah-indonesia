@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1803072004",
+    "name": "TRIMODADI",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072005",
+    "name": "CABANG EMPAT",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072006",
+    "name": "SINAR OGAN",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072007",
+    "name": "KALIBALANGAN",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072009",
+    "name": "GILIH SUKANEGERI",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072010",
+    "name": "CANDIMAS",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072011",
+    "name": "KEMBANG TANJUNG",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072012",
+    "name": "ABUNG JAYO",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072013",
+    "name": "KEMBANG GADING",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072014",
+    "name": "RATU ABUNG",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072015",
+    "name": "BANDAR KAGUNGAN RAYA",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072016",
+    "name": "BUMI RAYA",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072017",
+    "name": "KEMALO ABUNG",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072018",
+    "name": "CABANG ABUNG RAYA",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072019",
+    "name": "KALIBENING RAYA",
+    "districtId": "180307"
+  },
+  {
+    "id": "1803072020",
+    "name": "WAY LUNIK",
+    "districtId": "180307"
+  }
+]

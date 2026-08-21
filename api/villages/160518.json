@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1605182001",
+    "name": "LUBUK BESAR",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182002",
+    "name": "BATU BANDUNG",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182003",
+    "name": "RANTAU BINGIN",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182004",
+    "name": "RANTAU SERIK",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182005",
+    "name": "MUARA KATI LAMA",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182006",
+    "name": "MUARA KATI BARU I",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182007",
+    "name": "MUARA KATI BARU II",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182008",
+    "name": "KEBUR",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182009",
+    "name": "SIMPANG GEGAS TEMUAN",
+    "districtId": "160518"
+  },
+  {
+    "id": "1605182010",
+    "name": "KEBUR JAYA",
+    "districtId": "160518"
+  }
+]

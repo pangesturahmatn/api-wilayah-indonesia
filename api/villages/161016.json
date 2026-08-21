@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1610161012",
+    "name": "PAYARAMAN BARAT",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610161013",
+    "name": "PAYARAMAN TIMUR",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162001",
+    "name": "TEBEDAK I",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162002",
+    "name": "LUBUK BANDUNG",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162003",
+    "name": "TALANG SELEMAN",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162004",
+    "name": "TEBEDAK II",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162005",
+    "name": "TANJUNG LALANG",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162006",
+    "name": "SERI KEMBANG I",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162007",
+    "name": "RENGAS I",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162008",
+    "name": "PAYA BESAR",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162009",
+    "name": "RENGAS II",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162010",
+    "name": "SERI KEMBANG II",
+    "districtId": "161016"
+  },
+  {
+    "id": "1610162011",
+    "name": "SERI KEMBANG III",
+    "districtId": "161016"
+  }
+]

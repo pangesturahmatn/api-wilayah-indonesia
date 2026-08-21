@@ -1,0 +1,27 @@
+[
+  {
+    "id": "9302062001",
+    "name": "BOMAKIA I",
+    "districtId": "930206"
+  },
+  {
+    "id": "9302062002",
+    "name": "BOMAKIA II",
+    "districtId": "930206"
+  },
+  {
+    "id": "9302062003",
+    "name": "SOMI",
+    "districtId": "930206"
+  },
+  {
+    "id": "9302062004",
+    "name": "AIFA",
+    "districtId": "930206"
+  },
+  {
+    "id": "9302062005",
+    "name": "UNI",
+    "districtId": "930206"
+  }
+]

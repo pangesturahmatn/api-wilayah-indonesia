@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3215011001",
+    "name": "KARAWANG KULON",
+    "districtId": "321501"
+  },
+  {
+    "id": "3215011003",
+    "name": "ADIARSA BARAT",
+    "districtId": "321501"
+  },
+  {
+    "id": "3215011005",
+    "name": "TANJUNGPURA",
+    "districtId": "321501"
+  },
+  {
+    "id": "3215011006",
+    "name": "TANJUNGMEKAR",
+    "districtId": "321501"
+  },
+  {
+    "id": "3215011007",
+    "name": "TUNGGAKJATI",
+    "districtId": "321501"
+  },
+  {
+    "id": "3215011010",
+    "name": "KARANGPAWITAN",
+    "districtId": "321501"
+  },
+  {
+    "id": "3215011011",
+    "name": "NAGASARI",
+    "districtId": "321501"
+  },
+  {
+    "id": "3215011012",
+    "name": "MEKARJATI",
+    "districtId": "321501"
+  }
+]

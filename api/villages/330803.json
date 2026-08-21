@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3308032001",
+    "name": "BLIGO",
+    "districtId": "330803"
+  },
+  {
+    "id": "3308032002",
+    "name": "PAKUNDEN",
+    "districtId": "330803"
+  },
+  {
+    "id": "3308032003",
+    "name": "SOMOKATON",
+    "districtId": "330803"
+  },
+  {
+    "id": "3308032004",
+    "name": "NGLUWAR",
+    "districtId": "330803"
+  },
+  {
+    "id": "3308032005",
+    "name": "KARANGTALUN",
+    "districtId": "330803"
+  },
+  {
+    "id": "3308032006",
+    "name": "JAMUSKAUMAN",
+    "districtId": "330803"
+  },
+  {
+    "id": "3308032007",
+    "name": "PLOSOGEDE",
+    "districtId": "330803"
+  },
+  {
+    "id": "3308032008",
+    "name": "BLONGKENG",
+    "districtId": "330803"
+  }
+]

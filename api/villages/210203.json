@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2102031001",
+    "name": "TANJUNG BALAI",
+    "districtId": "210203"
+  },
+  {
+    "id": "2102031002",
+    "name": "TELUK AIR",
+    "districtId": "210203"
+  },
+  {
+    "id": "2102031003",
+    "name": "SUNGAI LAKAM TIMUR",
+    "districtId": "210203"
+  },
+  {
+    "id": "2102031006",
+    "name": "LUBUK SEMUT",
+    "districtId": "210203"
+  },
+  {
+    "id": "2102031007",
+    "name": "TANJUNG BALAI KOTA",
+    "districtId": "210203"
+  },
+  {
+    "id": "2102031008",
+    "name": "SUNGAI LAKAM BARAT",
+    "districtId": "210203"
+  }
+]

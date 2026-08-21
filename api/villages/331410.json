@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3314101001",
+    "name": "SINE",
+    "districtId": "331410"
+  },
+  {
+    "id": "3314101002",
+    "name": "SRAGEN KULON",
+    "districtId": "331410"
+  },
+  {
+    "id": "3314101003",
+    "name": "SRAGEN TENGAH",
+    "districtId": "331410"
+  },
+  {
+    "id": "3314101004",
+    "name": "SRAGEN WETAN",
+    "districtId": "331410"
+  },
+  {
+    "id": "3314101005",
+    "name": "NGLOROG",
+    "districtId": "331410"
+  },
+  {
+    "id": "3314101006",
+    "name": "KARANG TENGAH",
+    "districtId": "331410"
+  },
+  {
+    "id": "3314102007",
+    "name": "TANGKIL",
+    "districtId": "331410"
+  },
+  {
+    "id": "3314102008",
+    "name": "KEDUNGUPIT",
+    "districtId": "331410"
+  }
+]

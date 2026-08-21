@@ -1,0 +1,77 @@
+[
+  {
+    "id": "7101",
+    "name": "KABUPATEN BOLAANG MONGONDOW",
+    "provinceId": "71"
+  },
+  {
+    "id": "7102",
+    "name": "KABUPATEN MINAHASA",
+    "provinceId": "71"
+  },
+  {
+    "id": "7103",
+    "name": "KABUPATEN KEPULAUAN SANGIHE",
+    "provinceId": "71"
+  },
+  {
+    "id": "7104",
+    "name": "KABUPATEN KEPULAUAN TALAUD",
+    "provinceId": "71"
+  },
+  {
+    "id": "7105",
+    "name": "KABUPATEN MINAHASA SELATAN",
+    "provinceId": "71"
+  },
+  {
+    "id": "7106",
+    "name": "KABUPATEN MINAHASA UTARA",
+    "provinceId": "71"
+  },
+  {
+    "id": "7107",
+    "name": "KABUPATEN MINAHASA TENGGARA",
+    "provinceId": "71"
+  },
+  {
+    "id": "7108",
+    "name": "KABUPATEN BOLAANG MONGONDOW UTARA",
+    "provinceId": "71"
+  },
+  {
+    "id": "7109",
+    "name": "KABUPATEN KEP. SIAU TAGULANDANG BIARO",
+    "provinceId": "71"
+  },
+  {
+    "id": "7110",
+    "name": "KABUPATEN BOLAANG MONGONDOW TIMUR",
+    "provinceId": "71"
+  },
+  {
+    "id": "7111",
+    "name": "KABUPATEN BOLAANG MONGONDOW SELATAN",
+    "provinceId": "71"
+  },
+  {
+    "id": "7171",
+    "name": "KOTA MANADO",
+    "provinceId": "71"
+  },
+  {
+    "id": "7172",
+    "name": "KOTA BITUNG",
+    "provinceId": "71"
+  },
+  {
+    "id": "7173",
+    "name": "KOTA TOMOHON",
+    "provinceId": "71"
+  },
+  {
+    "id": "7174",
+    "name": "KOTA KOTAMOBAGU",
+    "provinceId": "71"
+  }
+]

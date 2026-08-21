@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1213091008",
+    "name": "PASAR MAGA",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092001",
+    "name": "AEK MARIAN MG",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092002",
+    "name": "BANGUN PURBA",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092003",
+    "name": "MAGA LOMBANG",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092004",
+    "name": "MAGA DOLOK",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092005",
+    "name": "PURBA BARU",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092006",
+    "name": "PURBA LAMO",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092007",
+    "name": "PANGKAT",
+    "districtId": "121309"
+  },
+  {
+    "id": "1213092009",
+    "name": "SIANTONA",
+    "districtId": "121309"
+  }
+]

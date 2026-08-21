@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1810082001",
+    "name": "SINAR BARU",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082002",
+    "name": "SUKOHARJO I",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082003",
+    "name": "SUKOHARJO II",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082004",
+    "name": "SUKOHARJO III",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082005",
+    "name": "SUKOHARJO IV",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082006",
+    "name": "PANGGUNGREJO",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082007",
+    "name": "PANDAN SARI",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082008",
+    "name": "PANDAN SURAT",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082009",
+    "name": "KEPUTRAN",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082010",
+    "name": "SUKOYOSO",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082011",
+    "name": "SILIWANGI",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082012",
+    "name": "WARINGINSARI BARAT",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082013",
+    "name": "PANDAN SARI SELATAN",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082014",
+    "name": "SINAR BARU TIMUR",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082015",
+    "name": "PANGGUNG REJO UTARA",
+    "districtId": "181008"
+  },
+  {
+    "id": "1810082016",
+    "name": "SUKOHARJO III BARAT",
+    "districtId": "181008"
+  }
+]

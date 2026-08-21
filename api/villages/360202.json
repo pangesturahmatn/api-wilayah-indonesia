@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3602022002",
+    "name": "PANGGARANGAN",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022003",
+    "name": "JATAKE",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022004",
+    "name": "SOGONG",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022005",
+    "name": "CIMANDIRI",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022009",
+    "name": "GUNUNGGEDE",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022010",
+    "name": "SITUREGEN",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022011",
+    "name": "MEKARJAYA",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022014",
+    "name": "SINDANGRATU",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022017",
+    "name": "HEGARMANAH",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022018",
+    "name": "SUKAJADI",
+    "districtId": "360202"
+  },
+  {
+    "id": "3602022019",
+    "name": "CIBARENGKOK",
+    "districtId": "360202"
+  }
+]

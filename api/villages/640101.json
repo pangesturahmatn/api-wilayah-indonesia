@@ -1,0 +1,47 @@
+[
+  {
+    "id": "6401012009",
+    "name": "SAMURANGAU",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012010",
+    "name": "BUSUI",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012011",
+    "name": "BATU KAJANG",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012012",
+    "name": "LEGAI",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012013",
+    "name": "SUNGAI TERIK",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012014",
+    "name": "KASUNGAI",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012015",
+    "name": "RANTAU BUTA",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012016",
+    "name": "RANTAU LAYUNG",
+    "districtId": "640101"
+  },
+  {
+    "id": "6401012017",
+    "name": "SONGKA",
+    "districtId": "640101"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1209082002",
+    "name": "MERANTI",
+    "districtId": "120908"
+  },
+  {
+    "id": "1209082004",
+    "name": "PERKEBUNAN SEI BALAI",
+    "districtId": "120908"
+  },
+  {
+    "id": "1209082011",
+    "name": "SEI BELURU",
+    "districtId": "120908"
+  },
+  {
+    "id": "1209082012",
+    "name": "SERDANG",
+    "districtId": "120908"
+  },
+  {
+    "id": "1209082019",
+    "name": "GAJAH",
+    "districtId": "120908"
+  },
+  {
+    "id": "1209082021",
+    "name": "AIR PUTIH",
+    "districtId": "120908"
+  },
+  {
+    "id": "1209082022",
+    "name": "SUKAJADI",
+    "districtId": "120908"
+  }
+]

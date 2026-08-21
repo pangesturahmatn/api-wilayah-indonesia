@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5103051004",
+    "name": "BENOA",
+    "districtId": "510305"
+  },
+  {
+    "id": "5103051005",
+    "name": "TANJUNG BENOA",
+    "districtId": "510305"
+  },
+  {
+    "id": "5103051006",
+    "name": "JIMBARAN",
+    "districtId": "510305"
+  },
+  {
+    "id": "5103052001",
+    "name": "PECATU",
+    "districtId": "510305"
+  },
+  {
+    "id": "5103052002",
+    "name": "UNGASAN",
+    "districtId": "510305"
+  },
+  {
+    "id": "5103052003",
+    "name": "KUTUH",
+    "districtId": "510305"
+  }
+]

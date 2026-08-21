@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7107092001",
+    "name": "MOLOMPAR",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092002",
+    "name": "MOLOMPAR SATU",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092003",
+    "name": "MOLOMPAR ATAS",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092004",
+    "name": "MOLOMPAR DUA",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092005",
+    "name": "MOLOMPAR DUA UTARA",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092006",
+    "name": "MOLOMPAR DUA SELATAN",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092007",
+    "name": "MUNDUNG",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092008",
+    "name": "MUNDUNG SATU",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092009",
+    "name": "ESANDOM",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092010",
+    "name": "ESANDOM SATU",
+    "districtId": "710709"
+  },
+  {
+    "id": "7107092011",
+    "name": "ESANDOM DUA",
+    "districtId": "710709"
+  }
+]

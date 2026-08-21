@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3510072001",
+    "name": "PURWODADI",
+    "districtId": "351007"
+  },
+  {
+    "id": "3510072002",
+    "name": "JAJAG",
+    "districtId": "351007"
+  },
+  {
+    "id": "3510072007",
+    "name": "GAMBIRAN",
+    "districtId": "351007"
+  },
+  {
+    "id": "3510072008",
+    "name": "YOSOMULYO",
+    "districtId": "351007"
+  },
+  {
+    "id": "3510072009",
+    "name": "WRINGINREJO",
+    "districtId": "351007"
+  },
+  {
+    "id": "3510072010",
+    "name": "WRINGINAGUNG",
+    "districtId": "351007"
+  }
+]

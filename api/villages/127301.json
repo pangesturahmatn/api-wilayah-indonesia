@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1273011001",
+    "name": "HUTA BARANGAN",
+    "districtId": "127301"
+  },
+  {
+    "id": "1273011002",
+    "name": "ANGIN NAULI",
+    "districtId": "127301"
+  },
+  {
+    "id": "1273011003",
+    "name": "HUTA TONGA-TONGA",
+    "districtId": "127301"
+  },
+  {
+    "id": "1273011004",
+    "name": "SIBOLGA ILIR",
+    "districtId": "127301"
+  },
+  {
+    "id": "1273011005",
+    "name": "SIMARE-MARE",
+    "districtId": "127301"
+  }
+]

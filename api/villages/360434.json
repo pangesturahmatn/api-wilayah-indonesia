@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3604342001",
+    "name": "BANDUNG",
+    "districtId": "360434"
+  },
+  {
+    "id": "3604342002",
+    "name": "MANDER",
+    "districtId": "360434"
+  },
+  {
+    "id": "3604342003",
+    "name": "PANAMPING",
+    "districtId": "360434"
+  },
+  {
+    "id": "3604342004",
+    "name": "PANGAWINAN",
+    "districtId": "360434"
+  },
+  {
+    "id": "3604342005",
+    "name": "MALABAR",
+    "districtId": "360434"
+  },
+  {
+    "id": "3604342006",
+    "name": "BLOKANG",
+    "districtId": "360434"
+  },
+  {
+    "id": "3604342007",
+    "name": "BABAKAN",
+    "districtId": "360434"
+  },
+  {
+    "id": "3604342008",
+    "name": "PRINGWULUNG",
+    "districtId": "360434"
+  }
+]

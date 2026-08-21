@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7304051001",
+    "name": "TOLO",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304051002",
+    "name": "TOLO UTARA",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304051003",
+    "name": "TOLO SELATAN",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304051004",
+    "name": "TOLO TIMUR",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304051005",
+    "name": "TOLO BARAT",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304052006",
+    "name": "GANTARANG",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304052009",
+    "name": "BONTOLEBANG",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304052010",
+    "name": "BONTONOMPO",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304052014",
+    "name": "SAMATARING",
+    "districtId": "730405"
+  },
+  {
+    "id": "7304052021",
+    "name": "TOMBOLO",
+    "districtId": "730405"
+  }
+]

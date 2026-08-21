@@ -1,0 +1,82 @@
+[
+  {
+    "id": "6206101001",
+    "name": "PAGATAN HILIR",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206101002",
+    "name": "PAGATAN HULU",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102003",
+    "name": "KAMPUNG KERAMAT",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102004",
+    "name": "KAMPUNG TENGAH",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102005",
+    "name": "JAYA MAKMUR",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102006",
+    "name": "SUBUR INDAH",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102007",
+    "name": "KAMPUNG BARU",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102008",
+    "name": "BANGUN JAYA",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102009",
+    "name": "SETIA MULIA",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102010",
+    "name": "SINGAM RAYA",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102011",
+    "name": "SEBANGAU JAYA",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102012",
+    "name": "SUNGAI KAKI",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102013",
+    "name": "SELAT BANING",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102014",
+    "name": "MAKMUR UTAMA",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102015",
+    "name": "BUMI SUBUR",
+    "districtId": "620610"
+  },
+  {
+    "id": "6206102016",
+    "name": "BAKUNG RAYA",
+    "districtId": "620610"
+  }
+]

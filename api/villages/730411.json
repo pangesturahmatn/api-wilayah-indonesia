@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7304112001",
+    "name": "PAO",
+    "districtId": "730411"
+  },
+  {
+    "id": "7304112002",
+    "name": "BONTORAPPO",
+    "districtId": "730411"
+  },
+  {
+    "id": "7304112003",
+    "name": "TAROWANG",
+    "districtId": "730411"
+  },
+  {
+    "id": "7304112004",
+    "name": "ALLU TAROWANG",
+    "districtId": "730411"
+  },
+  {
+    "id": "7304112005",
+    "name": "BALANGBARU",
+    "districtId": "730411"
+  },
+  {
+    "id": "7304112006",
+    "name": "BALANGLOE TAROWANG",
+    "districtId": "730411"
+  },
+  {
+    "id": "7304112007",
+    "name": "BONTO UJUNG",
+    "districtId": "730411"
+  },
+  {
+    "id": "7304112008",
+    "name": "TINO",
+    "districtId": "730411"
+  }
+]

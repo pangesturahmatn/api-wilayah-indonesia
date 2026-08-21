@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2103082001",
+    "name": "KELARIK UTARA",
+    "districtId": "210308"
+  },
+  {
+    "id": "2103082002",
+    "name": "KELARIK",
+    "districtId": "210308"
+  },
+  {
+    "id": "2103082004",
+    "name": "KELARIK AIR MALI",
+    "districtId": "210308"
+  },
+  {
+    "id": "2103082005",
+    "name": "TELUK BUTON",
+    "districtId": "210308"
+  },
+  {
+    "id": "2103082006",
+    "name": "BELAKANG GUNUNG",
+    "districtId": "210308"
+  },
+  {
+    "id": "2103082008",
+    "name": "GUNUNG DURIAN",
+    "districtId": "210308"
+  }
+]

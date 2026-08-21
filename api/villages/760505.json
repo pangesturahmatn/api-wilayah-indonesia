@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7605052001",
+    "name": "KABIRAAN",
+    "districtId": "760505"
+  },
+  {
+    "id": "7605052002",
+    "name": "SAMBABO",
+    "districtId": "760505"
+  },
+  {
+    "id": "7605052003",
+    "name": "TANDEALLO",
+    "districtId": "760505"
+  },
+  {
+    "id": "7605052004",
+    "name": "ULUMANDA",
+    "districtId": "760505"
+  },
+  {
+    "id": "7605052005",
+    "name": "SALUTAMBUNG",
+    "districtId": "760505"
+  },
+  {
+    "id": "7605052006",
+    "name": "POPENGA",
+    "districtId": "760505"
+  },
+  {
+    "id": "7605052007",
+    "name": "SULAI",
+    "districtId": "760505"
+  },
+  {
+    "id": "7605052008",
+    "name": "PANGGALO",
+    "districtId": "760505"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9504312001",
+    "name": "SILO",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312002",
+    "name": "LOGI",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312003",
+    "name": "TAGI",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312004",
+    "name": "BINI",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312005",
+    "name": "DUNDA",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312006",
+    "name": "GETIEM",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312007",
+    "name": "RUMBEPAGA",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312008",
+    "name": "YIMABNIME",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312009",
+    "name": "WANUK",
+    "districtId": "950431"
+  },
+  {
+    "id": "9504312010",
+    "name": "LAMALUK",
+    "districtId": "950431"
+  }
+]

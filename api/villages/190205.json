@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1902052001",
+    "name": "BADAU",
+    "districtId": "190205"
+  },
+  {
+    "id": "1902052002",
+    "name": "AIR BATU BUDING",
+    "districtId": "190205"
+  },
+  {
+    "id": "1902052003",
+    "name": "SUNGAI SAMAK",
+    "districtId": "190205"
+  },
+  {
+    "id": "1902052004",
+    "name": "KACANG BUTOR",
+    "districtId": "190205"
+  },
+  {
+    "id": "1902052005",
+    "name": "CERUCUK",
+    "districtId": "190205"
+  },
+  {
+    "id": "1902052006",
+    "name": "PEGANTUNGAN",
+    "districtId": "190205"
+  },
+  {
+    "id": "1902052007",
+    "name": "IBUL",
+    "districtId": "190205"
+  }
+]

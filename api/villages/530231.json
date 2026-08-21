@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5302312001",
+    "name": "TOBU",
+    "districtId": "530231"
+  },
+  {
+    "id": "5302312002",
+    "name": "TUTEM",
+    "districtId": "530231"
+  },
+  {
+    "id": "5302312003",
+    "name": "TUNE",
+    "districtId": "530231"
+  },
+  {
+    "id": "5302312004",
+    "name": "BONLEU",
+    "districtId": "530231"
+  },
+  {
+    "id": "5302312005",
+    "name": "PUBASU",
+    "districtId": "530231"
+  },
+  {
+    "id": "5302312006",
+    "name": "HUETALAN",
+    "districtId": "530231"
+  },
+  {
+    "id": "5302312007",
+    "name": "SAUBALAN",
+    "districtId": "530231"
+  },
+  {
+    "id": "5302312008",
+    "name": "BESTOBE",
+    "districtId": "530231"
+  }
+]

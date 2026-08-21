@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1401",
+    "name": "KABUPATEN KAMPAR",
+    "provinceId": "14"
+  },
+  {
+    "id": "1402",
+    "name": "KABUPATEN INDRAGIRI HULU",
+    "provinceId": "14"
+  },
+  {
+    "id": "1403",
+    "name": "KABUPATEN BENGKALIS",
+    "provinceId": "14"
+  },
+  {
+    "id": "1404",
+    "name": "KABUPATEN INDRAGIRI HILIR",
+    "provinceId": "14"
+  },
+  {
+    "id": "1405",
+    "name": "KABUPATEN PELALAWAN",
+    "provinceId": "14"
+  },
+  {
+    "id": "1406",
+    "name": "KABUPATEN ROKAN HULU",
+    "provinceId": "14"
+  },
+  {
+    "id": "1407",
+    "name": "KABUPATEN ROKAN HILIR",
+    "provinceId": "14"
+  },
+  {
+    "id": "1408",
+    "name": "KABUPATEN SIAK",
+    "provinceId": "14"
+  },
+  {
+    "id": "1409",
+    "name": "KABUPATEN KUANTAN SINGINGI",
+    "provinceId": "14"
+  },
+  {
+    "id": "1410",
+    "name": "KABUPATEN KEPULAUAN MERANTI",
+    "provinceId": "14"
+  },
+  {
+    "id": "1471",
+    "name": "KOTA PEKANBARU",
+    "provinceId": "14"
+  },
+  {
+    "id": "1472",
+    "name": "KOTA DUMAI",
+    "provinceId": "14"
+  }
+]

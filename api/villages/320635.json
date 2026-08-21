@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3206352001",
+    "name": "CONDONG",
+    "districtId": "320635"
+  },
+  {
+    "id": "3206352002",
+    "name": "BOJONGGAOK",
+    "districtId": "320635"
+  },
+  {
+    "id": "3206352003",
+    "name": "SINDANGRAJA",
+    "districtId": "320635"
+  },
+  {
+    "id": "3206352004",
+    "name": "KARANGMULYA",
+    "districtId": "320635"
+  },
+  {
+    "id": "3206352005",
+    "name": "GERESIK",
+    "districtId": "320635"
+  },
+  {
+    "id": "3206352006",
+    "name": "KARANGSEMBUNG",
+    "districtId": "320635"
+  },
+  {
+    "id": "3206352007",
+    "name": "TANJUNGMEKAR",
+    "districtId": "320635"
+  },
+  {
+    "id": "3206352008",
+    "name": "KARANGRESIK",
+    "districtId": "320635"
+  }
+]

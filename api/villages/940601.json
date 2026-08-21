@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9406012001",
+    "name": "IKEBO",
+    "districtId": "940601"
+  },
+  {
+    "id": "9406012002",
+    "name": "MAUWA",
+    "districtId": "940601"
+  },
+  {
+    "id": "9406012003",
+    "name": "EKEMANIDA",
+    "districtId": "940601"
+  },
+  {
+    "id": "9406012004",
+    "name": "BUKAPA",
+    "districtId": "940601"
+  },
+  {
+    "id": "9406012005",
+    "name": "KIMUPUGI",
+    "districtId": "940601"
+  },
+  {
+    "id": "9406012006",
+    "name": "DIKIYOUWO",
+    "districtId": "940601"
+  },
+  {
+    "id": "9406012007",
+    "name": "IDAKOTU",
+    "districtId": "940601"
+  },
+  {
+    "id": "9406012008",
+    "name": "PUTAPA",
+    "districtId": "940601"
+  }
+]

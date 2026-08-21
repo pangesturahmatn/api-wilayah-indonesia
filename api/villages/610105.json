@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6101052001",
+    "name": "PEMANGKAT KOTA",
+    "districtId": "610105"
+  },
+  {
+    "id": "6101052002",
+    "name": "HARAPAN",
+    "districtId": "610105"
+  },
+  {
+    "id": "6101052003",
+    "name": "PENJAJAP",
+    "districtId": "610105"
+  },
+  {
+    "id": "6101052005",
+    "name": "JELUTUNG",
+    "districtId": "610105"
+  },
+  {
+    "id": "6101052013",
+    "name": "PERAPAKAN",
+    "districtId": "610105"
+  },
+  {
+    "id": "6101052016",
+    "name": "SEBATUAN",
+    "districtId": "610105"
+  },
+  {
+    "id": "6101052017",
+    "name": "GUGAH SEJAHTERA",
+    "districtId": "610105"
+  },
+  {
+    "id": "6101052018",
+    "name": "LONAM",
+    "districtId": "610105"
+  }
+]

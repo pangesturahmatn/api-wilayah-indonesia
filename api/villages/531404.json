@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5314041002",
+    "name": "ONATALI",
+    "districtId": "531404"
+  },
+  {
+    "id": "5314042001",
+    "name": "MAUBESI",
+    "districtId": "531404"
+  },
+  {
+    "id": "5314042003",
+    "name": "NGGODIMEDA",
+    "districtId": "531404"
+  },
+  {
+    "id": "5314042004",
+    "name": "LIMAKOLI",
+    "districtId": "531404"
+  },
+  {
+    "id": "5314042005",
+    "name": "LIDAMANU",
+    "districtId": "531404"
+  },
+  {
+    "id": "5314042010",
+    "name": "SUEBELA",
+    "districtId": "531404"
+  },
+  {
+    "id": "5314042011",
+    "name": "LIDABESI",
+    "districtId": "531404"
+  },
+  {
+    "id": "5314042013",
+    "name": "SIOMEDA",
+    "districtId": "531404"
+  }
+]

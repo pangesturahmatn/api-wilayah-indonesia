@@ -1,0 +1,27 @@
+[
+  {
+    "id": "2102011003",
+    "name": "MORO",
+    "districtId": "210201"
+  },
+  {
+    "id": "2102011010",
+    "name": "MORO TIMUR",
+    "districtId": "210201"
+  },
+  {
+    "id": "2102012004",
+    "name": "PAUH",
+    "districtId": "210201"
+  },
+  {
+    "id": "2102012009",
+    "name": "JANG",
+    "districtId": "210201"
+  },
+  {
+    "id": "2102012014",
+    "name": "PULAU MORO",
+    "districtId": "210201"
+  }
+]

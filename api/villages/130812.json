@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1308122001",
+    "name": "SIMPANG TONANG",
+    "districtId": "130812"
+  },
+  {
+    "id": "1308122002",
+    "name": "CUBADAK",
+    "districtId": "130812"
+  },
+  {
+    "id": "1308122003",
+    "name": "SIMPANG TONANG SELATAN",
+    "districtId": "130812"
+  },
+  {
+    "id": "1308122004",
+    "name": "SIMPANG TONANG UTARA",
+    "districtId": "130812"
+  },
+  {
+    "id": "1308122005",
+    "name": "CUBADAK TIMUR",
+    "districtId": "130812"
+  },
+  {
+    "id": "1308122006",
+    "name": "CUBADAK TENGAH",
+    "districtId": "130812"
+  },
+  {
+    "id": "1308122007",
+    "name": "CUBADAK BARAT",
+    "districtId": "130812"
+  }
+]

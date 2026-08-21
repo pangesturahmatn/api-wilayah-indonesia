@@ -1,0 +1,47 @@
+[
+  {
+    "id": "6371031001",
+    "name": "BELITUNG UTARA",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031002",
+    "name": "BELITUNG SELATAN",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031003",
+    "name": "PELAMBUAN",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031004",
+    "name": "TELAGA BIRU",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031005",
+    "name": "TELAWANG",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031006",
+    "name": "TELUK TIRAM",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031007",
+    "name": "KUIN SELATAN",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031008",
+    "name": "KUIN CERUCUK",
+    "districtId": "637103"
+  },
+  {
+    "id": "6371031009",
+    "name": "BASIRIH",
+    "districtId": "637103"
+  }
+]

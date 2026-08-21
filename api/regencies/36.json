@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3601",
+    "name": "KABUPATEN PANDEGLANG",
+    "provinceId": "36"
+  },
+  {
+    "id": "3602",
+    "name": "KABUPATEN LEBAK",
+    "provinceId": "36"
+  },
+  {
+    "id": "3603",
+    "name": "KABUPATEN TANGERANG",
+    "provinceId": "36"
+  },
+  {
+    "id": "3604",
+    "name": "KABUPATEN SERANG",
+    "provinceId": "36"
+  },
+  {
+    "id": "3671",
+    "name": "KOTA TANGERANG",
+    "provinceId": "36"
+  },
+  {
+    "id": "3672",
+    "name": "KOTA CILEGON",
+    "provinceId": "36"
+  },
+  {
+    "id": "3673",
+    "name": "KOTA SERANG",
+    "provinceId": "36"
+  },
+  {
+    "id": "3674",
+    "name": "KOTA TANGERANG SELATAN",
+    "provinceId": "36"
+  }
+]

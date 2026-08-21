@@ -1,0 +1,27 @@
+[
+  {
+    "id": "2101071001",
+    "name": "TANJUNG UBAN KOTA",
+    "districtId": "210107"
+  },
+  {
+    "id": "2101071002",
+    "name": "TANJUNG UBAN UTARA",
+    "districtId": "210107"
+  },
+  {
+    "id": "2101071003",
+    "name": "TANJUNG UBAN SELATAN",
+    "districtId": "210107"
+  },
+  {
+    "id": "2101071011",
+    "name": "TANJUNG UBAN TIMUR",
+    "districtId": "210107"
+  },
+  {
+    "id": "2101072005",
+    "name": "LANCANG KUNING",
+    "districtId": "210107"
+  }
+]

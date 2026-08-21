@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1508111001",
+    "name": "MANGGIS",
+    "districtId": "150811"
+  },
+  {
+    "id": "1508111003",
+    "name": "BUNGO TAMAN AGUNG",
+    "districtId": "150811"
+  },
+  {
+    "id": "1508111004",
+    "name": "SUNGAI BINJAI",
+    "districtId": "150811"
+  },
+  {
+    "id": "1508112002",
+    "name": "LUBUK BENTENG",
+    "districtId": "150811"
+  },
+  {
+    "id": "1508112005",
+    "name": "AIR GEMURUH",
+    "districtId": "150811"
+  },
+  {
+    "id": "1508112006",
+    "name": "PURWO BAKTI",
+    "districtId": "150811"
+  },
+  {
+    "id": "1508112007",
+    "name": "SARANA JAYA",
+    "districtId": "150811"
+  },
+  {
+    "id": "1508112008",
+    "name": "TELUK PANJANG",
+    "districtId": "150811"
+  }
+]

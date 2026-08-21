@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1409041001",
+    "name": "PASAR USANG",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409041002",
+    "name": "PASAR BARU",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042003",
+    "name": "SIMPANG TANAH LAPANG",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042004",
+    "name": "RAWANG BONTO",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042005",
+    "name": "KOTO TUO",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042006",
+    "name": "BANUARAN",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042007",
+    "name": "KAMPUNG MADURA",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042009",
+    "name": "PULAU KIJANG",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042015",
+    "name": "PULAUMADINAH",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042016",
+    "name": "KAMPUNG TENGAH",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042017",
+    "name": "KAMPUNG MEDAN",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042018",
+    "name": "KEPALA PULAU",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042019",
+    "name": "TERATAK BARU",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042020",
+    "name": "DUSUN TUO",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042028",
+    "name": "GUNUNGMELINTANG",
+    "districtId": "140904"
+  },
+  {
+    "id": "1409042030",
+    "name": "SIMPANG PULAUBERALO",
+    "districtId": "140904"
+  }
+]

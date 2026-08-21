@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1201111001",
+    "name": "BAJAMAS",
+    "districtId": "120111"
+  },
+  {
+    "id": "1201112002",
+    "name": "SAMPANG MARUHUR",
+    "districtId": "120111"
+  },
+  {
+    "id": "1201112003",
+    "name": "SIORDANG",
+    "districtId": "120111"
+  },
+  {
+    "id": "1201112004",
+    "name": "PARDOMUAN",
+    "districtId": "120111"
+  },
+  {
+    "id": "1201112005",
+    "name": "SIMPANG III LAE BINGKE",
+    "districtId": "120111"
+  },
+  {
+    "id": "1201112006",
+    "name": "SIGODUNG",
+    "districtId": "120111"
+  },
+  {
+    "id": "1201112007",
+    "name": "MASNAULI",
+    "districtId": "120111"
+  },
+  {
+    "id": "1201112008",
+    "name": "MUARA ODE",
+    "districtId": "120111"
+  }
+]

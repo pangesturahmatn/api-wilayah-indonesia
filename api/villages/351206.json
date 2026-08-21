@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3512062001",
+    "name": "PAOWAN",
+    "districtId": "351206"
+  },
+  {
+    "id": "3512062002",
+    "name": "SUMBERKOLAK",
+    "districtId": "351206"
+  },
+  {
+    "id": "3512062003",
+    "name": "WRINGINANOM",
+    "districtId": "351206"
+  },
+  {
+    "id": "3512062004",
+    "name": "KILENSARI",
+    "districtId": "351206"
+  },
+  {
+    "id": "3512062005",
+    "name": "PELEYAN",
+    "districtId": "351206"
+  },
+  {
+    "id": "3512062006",
+    "name": "ALASMALANG",
+    "districtId": "351206"
+  },
+  {
+    "id": "3512062007",
+    "name": "DUWET",
+    "districtId": "351206"
+  },
+  {
+    "id": "3512062008",
+    "name": "GELUNG",
+    "districtId": "351206"
+  }
+]

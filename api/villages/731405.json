@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7314051001",
+    "name": "RAPPANG",
+    "districtId": "731405"
+  },
+  {
+    "id": "7314051002",
+    "name": "LALEBATA",
+    "districtId": "731405"
+  },
+  {
+    "id": "7314051003",
+    "name": "MACCORAWALIE",
+    "districtId": "731405"
+  },
+  {
+    "id": "7314051004",
+    "name": "KADIDI",
+    "districtId": "731405"
+  },
+  {
+    "id": "7314052005",
+    "name": "TIMORENG PANUA",
+    "districtId": "731405"
+  },
+  {
+    "id": "7314052006",
+    "name": "BULO WATTANG",
+    "districtId": "731405"
+  },
+  {
+    "id": "7314052007",
+    "name": "BULO",
+    "districtId": "731405"
+  },
+  {
+    "id": "7314052008",
+    "name": "CIPOTAKARI",
+    "districtId": "731405"
+  }
+]

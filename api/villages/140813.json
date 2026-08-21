@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1408131006",
+    "name": "SUNGAIMEMPURA",
+    "districtId": "140813"
+  },
+  {
+    "id": "1408132001",
+    "name": "KOTA RINGIN",
+    "districtId": "140813"
+  },
+  {
+    "id": "1408132002",
+    "name": "PALUH",
+    "districtId": "140813"
+  },
+  {
+    "id": "1408132003",
+    "name": "BENTENG HILIR",
+    "districtId": "140813"
+  },
+  {
+    "id": "1408132004",
+    "name": "BENTENG HULU",
+    "districtId": "140813"
+  },
+  {
+    "id": "1408132005",
+    "name": "KAMPUNG TENGAH",
+    "districtId": "140813"
+  },
+  {
+    "id": "1408132007",
+    "name": "MEREMPAN HILIR",
+    "districtId": "140813"
+  },
+  {
+    "id": "1408132008",
+    "name": "TELUKMEREMPAN",
+    "districtId": "140813"
+  }
+]

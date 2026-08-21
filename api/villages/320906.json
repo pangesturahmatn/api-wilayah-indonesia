@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3209062006",
+    "name": "TAMBELANG",
+    "districtId": "320906"
+  },
+  {
+    "id": "3209062011",
+    "name": "KARANGSUWUNG",
+    "districtId": "320906"
+  },
+  {
+    "id": "3209062012",
+    "name": "KARANGTENGAH",
+    "districtId": "320906"
+  },
+  {
+    "id": "3209062013",
+    "name": "KALIMEANG",
+    "districtId": "320906"
+  },
+  {
+    "id": "3209062014",
+    "name": "KARANGMALANG",
+    "districtId": "320906"
+  },
+  {
+    "id": "3209062015",
+    "name": "KARANGMEKAR",
+    "districtId": "320906"
+  },
+  {
+    "id": "3209062016",
+    "name": "KUBANGKARANG",
+    "districtId": "320906"
+  },
+  {
+    "id": "3209062017",
+    "name": "KARANGSEMBUNG",
+    "districtId": "320906"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1406102001",
+    "name": "PASIR AGUNG",
+    "districtId": "140610"
+  },
+  {
+    "id": "1406102002",
+    "name": "PASIR INTAN",
+    "districtId": "140610"
+  },
+  {
+    "id": "1406102003",
+    "name": "RAMBAH JAYA",
+    "districtId": "140610"
+  },
+  {
+    "id": "1406102004",
+    "name": "BANGUN PURBA",
+    "districtId": "140610"
+  },
+  {
+    "id": "1406102005",
+    "name": "BANGUN PURBA TIMUR JAYA",
+    "districtId": "140610"
+  },
+  {
+    "id": "1406102006",
+    "name": "BANGUN PURBA BARAT",
+    "districtId": "140610"
+  },
+  {
+    "id": "1406102007",
+    "name": "TANGUN",
+    "districtId": "140610"
+  }
+]

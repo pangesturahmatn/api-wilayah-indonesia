@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3501092001",
+    "name": "KEBONDALEM",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092002",
+    "name": "GEDANGAN",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092003",
+    "name": "NGRECO",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092004",
+    "name": "KASIHAN",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092005",
+    "name": "PUCANGOMBO",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092006",
+    "name": "GEMAHARJO",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092007",
+    "name": "PLOSO",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092008",
+    "name": "TEGALOMBO",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092009",
+    "name": "KEMUNING",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092010",
+    "name": "TAHUNAN",
+    "districtId": "350109"
+  },
+  {
+    "id": "3501092011",
+    "name": "TAHUNAN BARU",
+    "districtId": "350109"
+  }
+]

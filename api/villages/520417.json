@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5204172001",
+    "name": "MAPIN REA",
+    "districtId": "520417"
+  },
+  {
+    "id": "5204172002",
+    "name": "MAPIN KEBAK",
+    "districtId": "520417"
+  },
+  {
+    "id": "5204172003",
+    "name": "LABUHAN MAPIN",
+    "districtId": "520417"
+  },
+  {
+    "id": "5204172004",
+    "name": "LEKONG",
+    "districtId": "520417"
+  },
+  {
+    "id": "5204172005",
+    "name": "GONTAR",
+    "districtId": "520417"
+  },
+  {
+    "id": "5204172006",
+    "name": "USAR MAPIN",
+    "districtId": "520417"
+  },
+  {
+    "id": "5204172007",
+    "name": "GONTAR BARU",
+    "districtId": "520417"
+  },
+  {
+    "id": "5204172008",
+    "name": "MAPIN BERU",
+    "districtId": "520417"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9304202001",
+    "name": "BOR",
+    "districtId": "930420"
+  },
+  {
+    "id": "9304202002",
+    "name": "DAIKOT",
+    "districtId": "930420"
+  },
+  {
+    "id": "9304202003",
+    "name": "SOMNAK",
+    "districtId": "930420"
+  },
+  {
+    "id": "9304202004",
+    "name": "WABAK",
+    "districtId": "930420"
+  },
+  {
+    "id": "9304202005",
+    "name": "VAKAM",
+    "districtId": "930420"
+  },
+  {
+    "id": "9304202006",
+    "name": "VAKAM DUA",
+    "districtId": "930420"
+  },
+  {
+    "id": "9304202007",
+    "name": "DEKAMER",
+    "districtId": "930420"
+  }
+]

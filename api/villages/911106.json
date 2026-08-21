@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9111062005",
+    "name": "YETTI",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062006",
+    "name": "KRIKU",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062007",
+    "name": "SKOFRO",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062008",
+    "name": "KIBAY",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062009",
+    "name": "SANGKE",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062011",
+    "name": "SUSKUN",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062013",
+    "name": "AMYU",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062014",
+    "name": "KIKERE",
+    "districtId": "911106"
+  },
+  {
+    "id": "9111062015",
+    "name": "PETEWI",
+    "districtId": "911106"
+  }
+]

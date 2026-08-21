@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1706052004",
+    "name": "AIR BULUH",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052005",
+    "name": "PULAU BARU",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052006",
+    "name": "PASAR IPUH",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052007",
+    "name": "MEDAN JAYA",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052008",
+    "name": "SIBAK",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052009",
+    "name": "SEMUNDAM",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052014",
+    "name": "RETAK ILIR",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052015",
+    "name": "TANJUNG HARAPAN",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052017",
+    "name": "TANJUNG JAYA",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052023",
+    "name": "MANUNGGAL JAYA",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052028",
+    "name": "PULAI PAYUNG",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052029",
+    "name": "TANJUNG MEDAN",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052030",
+    "name": "TIRTA MULYA",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052033",
+    "name": "PASAR BARU",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052034",
+    "name": "PULAU MAKMUR",
+    "districtId": "170605"
+  },
+  {
+    "id": "1706052035",
+    "name": "MUNDAM MARAP",
+    "districtId": "170605"
+  }
+]

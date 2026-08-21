@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1371111001",
+    "name": "BALAI GADANG",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111002",
+    "name": "LUBUK MINTURUN",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111003",
+    "name": "AIE PACAH",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111004",
+    "name": "DADOK TUNGGUL HITAM",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111005",
+    "name": "KOTO PANJANG IKUA KOTO",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111006",
+    "name": "KOTO PULAI",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111007",
+    "name": "BATIPUH PANJANG",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111008",
+    "name": "PADANG SARAI",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111009",
+    "name": "LUBUK BUAYA",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111010",
+    "name": "BATANG KABUNG GANTING",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111011",
+    "name": "BUNGO PASANG",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111012",
+    "name": "PARUPUK TABING",
+    "districtId": "137111"
+  },
+  {
+    "id": "1371111013",
+    "name": "PASIE NAN TIGO",
+    "districtId": "137111"
+  }
+]

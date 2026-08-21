@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9601222001",
+    "name": "BUK",
+    "districtId": "960122"
+  },
+  {
+    "id": "9601222002",
+    "name": "MLAKHAN",
+    "districtId": "960122"
+  },
+  {
+    "id": "9601222003",
+    "name": "KLAIS",
+    "districtId": "960122"
+  },
+  {
+    "id": "9601222004",
+    "name": "MIMPE",
+    "districtId": "960122"
+  },
+  {
+    "id": "9601222005",
+    "name": "TIKLEN",
+    "districtId": "960122"
+  },
+  {
+    "id": "9601222006",
+    "name": "KLAHEN",
+    "districtId": "960122"
+  },
+  {
+    "id": "9601222007",
+    "name": "MOOS",
+    "districtId": "960122"
+  }
+]

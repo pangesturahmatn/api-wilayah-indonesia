@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7603172001",
+    "name": "MEHALAAN",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172002",
+    "name": "BOTTENG",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172003",
+    "name": "SALUKONTA",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172004",
+    "name": "MESAKADA",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172005",
+    "name": "MEHALAAN BARAT",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172006",
+    "name": "SALUAHOK",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172007",
+    "name": "SALUBALO",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172008",
+    "name": "PASSEMBUK",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172009",
+    "name": "KONDO",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172010",
+    "name": "LEKO SUKAMAJU",
+    "districtId": "760317"
+  },
+  {
+    "id": "7603172011",
+    "name": "ULUMEA",
+    "districtId": "760317"
+  }
+]

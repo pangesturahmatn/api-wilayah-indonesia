@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1401151007",
+    "name": "PULAU",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401151008",
+    "name": "PASIR SIALANG",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401152001",
+    "name": "PULAU LAWAS",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401152002",
+    "name": "MUARA UWAI",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401152003",
+    "name": "LABOY JAYA",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401152004",
+    "name": "BUKIT PAYUNG",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401152005",
+    "name": "SUKA MULYA",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401152006",
+    "name": "BUKIT SEMBILAN",
+    "districtId": "140115"
+  },
+  {
+    "id": "1401152009",
+    "name": "BINUANG",
+    "districtId": "140115"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3218012001",
+    "name": "PARIGI",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012002",
+    "name": "KARANGBENDA",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012003",
+    "name": "CILIANG",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012004",
+    "name": "BOJONG",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012005",
+    "name": "CINTARATU",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012006",
+    "name": "SELASARI",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012007",
+    "name": "KARANGJALADRI",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012008",
+    "name": "CIBENDA",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012009",
+    "name": "CINTAKARYA",
+    "districtId": "321801"
+  },
+  {
+    "id": "3218012010",
+    "name": "PARAKANMANGGU",
+    "districtId": "321801"
+  }
+]

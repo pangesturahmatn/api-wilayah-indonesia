@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9303152001",
+    "name": "SAGIS",
+    "districtId": "930315"
+  },
+  {
+    "id": "9303152002",
+    "name": "KUMABAN",
+    "districtId": "930315"
+  },
+  {
+    "id": "9303152003",
+    "name": "TUGUMAU",
+    "districtId": "930315"
+  },
+  {
+    "id": "9303152004",
+    "name": "BASMAN",
+    "districtId": "930315"
+  },
+  {
+    "id": "9303152005",
+    "name": "MEROKIMA",
+    "districtId": "930315"
+  },
+  {
+    "id": "9303152006",
+    "name": "MU",
+    "districtId": "930315"
+  },
+  {
+    "id": "9303152007",
+    "name": "PIER",
+    "districtId": "930315"
+  },
+  {
+    "id": "9303152008",
+    "name": "TARWA",
+    "districtId": "930315"
+  }
+]

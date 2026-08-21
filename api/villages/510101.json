@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5101011006",
+    "name": "BALER BALE AGUNG",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101011008",
+    "name": "BANJAR TENGAH",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101011013",
+    "name": "LELATENG",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101011014",
+    "name": "LOLOAN BARAT",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012001",
+    "name": "CUPEL",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012002",
+    "name": "BALUK",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012003",
+    "name": "BANYUBIRU",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012004",
+    "name": "KALIAKAH",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012005",
+    "name": "BERANGBANG",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012009",
+    "name": "TEGAL BADENG TIMUR",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012010",
+    "name": "TEGAL BADENG BARAT",
+    "districtId": "510101"
+  },
+  {
+    "id": "5101012011",
+    "name": "PENGAMBENGAN",
+    "districtId": "510101"
+  }
+]

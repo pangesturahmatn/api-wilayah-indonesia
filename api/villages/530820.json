@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5308201001",
+    "name": "MAUTAPAGA",
+    "districtId": "530820"
+  },
+  {
+    "id": "5308201002",
+    "name": "REWARANGGA",
+    "districtId": "530820"
+  },
+  {
+    "id": "5308201006",
+    "name": "REWARANGGA SELATAN",
+    "districtId": "530820"
+  },
+  {
+    "id": "5308202003",
+    "name": "KEDEBODU",
+    "districtId": "530820"
+  },
+  {
+    "id": "5308202004",
+    "name": "NDUNGGA",
+    "districtId": "530820"
+  },
+  {
+    "id": "5308202005",
+    "name": "TIWUTEWA",
+    "districtId": "530820"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "6401",
+    "name": "KABUPATEN PASER",
+    "provinceId": "64"
+  },
+  {
+    "id": "6402",
+    "name": "KABUPATEN KUTAI KARTANEGARA",
+    "provinceId": "64"
+  },
+  {
+    "id": "6403",
+    "name": "KABUPATEN BERAU",
+    "provinceId": "64"
+  },
+  {
+    "id": "6407",
+    "name": "KABUPATEN KUTAI BARAT",
+    "provinceId": "64"
+  },
+  {
+    "id": "6408",
+    "name": "KABUPATEN KUTAI TIMUR",
+    "provinceId": "64"
+  },
+  {
+    "id": "6409",
+    "name": "KABUPATEN PENAJAM PASER UTARA",
+    "provinceId": "64"
+  },
+  {
+    "id": "6411",
+    "name": "KABUPATEN MAHAKAM ULU",
+    "provinceId": "64"
+  },
+  {
+    "id": "6471",
+    "name": "KOTA BALIKPAPAN",
+    "provinceId": "64"
+  },
+  {
+    "id": "6472",
+    "name": "KOTA SAMARINDA",
+    "provinceId": "64"
+  },
+  {
+    "id": "6474",
+    "name": "KOTA BONTANG",
+    "provinceId": "64"
+  }
+]

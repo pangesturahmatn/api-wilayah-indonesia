@@ -1,0 +1,87 @@
+[
+  {
+    "id": "820304",
+    "name": "GALELA",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820305",
+    "name": "TOBELO",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820306",
+    "name": "TOBELO SELATAN",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820307",
+    "name": "KAO",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820308",
+    "name": "MALIFUT",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820309",
+    "name": "LOLODA UTARA",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820310",
+    "name": "TOBELO UTARA",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820311",
+    "name": "TOBELO TENGAH",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820312",
+    "name": "TOBELO TIMUR",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820313",
+    "name": "TOBELO BARAT",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820314",
+    "name": "GALELA BARAT",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820315",
+    "name": "GALELA UTARA",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820316",
+    "name": "GALELA SELATAN",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820319",
+    "name": "LOLODA KEPULAUAN",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820320",
+    "name": "KAO UTARA",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820321",
+    "name": "KAO BARAT",
+    "regencyId": "8203"
+  },
+  {
+    "id": "820322",
+    "name": "KAO TELUK",
+    "regencyId": "8203"
+  }
+]

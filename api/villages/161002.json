@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1610021017",
+    "name": "TANJUNG BATU",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610021037",
+    "name": "TANJUNG BATU TIMUR",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022010",
+    "name": "SERI BANDUNG",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022011",
+    "name": "SERI TANJUNG",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022012",
+    "name": "TANJUNG TAMBAK",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022013",
+    "name": "SENURO TIMUR",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022014",
+    "name": "TANJUNG BARU PETAI",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022015",
+    "name": "TANJUNG BATU SEBERANG",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022016",
+    "name": "PAJAR BULAN",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022018",
+    "name": "TANJUNG ATAP",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022019",
+    "name": "TANJUNG PINANG I",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022020",
+    "name": "LIMBANG JAYA I",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022021",
+    "name": "TANJUNG LAUT",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022026",
+    "name": "BURAI",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022027",
+    "name": "SENTUL",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022031",
+    "name": "BANGUN JAYA",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022032",
+    "name": "TANJUNG TAMBAK BARU",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022033",
+    "name": "LIMBANG JAYA II",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022034",
+    "name": "SENURO BARAT",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022035",
+    "name": "TANJUNG PINANG II",
+    "districtId": "161002"
+  },
+  {
+    "id": "1610022036",
+    "name": "TANJUNG ATAP BARAT",
+    "districtId": "161002"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7102242001",
+    "name": "LEMOH",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242002",
+    "name": "LEMOH BARAT",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242003",
+    "name": "LEMOH TIMUR",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242004",
+    "name": "LEMOH UNER",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242005",
+    "name": "LOLAH",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242006",
+    "name": "LOLAH SATU",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242007",
+    "name": "LOLAH DUA",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242008",
+    "name": "LOLAH TIGA",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242009",
+    "name": "RANOTONGKOR",
+    "districtId": "710224"
+  },
+  {
+    "id": "7102242010",
+    "name": "RANOTONGKOR TIMUR",
+    "districtId": "710224"
+  }
+]

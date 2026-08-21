@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7306091001",
+    "name": "SAPAYA",
+    "districtId": "730609"
+  },
+  {
+    "id": "7306092002",
+    "name": "BONTOMANAI",
+    "districtId": "730609"
+  },
+  {
+    "id": "7306092003",
+    "name": "BUAKKANG",
+    "districtId": "730609"
+  },
+  {
+    "id": "7306092004",
+    "name": "BISSOLORO",
+    "districtId": "730609"
+  },
+  {
+    "id": "7306092011",
+    "name": "RANNALOE",
+    "districtId": "730609"
+  },
+  {
+    "id": "7306092012",
+    "name": "MANGEMPANG",
+    "districtId": "730609"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5104051005",
+    "name": "UBUD",
+    "districtId": "510405"
+  },
+  {
+    "id": "5104052001",
+    "name": "LODTUNDUH",
+    "districtId": "510405"
+  },
+  {
+    "id": "5104052002",
+    "name": "MAS",
+    "districtId": "510405"
+  },
+  {
+    "id": "5104052003",
+    "name": "SINGAKERTA",
+    "districtId": "510405"
+  },
+  {
+    "id": "5104052004",
+    "name": "KEDEWATAN",
+    "districtId": "510405"
+  },
+  {
+    "id": "5104052006",
+    "name": "PELIATAN",
+    "districtId": "510405"
+  },
+  {
+    "id": "5104052007",
+    "name": "PETULU",
+    "districtId": "510405"
+  },
+  {
+    "id": "5104052008",
+    "name": "SAYAN",
+    "districtId": "510405"
+  }
+]

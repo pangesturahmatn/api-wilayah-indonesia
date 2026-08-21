@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6108032001",
+    "name": "SEPAHAT",
+    "districtId": "610803"
+  },
+  {
+    "id": "6108032002",
+    "name": "LAMOANAK",
+    "districtId": "610803"
+  },
+  {
+    "id": "6108032003",
+    "name": "BENGKAWE",
+    "districtId": "610803"
+  },
+  {
+    "id": "6108032004",
+    "name": "TEMPOAK",
+    "districtId": "610803"
+  },
+  {
+    "id": "6108032006",
+    "name": "RABA",
+    "districtId": "610803"
+  },
+  {
+    "id": "6108032007",
+    "name": "NANGKA",
+    "districtId": "610803"
+  },
+  {
+    "id": "6108032008",
+    "name": "MENJALIN",
+    "districtId": "610803"
+  }
+]

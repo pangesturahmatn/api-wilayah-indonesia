@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1408041001",
+    "name": "PERAWANG",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042002",
+    "name": "TUALANG",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042003",
+    "name": "PINANG SEBATANG",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042004",
+    "name": "MEREDAN",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042005",
+    "name": "PINANG SEBATANG TIMUR",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042006",
+    "name": "PINANG SEBATANG BARAT",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042007",
+    "name": "MEREDAN BARAT",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042008",
+    "name": "PERAWANG BARAT",
+    "districtId": "140804"
+  },
+  {
+    "id": "1408042009",
+    "name": "TUALANG TIMUR",
+    "districtId": "140804"
+  }
+]

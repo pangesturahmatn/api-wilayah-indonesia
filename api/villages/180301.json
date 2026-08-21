@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1803011001",
+    "name": "BUKIT KEMUNING",
+    "districtId": "180301"
+  },
+  {
+    "id": "1803012002",
+    "name": "TANJUNG BARU",
+    "districtId": "180301"
+  },
+  {
+    "id": "1803012003",
+    "name": "SUKA MENANTI",
+    "districtId": "180301"
+  },
+  {
+    "id": "1803012004",
+    "name": "MUARA AMAN",
+    "districtId": "180301"
+  },
+  {
+    "id": "1803012005",
+    "name": "TANJUNG BARU TIMUR",
+    "districtId": "180301"
+  },
+  {
+    "id": "1803012006",
+    "name": "DWIKORA",
+    "districtId": "180301"
+  },
+  {
+    "id": "1803012007",
+    "name": "TANJUNG WARAS",
+    "districtId": "180301"
+  },
+  {
+    "id": "1803012008",
+    "name": "SIDO MULYO",
+    "districtId": "180301"
+  }
+]

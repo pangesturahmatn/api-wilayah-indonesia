@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3101",
+    "name": "KABUPATEN ADMINISTRASI KEPULAUAN SERIBU",
+    "provinceId": "31"
+  },
+  {
+    "id": "3171",
+    "name": "KOTA ADMINISTRASI JAKARTA PUSAT",
+    "provinceId": "31"
+  },
+  {
+    "id": "3172",
+    "name": "KOTA ADMINISTRASI JAKARTA UTARA ",
+    "provinceId": "31"
+  },
+  {
+    "id": "3173",
+    "name": "KOTA ADMINISTRASI JAKARTA BARAT",
+    "provinceId": "31"
+  },
+  {
+    "id": "3174",
+    "name": "KOTA ADMINISTRASI JAKARTA SELATAN",
+    "provinceId": "31"
+  },
+  {
+    "id": "3175",
+    "name": "KOTA ADMINISTRASI JAKARTA TIMUR",
+    "provinceId": "31"
+  }
+]

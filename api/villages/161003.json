@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1610031001",
+    "name": "TANJUNG RAJA",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610031027",
+    "name": "TANJUNG RAJA BARAT",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610031028",
+    "name": "TANJUNG RAJA UTARA",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610031035",
+    "name": "TANJUNG RAJA TIMUR",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032002",
+    "name": "SUKA PINDAH",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032007",
+    "name": "TANJUNG TEMIANG",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032008",
+    "name": "SERI DALAM",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032018",
+    "name": "KERINJING",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032019",
+    "name": "ULAK KERBAU BARU",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032020",
+    "name": "ULAK KERBAU LAMA",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032021",
+    "name": "TANJUNG AGAS",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032022",
+    "name": "SIRING ALAM",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032023",
+    "name": "TALANG BALAI BARU I",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032024",
+    "name": "TALANG BALAI LAMA",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032030",
+    "name": "SKONJING",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032031",
+    "name": "TANJUNG RAJA SELATAN",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032032",
+    "name": "BELANTI",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032033",
+    "name": "TANJUNG HARAPAN",
+    "districtId": "161003"
+  },
+  {
+    "id": "1610032034",
+    "name": "TALANG BALAI BARU II",
+    "districtId": "161003"
+  }
+]

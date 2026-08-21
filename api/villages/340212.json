@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3402122001",
+    "name": "BATURETNO",
+    "districtId": "340212"
+  },
+  {
+    "id": "3402122002",
+    "name": "BANGUNTAPAN",
+    "districtId": "340212"
+  },
+  {
+    "id": "3402122003",
+    "name": "JAGALAN",
+    "districtId": "340212"
+  },
+  {
+    "id": "3402122004",
+    "name": "SINGOSAREN",
+    "districtId": "340212"
+  },
+  {
+    "id": "3402122005",
+    "name": "JAMBIDAN",
+    "districtId": "340212"
+  },
+  {
+    "id": "3402122006",
+    "name": "POTORONO",
+    "districtId": "340212"
+  },
+  {
+    "id": "3402122007",
+    "name": "TAMANAN",
+    "districtId": "340212"
+  },
+  {
+    "id": "3402122008",
+    "name": "WIROKERTEN",
+    "districtId": "340212"
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "1602051001",
+    "name": "JUA-JUA",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051002",
+    "name": "KAYUAGUNG",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051003",
+    "name": "SIDAKERSA",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051004",
+    "name": "CINTARAJA",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051005",
+    "name": "MANGUN JAYA",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051006",
+    "name": "PAKU",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051007",
+    "name": "KEDATON",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051008",
+    "name": "SUKADANA",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051009",
+    "name": "PERIGI",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051010",
+    "name": "KUTARAJA",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602051025",
+    "name": "TANJUNG RANCING",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052011",
+    "name": "KIJANG ULU",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052012",
+    "name": "MUARABARU",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052013",
+    "name": "TANJUNG LUBUK",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052014",
+    "name": "ARISAN BUNTAL",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052015",
+    "name": "CELIKAH",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052016",
+    "name": "BANDING ANYAR",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052017",
+    "name": "BULUH CAWANG",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052018",
+    "name": "LUBUK DALAM",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052019",
+    "name": "ANYAR",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052020",
+    "name": "TANJUNG MENANG",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052021",
+    "name": "TELOKO",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052022",
+    "name": "TANJUNG SERANG",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052023",
+    "name": "SERIGENI BARU",
+    "districtId": "160205"
+  },
+  {
+    "id": "1602052024",
+    "name": "SERIGENI",
+    "districtId": "160205"
+  }
+]

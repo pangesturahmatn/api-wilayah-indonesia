@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1608162001",
+    "name": "JAYAPURA",
+    "districtId": "160816"
+  },
+  {
+    "id": "1608162002",
+    "name": "BUNGA MAYANG",
+    "districtId": "160816"
+  },
+  {
+    "id": "1608162003",
+    "name": "WAY SALAK",
+    "districtId": "160816"
+  },
+  {
+    "id": "1608162004",
+    "name": "MENDAH",
+    "districtId": "160816"
+  },
+  {
+    "id": "1608162005",
+    "name": "TUMIJAYA",
+    "districtId": "160816"
+  },
+  {
+    "id": "1608162006",
+    "name": "CONDONG",
+    "districtId": "160816"
+  },
+  {
+    "id": "1608162007",
+    "name": "PERACAK JAYA",
+    "districtId": "160816"
+  },
+  {
+    "id": "1608162008",
+    "name": "KAMBANG",
+    "districtId": "160816"
+  }
+]

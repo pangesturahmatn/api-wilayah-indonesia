@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1301022001",
+    "name": "PELANGAI",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022002",
+    "name": "SUNGAI TUNU",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022003",
+    "name": "SUNGAI TUNU UTARA",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022004",
+    "name": "SUNGAI TUNU BARAT",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022005",
+    "name": "NYIUR MELAMBAI PELANGAI",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022006",
+    "name": "SUNGAI LIKU PELANGAI",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022007",
+    "name": "KOTO VIII PELANGAI",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022008",
+    "name": "PELANGAI GADANG",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022009",
+    "name": "PELANGAI KACIAK",
+    "districtId": "130102"
+  },
+  {
+    "id": "1301022010",
+    "name": "PASIA PELANGAI",
+    "districtId": "130102"
+  }
+]

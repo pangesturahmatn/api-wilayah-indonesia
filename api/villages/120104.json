@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1201041001",
+    "name": "PINANGSORI",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201041004",
+    "name": "SITONONG BANGUN",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201041007",
+    "name": "PINANGBARU",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201041009",
+    "name": "ALBION PRANCIS",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201041010",
+    "name": "SORI NAULI",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201042002",
+    "name": "GUNUNG MARIJO",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201042003",
+    "name": "SIHAPORAS",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201042005",
+    "name": "TOGA BASIR",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201042006",
+    "name": "PARJALIHOTAN BARU",
+    "districtId": "120104"
+  },
+  {
+    "id": "1201042008",
+    "name": "DANAU PANDAN",
+    "districtId": "120104"
+  }
+]

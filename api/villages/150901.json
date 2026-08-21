@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1509011001",
+    "name": "MUARA TEBO",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509011002",
+    "name": "TEBING TINGGI",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012003",
+    "name": "BEDARO RAMPAK",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012004",
+    "name": "MANGUN JAYO",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012005",
+    "name": "TELUK PANDAK",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012006",
+    "name": "TENGAH ULU",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012007",
+    "name": "SEMABU",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012008",
+    "name": "KANDANG",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012009",
+    "name": "PELAYANG",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012010",
+    "name": "SUNGAI KERUH",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012011",
+    "name": "ABURAN BATANG TEBO",
+    "districtId": "150901"
+  },
+  {
+    "id": "1509012012",
+    "name": "SUNGAI ALAI",
+    "districtId": "150901"
+  }
+]

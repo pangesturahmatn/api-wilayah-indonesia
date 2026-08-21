@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2105072001",
+    "name": "AIR ASUK",
+    "districtId": "210507"
+  },
+  {
+    "id": "2105072002",
+    "name": "AIR SENA",
+    "districtId": "210507"
+  },
+  {
+    "id": "2105072003",
+    "name": "TELUK SIANTAN",
+    "districtId": "210507"
+  },
+  {
+    "id": "2105072004",
+    "name": "LIDI",
+    "districtId": "210507"
+  },
+  {
+    "id": "2105072005",
+    "name": "LIUK",
+    "districtId": "210507"
+  },
+  {
+    "id": "2105072006",
+    "name": "TELUK SUNTING",
+    "districtId": "210507"
+  }
+]

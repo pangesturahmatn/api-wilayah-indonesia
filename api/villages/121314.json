@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1213141024",
+    "name": "SIMPANG GAMBIR",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213141028",
+    "name": "TAPUS",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142001",
+    "name": "AEK GARINGGING",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142002",
+    "name": "AEK MANYURUK",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142003",
+    "name": "BANDAR LIMABUNG",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142006",
+    "name": "LANCAT",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142010",
+    "name": "KAMPUNG BARU",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142011",
+    "name": "LOBUNG",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142014",
+    "name": "PANGKALAN",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142015",
+    "name": "PERK. SIMPANG GAMBIR",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142019",
+    "name": "SIKUMBU",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142021",
+    "name": "SIMPANG BAJOLE",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142022",
+    "name": "SIMPANG DUKU",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142023",
+    "name": "SIMPANG DURIAN",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142025",
+    "name": "SIMPANG KOJE",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142029",
+    "name": "DALAN LIDANG",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142031",
+    "name": "BONCA BAYUON",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142034",
+    "name": "PERBATASAN",
+    "districtId": "121314"
+  },
+  {
+    "id": "1213142035",
+    "name": "TANGSI ATAS",
+    "districtId": "121314"
+  }
+]

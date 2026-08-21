@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9503512001",
+    "name": "SUMO",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512002",
+    "name": "UAM",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512003",
+    "name": "MAKU",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512004",
+    "name": "OBOKAIN",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512005",
+    "name": "JIBUK",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512006",
+    "name": "WENAPONG",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512007",
+    "name": "MUARA BALIM",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512008",
+    "name": "HUNISI",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512009",
+    "name": "BOOR",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512010",
+    "name": "WIRILU",
+    "districtId": "950351"
+  },
+  {
+    "id": "9503512011",
+    "name": "KWIRISIDE",
+    "districtId": "950351"
+  }
+]

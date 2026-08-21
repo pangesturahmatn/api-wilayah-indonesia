@@ -1,0 +1,37 @@
+[
+  {
+    "id": "2101101007",
+    "name": "KOTA BARU",
+    "districtId": "210110"
+  },
+  {
+    "id": "2101102001",
+    "name": "BERAKIT",
+    "districtId": "210110"
+  },
+  {
+    "id": "2101102002",
+    "name": "EKANG ANCULAI",
+    "districtId": "210110"
+  },
+  {
+    "id": "2101102003",
+    "name": "PENGUDANG",
+    "districtId": "210110"
+  },
+  {
+    "id": "2101102004",
+    "name": "SEBONG LAGOI",
+    "districtId": "210110"
+  },
+  {
+    "id": "2101102005",
+    "name": "SEBONG PEREH",
+    "districtId": "210110"
+  },
+  {
+    "id": "2101102006",
+    "name": "SRI BINTAN",
+    "districtId": "210110"
+  }
+]

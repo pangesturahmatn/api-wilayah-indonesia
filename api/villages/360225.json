@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3602252001",
+    "name": "BANJARIRIGASI",
+    "districtId": "360225"
+  },
+  {
+    "id": "3602252002",
+    "name": "CILADAEUN",
+    "districtId": "360225"
+  },
+  {
+    "id": "3602252003",
+    "name": "LEBAKGEDONG",
+    "districtId": "360225"
+  },
+  {
+    "id": "3602252004",
+    "name": "BANJARSARI",
+    "districtId": "360225"
+  },
+  {
+    "id": "3602252005",
+    "name": "LEBAKSITU",
+    "districtId": "360225"
+  },
+  {
+    "id": "3602252006",
+    "name": "LEBAKSANGKA",
+    "districtId": "360225"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5305172001",
+    "name": "KAYANG",
+    "districtId": "530517"
+  },
+  {
+    "id": "5305172002",
+    "name": "MARISA",
+    "districtId": "530517"
+  },
+  {
+    "id": "5305172003",
+    "name": "LAMMA",
+    "districtId": "530517"
+  },
+  {
+    "id": "5305172004",
+    "name": "ALLUMANG",
+    "districtId": "530517"
+  },
+  {
+    "id": "5305172005",
+    "name": "BEANGONONG",
+    "districtId": "530517"
+  },
+  {
+    "id": "5305172006",
+    "name": "KALONDAMA BARAT",
+    "districtId": "530517"
+  },
+  {
+    "id": "5305172007",
+    "name": "KALONDAMA TENGAH",
+    "districtId": "530517"
+  }
+]

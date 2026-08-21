@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7603152001",
+    "name": "SALUMOKANAN",
+    "districtId": "760315"
+  },
+  {
+    "id": "7603152003",
+    "name": "SALUMOKANAN BARAT",
+    "districtId": "760315"
+  },
+  {
+    "id": "7603152004",
+    "name": "BUANGIN",
+    "districtId": "760315"
+  },
+  {
+    "id": "7603152005",
+    "name": "BAMBANG BUDA",
+    "districtId": "760315"
+  },
+  {
+    "id": "7603152006",
+    "name": "LEKO",
+    "districtId": "760315"
+  },
+  {
+    "id": "7603152007",
+    "name": "KIRAK",
+    "districtId": "760315"
+  },
+  {
+    "id": "7603152008",
+    "name": "SALUMOKANAN UTARA",
+    "districtId": "760315"
+  },
+  {
+    "id": "7603152009",
+    "name": "SAMPALE",
+    "districtId": "760315"
+  }
+]

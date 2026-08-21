@@ -1,0 +1,82 @@
+[
+  {
+    "id": "6305041001",
+    "name": "RANGDA MALINGKUNG",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305041002",
+    "name": "KUPANG",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305041003",
+    "name": "RANTAU KANAN",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305041004",
+    "name": "RANTAU KIWA",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042005",
+    "name": "KERAMAT",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042006",
+    "name": "ANTASARI",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042007",
+    "name": "JINGAH BABARIS",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042008",
+    "name": "BANUA HANYAR",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042009",
+    "name": "BANUA HALAT KIRI",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042010",
+    "name": "BANUA HALAT KANAN",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042011",
+    "name": "PERINTIS RAYA",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042012",
+    "name": "KAKARAN",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042013",
+    "name": "ANTASARI HILIR",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042014",
+    "name": "LUMBU RAYA",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042015",
+    "name": "BANUA HANYAR HULU",
+    "districtId": "630504"
+  },
+  {
+    "id": "6305042016",
+    "name": "BADAUN",
+    "districtId": "630504"
+  }
+]

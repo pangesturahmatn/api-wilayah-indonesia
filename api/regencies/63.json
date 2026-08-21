@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6301",
+    "name": "KABUPATEN TANAH LAUT",
+    "provinceId": "63"
+  },
+  {
+    "id": "6302",
+    "name": "KABUPATEN KOTABARU",
+    "provinceId": "63"
+  },
+  {
+    "id": "6303",
+    "name": "KABUPATEN BANJAR",
+    "provinceId": "63"
+  },
+  {
+    "id": "6304",
+    "name": "KABUPATEN BARITO KUALA",
+    "provinceId": "63"
+  },
+  {
+    "id": "6305",
+    "name": "KABUPATEN TAPIN",
+    "provinceId": "63"
+  },
+  {
+    "id": "6306",
+    "name": "KABUPATEN HULU SUNGAI SELATAN",
+    "provinceId": "63"
+  },
+  {
+    "id": "6307",
+    "name": "KABUPATEN HULU SUNGAI TENGAH",
+    "provinceId": "63"
+  },
+  {
+    "id": "6308",
+    "name": "KABUPATEN HULU SUNGAI UTARA",
+    "provinceId": "63"
+  },
+  {
+    "id": "6309",
+    "name": "KABUPATEN TABALONG",
+    "provinceId": "63"
+  },
+  {
+    "id": "6310",
+    "name": "KABUPATEN TANAH BUMBU",
+    "provinceId": "63"
+  },
+  {
+    "id": "6311",
+    "name": "KABUPATEN BALANGAN",
+    "provinceId": "63"
+  },
+  {
+    "id": "6371",
+    "name": "KOTA BANJARMASIN",
+    "provinceId": "63"
+  },
+  {
+    "id": "6372",
+    "name": "KOTA BANJARBARU",
+    "provinceId": "63"
+  }
+]

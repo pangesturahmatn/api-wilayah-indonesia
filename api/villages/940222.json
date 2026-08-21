@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9402222001",
+    "name": "NIOGA",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222002",
+    "name": "YONGGI",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222003",
+    "name": "WONGGI",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222004",
+    "name": "WAMBAGALO",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222005",
+    "name": "JIGONIKME",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222006",
+    "name": "MURUWI",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222007",
+    "name": "WUTIME",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222008",
+    "name": "GIBAGA",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222009",
+    "name": "PAPAK",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222010",
+    "name": "WANDURI",
+    "districtId": "940222"
+  },
+  {
+    "id": "9402222011",
+    "name": "WALOM",
+    "districtId": "940222"
+  }
+]

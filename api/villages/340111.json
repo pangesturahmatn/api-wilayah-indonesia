@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3401112001",
+    "name": "KEBONHARJO",
+    "districtId": "340111"
+  },
+  {
+    "id": "3401112002",
+    "name": "BANJARSARI",
+    "districtId": "340111"
+  },
+  {
+    "id": "3401112003",
+    "name": "PURWOHARJO",
+    "districtId": "340111"
+  },
+  {
+    "id": "3401112004",
+    "name": "SIDOHARJO",
+    "districtId": "340111"
+  },
+  {
+    "id": "3401112005",
+    "name": "GERBOSARI",
+    "districtId": "340111"
+  },
+  {
+    "id": "3401112006",
+    "name": "NGARGOSARI",
+    "districtId": "340111"
+  },
+  {
+    "id": "3401112007",
+    "name": "PAGERHARJO",
+    "districtId": "340111"
+  }
+]

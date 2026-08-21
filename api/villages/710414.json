@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7104141001",
+    "name": "MAKATARA",
+    "districtId": "710414"
+  },
+  {
+    "id": "7104141002",
+    "name": "MAKATARA TIMUR",
+    "districtId": "710414"
+  },
+  {
+    "id": "7104142003",
+    "name": "AWIT",
+    "districtId": "710414"
+  },
+  {
+    "id": "7104142004",
+    "name": "AWIT SELATAN",
+    "districtId": "710414"
+  },
+  {
+    "id": "7104142005",
+    "name": "RAE",
+    "districtId": "710414"
+  },
+  {
+    "id": "7104142006",
+    "name": "RAE SELATAN",
+    "districtId": "710414"
+  },
+  {
+    "id": "7104142007",
+    "name": "LOBBO",
+    "districtId": "710414"
+  },
+  {
+    "id": "7104142008",
+    "name": "LOBBO I",
+    "districtId": "710414"
+  }
+]

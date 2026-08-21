@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3312101006",
+    "name": "PAGUTAN",
+    "districtId": "331210"
+  },
+  {
+    "id": "3312101007",
+    "name": "PUNDUHSARI",
+    "districtId": "331210"
+  },
+  {
+    "id": "3312102001",
+    "name": "KEPUHSARI",
+    "districtId": "331210"
+  },
+  {
+    "id": "3312102002",
+    "name": "PIJIHARJO",
+    "districtId": "331210"
+  },
+  {
+    "id": "3312102003",
+    "name": "BERO",
+    "districtId": "331210"
+  },
+  {
+    "id": "3312102004",
+    "name": "GUNUNGAN",
+    "districtId": "331210"
+  },
+  {
+    "id": "3312102005",
+    "name": "KARANGLOR",
+    "districtId": "331210"
+  }
+]

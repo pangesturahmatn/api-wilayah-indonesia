@@ -1,0 +1,27 @@
+[
+  {
+    "id": "911901",
+    "name": "SUPIORI SELATAN",
+    "regencyId": "9119"
+  },
+  {
+    "id": "911902",
+    "name": "SUPIORI UTARA",
+    "regencyId": "9119"
+  },
+  {
+    "id": "911903",
+    "name": "SUPIORI TIMUR",
+    "regencyId": "9119"
+  },
+  {
+    "id": "911904",
+    "name": "KEPULAUAN ARURI",
+    "regencyId": "9119"
+  },
+  {
+    "id": "911905",
+    "name": "SUPIORI BARAT",
+    "regencyId": "9119"
+  }
+]

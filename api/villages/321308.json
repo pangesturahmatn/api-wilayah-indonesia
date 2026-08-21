@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3213082001",
+    "name": "CICADAS",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082002",
+    "name": "KIHIYANG",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082003",
+    "name": "BINONG",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082004",
+    "name": "KEDIRI",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082010",
+    "name": "CITRAJAYA",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082011",
+    "name": "MULYASARI",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082014",
+    "name": "KARANGSARI",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082016",
+    "name": "KARANGWANGI",
+    "districtId": "321308"
+  },
+  {
+    "id": "3213082018",
+    "name": "NANGGERANG",
+    "districtId": "321308"
+  }
+]

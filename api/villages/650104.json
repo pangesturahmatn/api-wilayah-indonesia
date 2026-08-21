@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6501042001",
+    "name": "TANAH KUNING",
+    "districtId": "650104"
+  },
+  {
+    "id": "6501042002",
+    "name": "MANGKUPADI",
+    "districtId": "650104"
+  },
+  {
+    "id": "6501042003",
+    "name": "SAJAU",
+    "districtId": "650104"
+  },
+  {
+    "id": "6501042004",
+    "name": "WONOMULYO",
+    "districtId": "650104"
+  },
+  {
+    "id": "6501042005",
+    "name": "TANJUNG AGUNG",
+    "districtId": "650104"
+  },
+  {
+    "id": "6501042006",
+    "name": "BINAI",
+    "districtId": "650104"
+  },
+  {
+    "id": "6501042007",
+    "name": "SAJAU HILIR",
+    "districtId": "650104"
+  },
+  {
+    "id": "6501042008",
+    "name": "PURA SAJAU",
+    "districtId": "650104"
+  }
+]

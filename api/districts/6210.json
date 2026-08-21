@@ -1,0 +1,62 @@
+[
+  {
+    "id": "621001",
+    "name": "SEPANG",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621002",
+    "name": "KURUN",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621003",
+    "name": "TEWAH",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621004",
+    "name": "KAHAYAN HULU UTARA",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621005",
+    "name": "RUNGAN",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621006",
+    "name": "MANUHING",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621007",
+    "name": "MIHING RAYA",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621008",
+    "name": "DAMANG BATU",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621009",
+    "name": "MIRI MANASA",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621010",
+    "name": "RUNGAN HULU",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621011",
+    "name": "MANUHING RAYA",
+    "regencyId": "6210"
+  },
+  {
+    "id": "621012",
+    "name": "RUNGAN BARAT",
+    "regencyId": "6210"
+  }
+]

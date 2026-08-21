@@ -1,0 +1,27 @@
+[
+  {
+    "id": "5301181001",
+    "name": "BURAEN",
+    "districtId": "530118"
+  },
+  {
+    "id": "5301181002",
+    "name": "SONRAEN",
+    "districtId": "530118"
+  },
+  {
+    "id": "5301182003",
+    "name": "NEKMESE",
+    "districtId": "530118"
+  },
+  {
+    "id": "5301182004",
+    "name": "RETRAEN",
+    "districtId": "530118"
+  },
+  {
+    "id": "5301182005",
+    "name": "SAHRAEN",
+    "districtId": "530118"
+  }
+]

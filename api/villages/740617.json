@@ -1,0 +1,27 @@
+[
+  {
+    "id": "7406172001",
+    "name": "MASALOKA",
+    "districtId": "740617"
+  },
+  {
+    "id": "7406172002",
+    "name": "BATU LAMBURI",
+    "districtId": "740617"
+  },
+  {
+    "id": "7406172003",
+    "name": "MASALOKA SELATAN",
+    "districtId": "740617"
+  },
+  {
+    "id": "7406172004",
+    "name": "MASALOKA TIMUR",
+    "districtId": "740617"
+  },
+  {
+    "id": "7406172005",
+    "name": "MASALOKA BARAT",
+    "districtId": "740617"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7306161009",
+    "name": "BONTORAMBA",
+    "districtId": "730616"
+  },
+  {
+    "id": "7306162001",
+    "name": "SENGKA",
+    "districtId": "730616"
+  },
+  {
+    "id": "7306162002",
+    "name": "TANRARA",
+    "districtId": "730616"
+  },
+  {
+    "id": "7306162003",
+    "name": "TINDANG",
+    "districtId": "730616"
+  },
+  {
+    "id": "7306162005",
+    "name": "BONTOSUNGGU",
+    "districtId": "730616"
+  },
+  {
+    "id": "7306162006",
+    "name": "SALAJANGKI",
+    "districtId": "730616"
+  },
+  {
+    "id": "7306162007",
+    "name": "SALAJO",
+    "districtId": "730616"
+  },
+  {
+    "id": "7306162008",
+    "name": "JIPANG",
+    "districtId": "730616"
+  }
+]

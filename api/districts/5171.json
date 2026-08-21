@@ -1,0 +1,22 @@
+[
+  {
+    "id": "517101",
+    "name": "DENPASAR SELATAN",
+    "regencyId": "5171"
+  },
+  {
+    "id": "517102",
+    "name": "DENPASAR TIMUR",
+    "regencyId": "5171"
+  },
+  {
+    "id": "517103",
+    "name": "DENPASAR BARAT",
+    "regencyId": "5171"
+  },
+  {
+    "id": "517104",
+    "name": "DENPASAR UTARA",
+    "regencyId": "5171"
+  }
+]

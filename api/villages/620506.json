@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6205061015",
+    "name": "LAHEI I",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205061016",
+    "name": "LAHEI II",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062001",
+    "name": "IPU",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062002",
+    "name": "MUKUT",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062014",
+    "name": "MUARA BAKAH",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062017",
+    "name": "JUJU BARU",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062018",
+    "name": "MUARA INU",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062019",
+    "name": "BENGAHON",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062020",
+    "name": "RAHADEN",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062021",
+    "name": "MUARA PARI",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062022",
+    "name": "HARAGANDANG",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062023",
+    "name": "KARENDAN",
+    "districtId": "620506"
+  },
+  {
+    "id": "6205062024",
+    "name": "HURUNG ENEP",
+    "districtId": "620506"
+  }
+]

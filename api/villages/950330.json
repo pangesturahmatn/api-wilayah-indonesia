@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9503302001",
+    "name": "PULDAMA",
+    "districtId": "950330"
+  },
+  {
+    "id": "9503302002",
+    "name": "KASEN",
+    "districtId": "950330"
+  },
+  {
+    "id": "9503302003",
+    "name": "BAKO",
+    "districtId": "950330"
+  },
+  {
+    "id": "9503302004",
+    "name": "BALSEK",
+    "districtId": "950330"
+  },
+  {
+    "id": "9503302005",
+    "name": "MANBOLAK",
+    "districtId": "950330"
+  },
+  {
+    "id": "9503302006",
+    "name": "FAMEK",
+    "districtId": "950330"
+  },
+  {
+    "id": "9503302007",
+    "name": "SEMLU",
+    "districtId": "950330"
+  },
+  {
+    "id": "9503302008",
+    "name": "BARU",
+    "districtId": "950330"
+  }
+]

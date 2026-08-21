@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9502012001",
+    "name": "KABIDING",
+    "districtId": "950201"
+  },
+  {
+    "id": "9502012002",
+    "name": "ALDOM",
+    "districtId": "950201"
+  },
+  {
+    "id": "9502012003",
+    "name": "KUTDOL",
+    "districtId": "950201"
+  },
+  {
+    "id": "9502012004",
+    "name": "POLSAM",
+    "districtId": "950201"
+  },
+  {
+    "id": "9502012005",
+    "name": "AKMAKOT",
+    "districtId": "950201"
+  },
+  {
+    "id": "9502012006",
+    "name": "MABILABOL",
+    "districtId": "950201"
+  },
+  {
+    "id": "9502012007",
+    "name": "BUNAMDOL",
+    "districtId": "950201"
+  },
+  {
+    "id": "9502012008",
+    "name": "MOLBIB SILIBIB",
+    "districtId": "950201"
+  }
+]

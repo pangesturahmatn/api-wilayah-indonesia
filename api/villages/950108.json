@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9501082001",
+    "name": "WOLO",
+    "districtId": "950108"
+  },
+  {
+    "id": "9501082002",
+    "name": "KUKURIMA",
+    "districtId": "950108"
+  },
+  {
+    "id": "9501082003",
+    "name": "PIRAMBOT",
+    "districtId": "950108"
+  },
+  {
+    "id": "9501082004",
+    "name": "TEGABAGA",
+    "districtId": "950108"
+  },
+  {
+    "id": "9501082005",
+    "name": "WOLLO TIMUR",
+    "districtId": "950108"
+  },
+  {
+    "id": "9501082006",
+    "name": "ALUGI",
+    "districtId": "950108"
+  },
+  {
+    "id": "9501082007",
+    "name": "WUNAN",
+    "districtId": "950108"
+  },
+  {
+    "id": "9501082008",
+    "name": "WODLOMA",
+    "districtId": "950108"
+  }
+]

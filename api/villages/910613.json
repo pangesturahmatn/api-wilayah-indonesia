@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9106132001",
+    "name": "ASUR",
+    "districtId": "910613"
+  },
+  {
+    "id": "9106132002",
+    "name": "BOSNABRAIDI",
+    "districtId": "910613"
+  },
+  {
+    "id": "9106132003",
+    "name": "WASORI",
+    "districtId": "910613"
+  },
+  {
+    "id": "9106132004",
+    "name": "SOOR",
+    "districtId": "910613"
+  },
+  {
+    "id": "9106132005",
+    "name": "KARMON",
+    "districtId": "910613"
+  },
+  {
+    "id": "9106132006",
+    "name": "FANINDI",
+    "districtId": "910613"
+  },
+  {
+    "id": "9106132007",
+    "name": "MADIRAI",
+    "districtId": "910613"
+  },
+  {
+    "id": "9106132008",
+    "name": "INDAWI",
+    "districtId": "910613"
+  }
+]

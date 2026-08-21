@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1271091001",
+    "name": "AMPLAS",
+    "districtId": "127109"
+  },
+  {
+    "id": "1271091002",
+    "name": "SITIREJO II",
+    "districtId": "127109"
+  },
+  {
+    "id": "1271091003",
+    "name": "SITIREJO III",
+    "districtId": "127109"
+  },
+  {
+    "id": "1271091004",
+    "name": "HARJOSARI I",
+    "districtId": "127109"
+  },
+  {
+    "id": "1271091005",
+    "name": "HARJOSARI II",
+    "districtId": "127109"
+  },
+  {
+    "id": "1271091006",
+    "name": "TIMBANG DELI",
+    "districtId": "127109"
+  },
+  {
+    "id": "1271091007",
+    "name": "BANGUN MULIA",
+    "districtId": "127109"
+  }
+]

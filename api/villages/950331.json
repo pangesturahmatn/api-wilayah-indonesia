@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9503312001",
+    "name": "ENDOMEN",
+    "districtId": "950331"
+  },
+  {
+    "id": "9503312002",
+    "name": "OKLOMA",
+    "districtId": "950331"
+  },
+  {
+    "id": "9503312003",
+    "name": "DELON",
+    "districtId": "950331"
+  },
+  {
+    "id": "9503312004",
+    "name": "SURON",
+    "districtId": "950331"
+  },
+  {
+    "id": "9503312005",
+    "name": "SENTUL",
+    "districtId": "950331"
+  },
+  {
+    "id": "9503312006",
+    "name": "GIDOMEN",
+    "districtId": "950331"
+  },
+  {
+    "id": "9503312007",
+    "name": "GALSIN",
+    "districtId": "950331"
+  },
+  {
+    "id": "9503312008",
+    "name": "KOUWET",
+    "districtId": "950331"
+  }
+]

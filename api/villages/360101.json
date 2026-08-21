@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3601012001",
+    "name": "SUMBERJAYA",
+    "districtId": "360101"
+  },
+  {
+    "id": "3601012002",
+    "name": "KERTAJAYA",
+    "districtId": "360101"
+  },
+  {
+    "id": "3601012003",
+    "name": "KERTAMUKTI",
+    "districtId": "360101"
+  },
+  {
+    "id": "3601012004",
+    "name": "TUNGGALJAYA",
+    "districtId": "360101"
+  },
+  {
+    "id": "3601012005",
+    "name": "CIGORONDONG",
+    "districtId": "360101"
+  },
+  {
+    "id": "3601012006",
+    "name": "TAMANJAYA",
+    "districtId": "360101"
+  },
+  {
+    "id": "3601012007",
+    "name": "UJUNGJAYA",
+    "districtId": "360101"
+  }
+]

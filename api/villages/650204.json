@@ -1,0 +1,27 @@
+[
+  {
+    "id": "6502042001",
+    "name": "DATA DIAN",
+    "districtId": "650204"
+  },
+  {
+    "id": "6502042002",
+    "name": "LONG PIPA",
+    "districtId": "650204"
+  },
+  {
+    "id": "6502042003",
+    "name": "LONG SULE",
+    "districtId": "650204"
+  },
+  {
+    "id": "6502042004",
+    "name": "SUNGAI ANAI",
+    "districtId": "650204"
+  },
+  {
+    "id": "6502042005",
+    "name": "LONG METUN",
+    "districtId": "650204"
+  }
+]

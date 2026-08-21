@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1802132001",
+    "name": "GUNUNG BATIN UDIK",
+    "districtId": "180213"
+  },
+  {
+    "id": "1802132002",
+    "name": "GUNUNG BATIN ILIR",
+    "districtId": "180213"
+  },
+  {
+    "id": "1802132003",
+    "name": "GUNUNG BATIN BARU",
+    "districtId": "180213"
+  },
+  {
+    "id": "1802132004",
+    "name": "GUNUNG AGUNG",
+    "districtId": "180213"
+  },
+  {
+    "id": "1802132005",
+    "name": "BANDAR AGUNG",
+    "districtId": "180213"
+  },
+  {
+    "id": "1802132006",
+    "name": "BANDAR SAKTI",
+    "districtId": "180213"
+  },
+  {
+    "id": "1802132007",
+    "name": "TANJUNG ANOM",
+    "districtId": "180213"
+  }
+]

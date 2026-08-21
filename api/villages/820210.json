@@ -1,0 +1,32 @@
+[
+  {
+    "id": "8202102001",
+    "name": "SAKAM",
+    "districtId": "820210"
+  },
+  {
+    "id": "8202102002",
+    "name": "NURSIFA",
+    "districtId": "820210"
+  },
+  {
+    "id": "8202102003",
+    "name": "DAMULI",
+    "districtId": "820210"
+  },
+  {
+    "id": "8202102004",
+    "name": "PENITI",
+    "districtId": "820210"
+  },
+  {
+    "id": "8202102005",
+    "name": "MASURE",
+    "districtId": "820210"
+  },
+  {
+    "id": "8202102006",
+    "name": "PALO",
+    "districtId": "820210"
+  }
+]

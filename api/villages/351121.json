@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3511212001",
+    "name": "TAMAN",
+    "districtId": "351121"
+  },
+  {
+    "id": "3511212002",
+    "name": "GENTONG",
+    "districtId": "351121"
+  },
+  {
+    "id": "3511212003",
+    "name": "KEMUNINGAN",
+    "districtId": "351121"
+  },
+  {
+    "id": "3511212004",
+    "name": "TREBUNGAN",
+    "districtId": "351121"
+  },
+  {
+    "id": "3511212005",
+    "name": "SUMBERKOKAP",
+    "districtId": "351121"
+  },
+  {
+    "id": "3511212006",
+    "name": "PAGUAN",
+    "districtId": "351121"
+  },
+  {
+    "id": "3511212007",
+    "name": "KRETEK",
+    "districtId": "351121"
+  }
+]

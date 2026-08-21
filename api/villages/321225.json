@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3212252001",
+    "name": "BANTARWARU",
+    "districtId": "321225"
+  },
+  {
+    "id": "3212252002",
+    "name": "SANCA",
+    "districtId": "321225"
+  },
+  {
+    "id": "3212252003",
+    "name": "MEKARJAYA",
+    "districtId": "321225"
+  },
+  {
+    "id": "3212252004",
+    "name": "GANTAR",
+    "districtId": "321225"
+  },
+  {
+    "id": "3212252005",
+    "name": "SITURAJA",
+    "districtId": "321225"
+  },
+  {
+    "id": "3212252006",
+    "name": "BALAREJA",
+    "districtId": "321225"
+  },
+  {
+    "id": "3212252007",
+    "name": "MEKARWARU",
+    "districtId": "321225"
+  }
+]

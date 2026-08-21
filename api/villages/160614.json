@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1606142001",
+    "name": "SUKA MAJU",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142002",
+    "name": "LETANG",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142003",
+    "name": "SUPAT",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142004",
+    "name": "BABAT BANYUASIN",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142005",
+    "name": "TANJUNG KERANG",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142006",
+    "name": "LANGKAP",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142007",
+    "name": "GAJAH MATI",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142008",
+    "name": "TENGGULANG JAYA",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142009",
+    "name": "BANDAR TENGGULANG",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142010",
+    "name": "SUMBER JAYA",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142011",
+    "name": "TENGGULANG BARU",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142012",
+    "name": "SUPAT BARAT",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142013",
+    "name": "SUPAT TIMUR",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142014",
+    "name": "SERATUS LAPAN",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142015",
+    "name": "BABAT RAMBA JAYA",
+    "districtId": "160614"
+  },
+  {
+    "id": "1606142016",
+    "name": "GAJAH MUDA",
+    "districtId": "160614"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1509092001",
+    "name": "MUARA KILIS",
+    "districtId": "150909"
+  },
+  {
+    "id": "1509092002",
+    "name": "PENAPALAN",
+    "districtId": "150909"
+  },
+  {
+    "id": "1509092003",
+    "name": "MENGUPEH",
+    "districtId": "150909"
+  },
+  {
+    "id": "1509092004",
+    "name": "RANTAU API",
+    "districtId": "150909"
+  },
+  {
+    "id": "1509092005",
+    "name": "LUBUK MANDARSAH",
+    "districtId": "150909"
+  },
+  {
+    "id": "1509092006",
+    "name": "LUBUK MANDARSAH ULU",
+    "districtId": "150909"
+  }
+]

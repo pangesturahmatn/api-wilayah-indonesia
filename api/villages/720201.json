@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7202011001",
+    "name": "MOENGKO LAMA",
+    "districtId": "720201"
+  },
+  {
+    "id": "7202011002",
+    "name": "MOENGKO BARU",
+    "districtId": "720201"
+  },
+  {
+    "id": "7202011003",
+    "name": "KAYAMANYA",
+    "districtId": "720201"
+  },
+  {
+    "id": "7202011007",
+    "name": "GEBANGREJO",
+    "districtId": "720201"
+  },
+  {
+    "id": "7202011016",
+    "name": "GEBANGREJO TIMUR",
+    "districtId": "720201"
+  },
+  {
+    "id": "7202011017",
+    "name": "GEBANGREJO BARAT",
+    "districtId": "720201"
+  },
+  {
+    "id": "7202011018",
+    "name": "KAYAMANYA SENTRAL",
+    "districtId": "720201"
+  }
+]

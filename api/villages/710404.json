@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7104042006",
+    "name": "ESSANG",
+    "districtId": "710404"
+  },
+  {
+    "id": "7104042007",
+    "name": "LALUE",
+    "districtId": "710404"
+  },
+  {
+    "id": "7104042008",
+    "name": "BULUDE",
+    "districtId": "710404"
+  },
+  {
+    "id": "7104042016",
+    "name": "MARIRIK",
+    "districtId": "710404"
+  },
+  {
+    "id": "7104042018",
+    "name": "ESSANG SELATAN",
+    "districtId": "710404"
+  },
+  {
+    "id": "7104042019",
+    "name": "BULUDE SELATAN",
+    "districtId": "710404"
+  },
+  {
+    "id": "7104042020",
+    "name": "LALUE TENGAH",
+    "districtId": "710404"
+  },
+  {
+    "id": "7104042021",
+    "name": "LALUE UTARA",
+    "districtId": "710404"
+  }
+]

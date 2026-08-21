@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6102011006",
+    "name": "TANJUNG",
+    "districtId": "610201"
+  },
+  {
+    "id": "6102011007",
+    "name": "TENGAH",
+    "districtId": "610201"
+  },
+  {
+    "id": "6102011009",
+    "name": "TERUSAN",
+    "districtId": "610201"
+  },
+  {
+    "id": "6102012001",
+    "name": "SENGKUBANG",
+    "districtId": "610201"
+  },
+  {
+    "id": "6102012002",
+    "name": "PENIBUNG",
+    "districtId": "610201"
+  },
+  {
+    "id": "6102012003",
+    "name": "PASIR",
+    "districtId": "610201"
+  },
+  {
+    "id": "6102012013",
+    "name": "KUALA SECAPAH",
+    "districtId": "610201"
+  },
+  {
+    "id": "6102012015",
+    "name": "MALIKIAN",
+    "districtId": "610201"
+  }
+]

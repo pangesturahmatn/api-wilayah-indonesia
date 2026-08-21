@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5311011001",
+    "name": "KAMBAJAWA",
+    "districtId": "531101"
+  },
+  {
+    "id": "5311011002",
+    "name": "HAMBALA",
+    "districtId": "531101"
+  },
+  {
+    "id": "5311011003",
+    "name": "MATAWAI",
+    "districtId": "531101"
+  },
+  {
+    "id": "5311011004",
+    "name": "KAMALAPUTI",
+    "districtId": "531101"
+  },
+  {
+    "id": "5311012012",
+    "name": "LUKUKAMARU",
+    "districtId": "531101"
+  },
+  {
+    "id": "5311012013",
+    "name": "MBATAKAPIDU",
+    "districtId": "531101"
+  },
+  {
+    "id": "5311012014",
+    "name": "PAMBOTANDJARA",
+    "districtId": "531101"
+  }
+]

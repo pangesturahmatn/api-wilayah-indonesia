@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1208251012",
+    "name": "SARIBU DOLOK",
+    "districtId": "120825"
+  },
+  {
+    "id": "1208252003",
+    "name": "BANGUN MARIAH",
+    "districtId": "120825"
+  },
+  {
+    "id": "1208252004",
+    "name": "PURBA SINOMBAH",
+    "districtId": "120825"
+  },
+  {
+    "id": "1208252006",
+    "name": "PURBA TUA",
+    "districtId": "120825"
+  },
+  {
+    "id": "1208252009",
+    "name": "PURBA TUA BARU",
+    "districtId": "120825"
+  },
+  {
+    "id": "1208252014",
+    "name": "SINAR BARU",
+    "districtId": "120825"
+  },
+  {
+    "id": "1208252016",
+    "name": "PURBA TUA ETEK",
+    "districtId": "120825"
+  }
+]

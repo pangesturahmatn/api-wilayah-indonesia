@@ -1,0 +1,117 @@
+[
+  {
+    "id": "1101",
+    "name": "KABUPATEN ACEH SELATAN",
+    "provinceId": "11"
+  },
+  {
+    "id": "1102",
+    "name": "KABUPATEN ACEH TENGGARA",
+    "provinceId": "11"
+  },
+  {
+    "id": "1103",
+    "name": "KABUPATEN ACEH TIMUR",
+    "provinceId": "11"
+  },
+  {
+    "id": "1104",
+    "name": "KABUPATEN ACEH TENGAH",
+    "provinceId": "11"
+  },
+  {
+    "id": "1105",
+    "name": "KABUPATEN ACEH BARAT",
+    "provinceId": "11"
+  },
+  {
+    "id": "1106",
+    "name": "KABUPATEN ACEH BESAR",
+    "provinceId": "11"
+  },
+  {
+    "id": "1107",
+    "name": "KABUPATEN PIDIE",
+    "provinceId": "11"
+  },
+  {
+    "id": "1108",
+    "name": "KABUPATEN ACEH UTARA",
+    "provinceId": "11"
+  },
+  {
+    "id": "1109",
+    "name": "KABUPATEN SIMEULUE",
+    "provinceId": "11"
+  },
+  {
+    "id": "1110",
+    "name": "KABUPATEN ACEH SINGKIL",
+    "provinceId": "11"
+  },
+  {
+    "id": "1111",
+    "name": "KABUPATEN BIREUEN",
+    "provinceId": "11"
+  },
+  {
+    "id": "1112",
+    "name": "KABUPATEN ACEH BARAT DAYA",
+    "provinceId": "11"
+  },
+  {
+    "id": "1113",
+    "name": "KABUPATEN GAYO LUES",
+    "provinceId": "11"
+  },
+  {
+    "id": "1114",
+    "name": "KABUPATEN ACEH JAYA",
+    "provinceId": "11"
+  },
+  {
+    "id": "1115",
+    "name": "KABUPATEN NAGAN RAYA",
+    "provinceId": "11"
+  },
+  {
+    "id": "1116",
+    "name": "KABUPATEN ACEH TAMIANG",
+    "provinceId": "11"
+  },
+  {
+    "id": "1117",
+    "name": "KABUPATEN BENER MERIAH",
+    "provinceId": "11"
+  },
+  {
+    "id": "1118",
+    "name": "KABUPATEN PIDIE JAYA",
+    "provinceId": "11"
+  },
+  {
+    "id": "1171",
+    "name": "KOTA BANDA ACEH",
+    "provinceId": "11"
+  },
+  {
+    "id": "1172",
+    "name": "KOTA SABANG",
+    "provinceId": "11"
+  },
+  {
+    "id": "1173",
+    "name": "KOTA LHOKSEUMAWE",
+    "provinceId": "11"
+  },
+  {
+    "id": "1174",
+    "name": "KOTA LANGSA",
+    "provinceId": "11"
+  },
+  {
+    "id": "1175",
+    "name": "KOTA SUBULUSSALAM",
+    "provinceId": "11"
+  }
+]

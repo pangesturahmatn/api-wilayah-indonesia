@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1802071002",
+    "name": "BANDAR JAYA TIMUR",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802071003",
+    "name": "BANDAR JAYA BARAT",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802071004",
+    "name": "YUKUM JAYA",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802072001",
+    "name": "ADI JAYA",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802072005",
+    "name": "INDRA PUTRA SUBING",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802072006",
+    "name": "KARANG ENDAH",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802072007",
+    "name": "NAMBAH DADI",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802072008",
+    "name": "ONO HARJO",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802072009",
+    "name": "TERBANGGI BESAR",
+    "districtId": "180207"
+  },
+  {
+    "id": "1802072010",
+    "name": "PONCOWATI",
+    "districtId": "180207"
+  }
+]

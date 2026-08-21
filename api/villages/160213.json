@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1602132005",
+    "name": "TEBING SULUH",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132006",
+    "name": "CAHYA BUMI",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132007",
+    "name": "KUTAPANDAN",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132008",
+    "name": "CAHAYA MAJU",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132009",
+    "name": "BUMIAGUNG",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132010",
+    "name": "SUMBERAGUNG",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132011",
+    "name": "TUGUMULYO",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132013",
+    "name": "DABUK REJO",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132014",
+    "name": "SUKA MULYA",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132015",
+    "name": "BUMI ARJO",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132016",
+    "name": "TULUNG HARAPAN",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132017",
+    "name": "KEPAYANG",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132025",
+    "name": "TUGU JAYA",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132026",
+    "name": "TUGU AGUNG",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132027",
+    "name": "SINDANG SARI",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132028",
+    "name": "MEKAR JAYA",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132034",
+    "name": "BUMIARJO MAKMUR",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132035",
+    "name": "CAHAYA MAKMUR",
+    "districtId": "160213"
+  },
+  {
+    "id": "1602132036",
+    "name": "SUMBER MAKMUR",
+    "districtId": "160213"
+  }
+]

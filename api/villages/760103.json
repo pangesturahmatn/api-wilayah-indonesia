@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7601031001",
+    "name": "BARAS",
+    "districtId": "760103"
+  },
+  {
+    "id": "7601032002",
+    "name": "BALANTI",
+    "districtId": "760103"
+  },
+  {
+    "id": "7601032003",
+    "name": "MOTU",
+    "districtId": "760103"
+  },
+  {
+    "id": "7601032012",
+    "name": "BULU PARIGI",
+    "districtId": "760103"
+  },
+  {
+    "id": "7601032013",
+    "name": "TOWONI",
+    "districtId": "760103"
+  },
+  {
+    "id": "7601032016",
+    "name": "KASANO",
+    "districtId": "760103"
+  }
+]

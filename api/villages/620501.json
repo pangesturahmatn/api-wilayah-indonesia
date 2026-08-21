@@ -1,0 +1,52 @@
+[
+  {
+    "id": "6205011001",
+    "name": "MONTALLAT I",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205011002",
+    "name": "MONTALLAT II",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205011003",
+    "name": "TUMPUNG LAUNG I",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205011004",
+    "name": "TUMPUNG LAUNG II",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205012005",
+    "name": "SIKAN",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205012006",
+    "name": "RUBEI",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205012007",
+    "name": "PEPAS",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205012008",
+    "name": "RUJI",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205012009",
+    "name": "PARING LAHUNG",
+    "districtId": "620501"
+  },
+  {
+    "id": "6205012010",
+    "name": "KAMAWEN",
+    "districtId": "620501"
+  }
+]

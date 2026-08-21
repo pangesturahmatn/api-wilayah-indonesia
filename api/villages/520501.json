@@ -1,0 +1,72 @@
+[
+  {
+    "id": "5205011001",
+    "name": "BADA",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205011002",
+    "name": "BALI",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205011003",
+    "name": "POTU",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205011004",
+    "name": "KARIJAWA",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205011005",
+    "name": "DORA TANGGA",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205011006",
+    "name": "KANDAI I",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012008",
+    "name": "KATUA",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012009",
+    "name": "KARAMABURA",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012010",
+    "name": "MBAWI",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012011",
+    "name": "DORE BARA",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012012",
+    "name": "KAREKE",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012013",
+    "name": "MANGGE NAE",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012014",
+    "name": "MANGGEASI",
+    "districtId": "520501"
+  },
+  {
+    "id": "5205012015",
+    "name": "SORI SAKOLO",
+    "districtId": "520501"
+  }
+]

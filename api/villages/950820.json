@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9508202001",
+    "name": "BIRIPEM",
+    "districtId": "950820"
+  },
+  {
+    "id": "9508202002",
+    "name": "DAKBRI",
+    "districtId": "950820"
+  },
+  {
+    "id": "9508202003",
+    "name": "ABUALAK",
+    "districtId": "950820"
+  },
+  {
+    "id": "9508202004",
+    "name": "URUGOM",
+    "districtId": "950820"
+  },
+  {
+    "id": "9508202005",
+    "name": "AREA",
+    "districtId": "950820"
+  },
+  {
+    "id": "9508202006",
+    "name": "WUMAGA",
+    "districtId": "950820"
+  },
+  {
+    "id": "9508202007",
+    "name": "GULAMA",
+    "districtId": "950820"
+  },
+  {
+    "id": "9508202008",
+    "name": "KIGAM",
+    "districtId": "950820"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3510102001",
+    "name": "TEGALHARJO",
+    "districtId": "351010"
+  },
+  {
+    "id": "3510102002",
+    "name": "SEPANJANG",
+    "districtId": "351010"
+  },
+  {
+    "id": "3510102003",
+    "name": "KARANGHARJO",
+    "districtId": "351010"
+  },
+  {
+    "id": "3510102004",
+    "name": "TULUNGREJO",
+    "districtId": "351010"
+  },
+  {
+    "id": "3510102005",
+    "name": "SUMBERGONDO",
+    "districtId": "351010"
+  },
+  {
+    "id": "3510102006",
+    "name": "BUMIHARJO",
+    "districtId": "351010"
+  },
+  {
+    "id": "3510102007",
+    "name": "MARGOMULYO",
+    "districtId": "351010"
+  }
+]

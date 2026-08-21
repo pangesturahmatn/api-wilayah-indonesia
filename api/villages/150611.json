@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1506111001",
+    "name": "BRAM ITAM KIRI",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112002",
+    "name": "BRAM ITAM KANAN",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112003",
+    "name": "TANJUNG SENJULANG",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112004",
+    "name": "PEMBENGIS",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112005",
+    "name": "BRAM ITAM RAYA",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112006",
+    "name": "PANTAI GADING",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112007",
+    "name": "JATI EMAS",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112008",
+    "name": "KEMUNING",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112009",
+    "name": "MEKAR TANJUNG",
+    "districtId": "150611"
+  },
+  {
+    "id": "1506112010",
+    "name": "SEMAU",
+    "districtId": "150611"
+  }
+]

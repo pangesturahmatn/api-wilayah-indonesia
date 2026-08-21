@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1407011010",
+    "name": "TELUKMERBAU",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012002",
+    "name": "TANJUNGLEBAN",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012003",
+    "name": "SUNGAIKUBU",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012004",
+    "name": "RANTAU PANJANG KANAN",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012012",
+    "name": "TELUKPIYAI",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012013",
+    "name": "SUNGAISEGAJAH",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012015",
+    "name": "SEI SEGAJAH MAKMUR",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012020",
+    "name": "TELUKPIYAI PESISIR",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012021",
+    "name": "SUNGAIKUBU HULU",
+    "districtId": "140701"
+  },
+  {
+    "id": "1407012022",
+    "name": "SUNGAI SEGAJAH JAYA",
+    "districtId": "140701"
+  }
+]

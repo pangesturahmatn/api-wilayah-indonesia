@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9507052001",
+    "name": "DIMBA",
+    "districtId": "950705"
+  },
+  {
+    "id": "9507052002",
+    "name": "YUGWA",
+    "districtId": "950705"
+  },
+  {
+    "id": "9507052003",
+    "name": "MAGEGOBAK",
+    "districtId": "950705"
+  },
+  {
+    "id": "9507052004",
+    "name": "NONGOPNAGE",
+    "districtId": "950705"
+  },
+  {
+    "id": "9507052005",
+    "name": "WENGENAMBUR",
+    "districtId": "950705"
+  },
+  {
+    "id": "9507052006",
+    "name": "WAWIRAGI",
+    "districtId": "950705"
+  },
+  {
+    "id": "9507052007",
+    "name": "MEWILANGUN",
+    "districtId": "950705"
+  },
+  {
+    "id": "9507052008",
+    "name": "TALIBARENAK",
+    "districtId": "950705"
+  }
+]

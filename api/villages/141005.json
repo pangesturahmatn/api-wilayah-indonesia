@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1410051001",
+    "name": "TELUK BELITUNG",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052002",
+    "name": "MERANTI BUNTING",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052003",
+    "name": "LUKIT",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052004",
+    "name": "BAGAN MELIBUR",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052018",
+    "name": "PELANTAI",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052019",
+    "name": "TANJUNG KULIM",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052021",
+    "name": "MEKAR SARI",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052023",
+    "name": "MAYANG SARI",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052026",
+    "name": "SUNGAI ANAK KAMAL",
+    "districtId": "141005"
+  },
+  {
+    "id": "1410052027",
+    "name": "SUNGAI TENGAH",
+    "districtId": "141005"
+  }
+]

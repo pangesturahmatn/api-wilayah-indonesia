@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3206392001",
+    "name": "CIPONDOK",
+    "districtId": "320639"
+  },
+  {
+    "id": "3206392002",
+    "name": "SUKAMENAK",
+    "districtId": "320639"
+  },
+  {
+    "id": "3206392003",
+    "name": "SUKARATU",
+    "districtId": "320639"
+  },
+  {
+    "id": "3206392004",
+    "name": "BANJARSARI",
+    "districtId": "320639"
+  },
+  {
+    "id": "3206392005",
+    "name": "TANJUNGSARI",
+    "districtId": "320639"
+  },
+  {
+    "id": "3206392006",
+    "name": "SUKAPANCAR",
+    "districtId": "320639"
+  },
+  {
+    "id": "3206392007",
+    "name": "SUKARESIK",
+    "districtId": "320639"
+  },
+  {
+    "id": "3206392008",
+    "name": "MARGAMULYA",
+    "districtId": "320639"
+  }
+]

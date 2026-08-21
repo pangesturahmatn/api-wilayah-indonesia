@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1223031001",
+    "name": "KAMPUNG MESJID",
+    "districtId": "122303"
+  },
+  {
+    "id": "1223032002",
+    "name": "KUALA BANGKA",
+    "districtId": "122303"
+  },
+  {
+    "id": "1223032003",
+    "name": "SEI SENTANG",
+    "districtId": "122303"
+  },
+  {
+    "id": "1223032004",
+    "name": "TELUK PIAI",
+    "districtId": "122303"
+  },
+  {
+    "id": "1223032005",
+    "name": "TANJUNG MANGEDAR",
+    "districtId": "122303"
+  },
+  {
+    "id": "1223032006",
+    "name": "TELUK BINJAI",
+    "districtId": "122303"
+  },
+  {
+    "id": "1223032007",
+    "name": "SEI APUNG",
+    "districtId": "122303"
+  }
+]

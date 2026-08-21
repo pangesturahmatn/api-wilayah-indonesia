@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3601102001",
+    "name": "MEKARSARI",
+    "districtId": "360110"
+  },
+  {
+    "id": "3601102002",
+    "name": "CIJAKAN",
+    "districtId": "360110"
+  },
+  {
+    "id": "3601102003",
+    "name": "GEREDUG",
+    "districtId": "360110"
+  },
+  {
+    "id": "3601102004",
+    "name": "BOJONG",
+    "districtId": "360110"
+  },
+  {
+    "id": "3601102005",
+    "name": "BANYUMAS",
+    "districtId": "360110"
+  },
+  {
+    "id": "3601102006",
+    "name": "CITUMENGGUNG",
+    "districtId": "360110"
+  },
+  {
+    "id": "3601102007",
+    "name": "MANGGUNGJAYA",
+    "districtId": "360110"
+  },
+  {
+    "id": "3601102008",
+    "name": "CAHAYAMEKAR",
+    "districtId": "360110"
+  }
+]

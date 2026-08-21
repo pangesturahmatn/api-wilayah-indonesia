@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1971071001",
+    "name": "PASAR PADI",
+    "districtId": "197107"
+  },
+  {
+    "id": "1971071002",
+    "name": "BATU INTAN",
+    "districtId": "197107"
+  },
+  {
+    "id": "1971071003",
+    "name": "BUKIT BESAR",
+    "districtId": "197107"
+  },
+  {
+    "id": "1971071004",
+    "name": "SRIWIJAYA",
+    "districtId": "197107"
+  },
+  {
+    "id": "1971071005",
+    "name": "SEMABUNG BARU",
+    "districtId": "197107"
+  }
+]

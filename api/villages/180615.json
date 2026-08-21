@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1806152001",
+    "name": "DATARAJAN",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152002",
+    "name": "GUNUNG TIGA",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152003",
+    "name": "KARANG REJO",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152004",
+    "name": "PAGAR ALAM ULU BELU",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152005",
+    "name": "MUARA DUA ULU BELU",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152006",
+    "name": "NGARIP",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152007",
+    "name": "PENANTIAN ULU BELU",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152008",
+    "name": "GUNUNG SARI",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152009",
+    "name": "ULU SEMONG",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152010",
+    "name": "SIRNA GALIH",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152011",
+    "name": "REJO SARI",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152012",
+    "name": "SUKAMAJU",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152013",
+    "name": "TANJUNG BARU",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152014",
+    "name": "SINAR BANTEN",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152015",
+    "name": "AIR ABANG",
+    "districtId": "180615"
+  },
+  {
+    "id": "1806152016",
+    "name": "PETAY KAYU",
+    "districtId": "180615"
+  }
+]

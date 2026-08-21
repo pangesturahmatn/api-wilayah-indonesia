@@ -1,0 +1,57 @@
+[
+  {
+    "id": "3509092001",
+    "name": "CURAHKALONG",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092002",
+    "name": "GAMBIRONO",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092003",
+    "name": "BANGSALSARI",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092004",
+    "name": "TUGUSARI",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092005",
+    "name": "KARANGSONO",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092006",
+    "name": "SUKOREJO",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092007",
+    "name": "LANGKAP",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092008",
+    "name": "TISNOGAMBAR",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092009",
+    "name": "PETUNG",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092010",
+    "name": "BANJARSARI",
+    "districtId": "350909"
+  },
+  {
+    "id": "3509092011",
+    "name": "BADEAN",
+    "districtId": "350909"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1403101001",
+    "name": "BATU PANJANG",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403101002",
+    "name": "PERGAM",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403101003",
+    "name": "TERKUL",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403101004",
+    "name": "TANJUNG KAPAL",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102005",
+    "name": "SUNGAI CINGAM",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102006",
+    "name": "TELUK LECAH",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102007",
+    "name": "MAKERUH",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102008",
+    "name": "HUTAN PANJANG",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102009",
+    "name": "PANGKALAN NYIRIH",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102010",
+    "name": "SUKARJO MESIM",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102011",
+    "name": "DARUL AMAN",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102012",
+    "name": "PARIT KEBUMEN",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102013",
+    "name": "SRI TANJUNG",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102014",
+    "name": "PANCUR JAYA",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102015",
+    "name": "PANGKALAN PINANG",
+    "districtId": "140310"
+  },
+  {
+    "id": "1403102016",
+    "name": "DUNGUN BARU",
+    "districtId": "140310"
+  }
+]

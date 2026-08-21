@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3201402001",
+    "name": "TAPOS I",
+    "districtId": "320140"
+  },
+  {
+    "id": "3201402002",
+    "name": "TAPOS II",
+    "districtId": "320140"
+  },
+  {
+    "id": "3201402003",
+    "name": "CIBITUNG TENGAH",
+    "districtId": "320140"
+  },
+  {
+    "id": "3201402004",
+    "name": "SITUDAUN",
+    "districtId": "320140"
+  },
+  {
+    "id": "3201402005",
+    "name": "CINANGNENG",
+    "districtId": "320140"
+  },
+  {
+    "id": "3201402006",
+    "name": "GUNUNG MALANG",
+    "districtId": "320140"
+  },
+  {
+    "id": "3201402007",
+    "name": "GUNUNG MULYA",
+    "districtId": "320140"
+  }
+]

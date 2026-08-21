@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5204052001",
+    "name": "LUAR",
+    "districtId": "520405"
+  },
+  {
+    "id": "5204052002",
+    "name": "BARU",
+    "districtId": "520405"
+  },
+  {
+    "id": "5204052003",
+    "name": "KALIMANGO",
+    "districtId": "520405"
+  },
+  {
+    "id": "5204052004",
+    "name": "MARENTE",
+    "districtId": "520405"
+  },
+  {
+    "id": "5204052005",
+    "name": "JURAN ALAS",
+    "districtId": "520405"
+  },
+  {
+    "id": "5204052006",
+    "name": "DALAM",
+    "districtId": "520405"
+  },
+  {
+    "id": "5204052007",
+    "name": "PULAU BUNGIN",
+    "districtId": "520405"
+  },
+  {
+    "id": "5204052012",
+    "name": "LABUHAN ALAS",
+    "districtId": "520405"
+  }
+]

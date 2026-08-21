@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9103",
+    "name": "KABUPATEN JAYAPURA",
+    "provinceId": "91"
+  },
+  {
+    "id": "9105",
+    "name": "KABUPATEN KEPULAUAN YAPEN",
+    "provinceId": "91"
+  },
+  {
+    "id": "9106",
+    "name": "KABUPATEN BIAK NUMFOR",
+    "provinceId": "91"
+  },
+  {
+    "id": "9110",
+    "name": "KABUPATEN SARMI",
+    "provinceId": "91"
+  },
+  {
+    "id": "9111",
+    "name": "KABUPATEN KEEROM",
+    "provinceId": "91"
+  },
+  {
+    "id": "9115",
+    "name": "KABUPATEN WAROPEN",
+    "provinceId": "91"
+  },
+  {
+    "id": "9119",
+    "name": "KABUPATEN SUPIORI",
+    "provinceId": "91"
+  },
+  {
+    "id": "9120",
+    "name": "KABUPATEN MAMBERAMO RAYA",
+    "provinceId": "91"
+  },
+  {
+    "id": "9171",
+    "name": "KOTA JAYAPURA",
+    "provinceId": "91"
+  }
+]

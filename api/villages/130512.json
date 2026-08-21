@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1305122001",
+    "name": "KOTO BARU",
+    "districtId": "130512"
+  },
+  {
+    "id": "1305122002",
+    "name": "KOTO DALAM",
+    "districtId": "130512"
+  },
+  {
+    "id": "1305122003",
+    "name": "BATU KALANG",
+    "districtId": "130512"
+  },
+  {
+    "id": "1305122004",
+    "name": "KOTO DALAM BARAT",
+    "districtId": "130512"
+  },
+  {
+    "id": "1305122005",
+    "name": "KOTO DALAM SELATAN",
+    "districtId": "130512"
+  },
+  {
+    "id": "1305122006",
+    "name": "BATU KALANG UTARA",
+    "districtId": "130512"
+  }
+]

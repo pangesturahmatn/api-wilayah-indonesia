@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5208012001",
+    "name": "TANJUNG",
+    "districtId": "520801"
+  },
+  {
+    "id": "5208012002",
+    "name": "SOKONG",
+    "districtId": "520801"
+  },
+  {
+    "id": "5208012003",
+    "name": "JENGGALA",
+    "districtId": "520801"
+  },
+  {
+    "id": "5208012004",
+    "name": "TEGAL MAJA",
+    "districtId": "520801"
+  },
+  {
+    "id": "5208012005",
+    "name": "SIGAR PENJALIN",
+    "districtId": "520801"
+  },
+  {
+    "id": "5208012006",
+    "name": "MEDANA",
+    "districtId": "520801"
+  },
+  {
+    "id": "5208012007",
+    "name": "TENIGA",
+    "districtId": "520801"
+  },
+  {
+    "id": "5208012008",
+    "name": "SAMA GUNA",
+    "districtId": "520801"
+  }
+]

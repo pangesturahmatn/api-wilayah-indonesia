@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1103202001",
+    "name": "SIMPANG JERNIH",
+    "districtId": "110320"
+  },
+  {
+    "id": "1103202002",
+    "name": "BATU SUMBANG",
+    "districtId": "110320"
+  },
+  {
+    "id": "1103202003",
+    "name": "PANTE KERA",
+    "districtId": "110320"
+  },
+  {
+    "id": "1103202004",
+    "name": "RANTAU PANJANG",
+    "districtId": "110320"
+  },
+  {
+    "id": "1103202005",
+    "name": "MELIDI",
+    "districtId": "110320"
+  },
+  {
+    "id": "1103202006",
+    "name": "TAMPUR PALOH",
+    "districtId": "110320"
+  },
+  {
+    "id": "1103202007",
+    "name": "TAMPUR BOOR",
+    "districtId": "110320"
+  },
+  {
+    "id": "1103202008",
+    "name": "HTI RANTAU NARO",
+    "districtId": "110320"
+  }
+]

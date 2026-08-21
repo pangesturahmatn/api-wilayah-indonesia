@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1215052001",
+    "name": "KECUPAK I",
+    "districtId": "121505"
+  },
+  {
+    "id": "1215052002",
+    "name": "KECUPAK II",
+    "districtId": "121505"
+  },
+  {
+    "id": "1215052003",
+    "name": "AORNAKAN I",
+    "districtId": "121505"
+  },
+  {
+    "id": "1215052004",
+    "name": "SIMERPARA",
+    "districtId": "121505"
+  },
+  {
+    "id": "1215052005",
+    "name": "AORNAKAN II",
+    "districtId": "121505"
+  }
+]

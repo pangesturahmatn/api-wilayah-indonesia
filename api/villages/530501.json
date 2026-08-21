@@ -1,0 +1,82 @@
+[
+  {
+    "id": "5305011001",
+    "name": "KALABAHI BARAT",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011002",
+    "name": "KALABAHI KOTA",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011003",
+    "name": "KALABAHI TENGAH",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011004",
+    "name": "KALABAHI TIMUR",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011005",
+    "name": "BINONGKO",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011006",
+    "name": "NUSA KENARI",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011008",
+    "name": "WELAI BARAT",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011009",
+    "name": "WELAI TIMUR",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011010",
+    "name": "MUTIARA",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305011011",
+    "name": "WETABUA",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305012012",
+    "name": "LENDOLA",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305012013",
+    "name": "FANATING",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305012014",
+    "name": "MOTONGBANG",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305012015",
+    "name": "AIR KENARI",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305012018",
+    "name": "TELUK KENARI",
+    "districtId": "530501"
+  },
+  {
+    "id": "5305012019",
+    "name": "ADANG BUOM",
+    "districtId": "530501"
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "6110082001",
+    "name": "TEKELAK",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082002",
+    "name": "MANDING",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082003",
+    "name": "NANGA BELIMBING",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082004",
+    "name": "TENGKAJAU",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082005",
+    "name": "TANJUNG PAOH",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082006",
+    "name": "NANGA MAN",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082007",
+    "name": "SUNGAI PINANG",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082008",
+    "name": "ENGKURAI",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082009",
+    "name": "MERPAK",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082010",
+    "name": "SENIBUNG",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082011",
+    "name": "MELAMUT BERSATU",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082012",
+    "name": "NATAI PANJANG",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082013",
+    "name": "SUNGAI RAYA",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082014",
+    "name": "MERAH ARAI",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082015",
+    "name": "SUKA DAMAI",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082016",
+    "name": "TANJUNG ARAK",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082017",
+    "name": "MELAWI KIRI HILIR",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082018",
+    "name": "KOMPAS RAYA",
+    "districtId": "611008"
+  },
+  {
+    "id": "6110082019",
+    "name": "KAYAN SEMAPAU",
+    "districtId": "611008"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1673051001",
+    "name": "JAWA KANAN",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051002",
+    "name": "JAWA KANAN SS",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051003",
+    "name": "WIRA KARYA",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051004",
+    "name": "DEMPO",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051005",
+    "name": "JAWA KIRI",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051006",
+    "name": "KARYA BAKTI",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051007",
+    "name": "MESAT JAYA",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051008",
+    "name": "MESAT SENI",
+    "districtId": "167305"
+  },
+  {
+    "id": "1673051009",
+    "name": "CEREME TABA",
+    "districtId": "167305"
+  }
+]

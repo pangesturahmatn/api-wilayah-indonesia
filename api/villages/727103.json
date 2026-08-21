@@ -1,0 +1,27 @@
+[
+  {
+    "id": "7271031001",
+    "name": "TATURA UTARA",
+    "districtId": "727103"
+  },
+  {
+    "id": "7271031002",
+    "name": "BIROBULI UTARA",
+    "districtId": "727103"
+  },
+  {
+    "id": "7271031003",
+    "name": "PETOBO",
+    "districtId": "727103"
+  },
+  {
+    "id": "7271031011",
+    "name": "BIROBULI SELATAN",
+    "districtId": "727103"
+  },
+  {
+    "id": "7271031012",
+    "name": "TATURA SELATAN",
+    "districtId": "727103"
+  }
+]

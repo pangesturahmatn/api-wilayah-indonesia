@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3403112001",
+    "name": "BOHOL",
+    "districtId": "340311"
+  },
+  {
+    "id": "3403112002",
+    "name": "PRINGOMBO",
+    "districtId": "340311"
+  },
+  {
+    "id": "3403112003",
+    "name": "BOTODAYAAN",
+    "districtId": "340311"
+  },
+  {
+    "id": "3403112004",
+    "name": "PETIR",
+    "districtId": "340311"
+  },
+  {
+    "id": "3403112005",
+    "name": "PUCANGANOM",
+    "districtId": "340311"
+  },
+  {
+    "id": "3403112006",
+    "name": "SEMUGIH",
+    "districtId": "340311"
+  },
+  {
+    "id": "3403112007",
+    "name": "MELIKAN",
+    "districtId": "340311"
+  },
+  {
+    "id": "3403112008",
+    "name": "KARANGWUNI",
+    "districtId": "340311"
+  }
+]

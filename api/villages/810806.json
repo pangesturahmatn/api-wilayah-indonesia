@@ -1,0 +1,32 @@
+[
+  {
+    "id": "8108062001",
+    "name": "ILWAKI",
+    "districtId": "810806"
+  },
+  {
+    "id": "8108062002",
+    "name": "ILPUTIH",
+    "districtId": "810806"
+  },
+  {
+    "id": "8108062003",
+    "name": "MAHUAN",
+    "districtId": "810806"
+  },
+  {
+    "id": "8108062004",
+    "name": "MASAPUN",
+    "districtId": "810806"
+  },
+  {
+    "id": "8108062021",
+    "name": "ARNAU",
+    "districtId": "810806"
+  },
+  {
+    "id": "8108062023",
+    "name": "HIAY",
+    "districtId": "810806"
+  }
+]

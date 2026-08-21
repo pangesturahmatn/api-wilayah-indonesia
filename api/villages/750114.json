@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7501142001",
+    "name": "PARIS",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142002",
+    "name": "HELUMO",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142003",
+    "name": "PILOMONU",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142004",
+    "name": "SATRIA",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142005",
+    "name": "KARYAMUKTI",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142006",
+    "name": "TALUMOPATU",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142007",
+    "name": "SIDOMUKTI",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142008",
+    "name": "PAYU",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142009",
+    "name": "SUKAMAJU",
+    "districtId": "750114"
+  },
+  {
+    "id": "7501142010",
+    "name": "HUYULA",
+    "districtId": "750114"
+  }
+]

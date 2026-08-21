@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5272011001",
+    "name": "PARUGA",
+    "districtId": "527201"
+  },
+  {
+    "id": "5272011002",
+    "name": "NAE",
+    "districtId": "527201"
+  },
+  {
+    "id": "5272011003",
+    "name": "SARAE",
+    "districtId": "527201"
+  },
+  {
+    "id": "5272011004",
+    "name": "TANJUNG",
+    "districtId": "527201"
+  },
+  {
+    "id": "5272011013",
+    "name": "PANE",
+    "districtId": "527201"
+  },
+  {
+    "id": "5272011014",
+    "name": "DARA",
+    "districtId": "527201"
+  }
+]

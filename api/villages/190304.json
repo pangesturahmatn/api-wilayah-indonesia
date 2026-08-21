@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1903042001",
+    "name": "JELUTUNG II",
+    "districtId": "190304"
+  },
+  {
+    "id": "1903042002",
+    "name": "GUDANG",
+    "districtId": "190304"
+  },
+  {
+    "id": "1903042003",
+    "name": "BANGKA KOTA",
+    "districtId": "190304"
+  },
+  {
+    "id": "1903042004",
+    "name": "RAJIK",
+    "districtId": "190304"
+  },
+  {
+    "id": "1903042005",
+    "name": "SEBAGIN",
+    "districtId": "190304"
+  },
+  {
+    "id": "1903042006",
+    "name": "SIMPANG RIMBA",
+    "districtId": "190304"
+  },
+  {
+    "id": "1903042007",
+    "name": "PERMIS",
+    "districtId": "190304"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "8108032001",
+    "name": "LUANG BARAT",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032002",
+    "name": "LUANG TIMUR",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032003",
+    "name": "ELO",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032004",
+    "name": "RUMKISAR",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032005",
+    "name": "LELANG",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032006",
+    "name": "MAHALETA",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032007",
+    "name": "ROMDARA",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032008",
+    "name": "ROTNAMA",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032009",
+    "name": "BATUGAJAH",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032010",
+    "name": "PUPLIORA",
+    "districtId": "810803"
+  },
+  {
+    "id": "8108032011",
+    "name": "REGOHA",
+    "districtId": "810803"
+  }
+]

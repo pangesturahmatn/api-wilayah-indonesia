@@ -1,0 +1,87 @@
+[
+  {
+    "id": "9105021003",
+    "name": "ANSUS",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022002",
+    "name": "WEBI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022004",
+    "name": "PAPUAMA",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022007",
+    "name": "KAIRAWI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022008",
+    "name": "NATABUI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022010",
+    "name": "WARABORI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022012",
+    "name": "WIMONI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022013",
+    "name": "SASAWA",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022015",
+    "name": "INOWA",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022016",
+    "name": "MANIRI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022017",
+    "name": "NUIWIORA",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022018",
+    "name": "YENUSI MARAU",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022019",
+    "name": "MARAU",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022020",
+    "name": "TOWETA",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022021",
+    "name": "WOIWANI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022022",
+    "name": "YARORI",
+    "districtId": "910502"
+  },
+  {
+    "id": "9105022023",
+    "name": "NAREI",
+    "districtId": "910502"
+  }
+]

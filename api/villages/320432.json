@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3204321001",
+    "name": "BALEENDAH",
+    "districtId": "320432"
+  },
+  {
+    "id": "3204321002",
+    "name": "ANDIR",
+    "districtId": "320432"
+  },
+  {
+    "id": "3204321003",
+    "name": "MANGGAHANG",
+    "districtId": "320432"
+  },
+  {
+    "id": "3204321004",
+    "name": "JELEKONG",
+    "districtId": "320432"
+  },
+  {
+    "id": "3204321008",
+    "name": "WARGAMEKAR",
+    "districtId": "320432"
+  },
+  {
+    "id": "3204322005",
+    "name": "BOJONGMALAKA",
+    "districtId": "320432"
+  },
+  {
+    "id": "3204322006",
+    "name": "RANCAMANYAR",
+    "districtId": "320432"
+  },
+  {
+    "id": "3204322007",
+    "name": "MALAKASARI",
+    "districtId": "320432"
+  }
+]

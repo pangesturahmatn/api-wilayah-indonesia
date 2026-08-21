@@ -1,0 +1,72 @@
+[
+  {
+    "id": "3323042001",
+    "name": "PRINGSURAT",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042002",
+    "name": "KEBUMEN",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042003",
+    "name": "SOROPADAN",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042004",
+    "name": "KUPEN",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042005",
+    "name": "KARANGWUNI",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042006",
+    "name": "GOWAK",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042007",
+    "name": "REJOSARI",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042008",
+    "name": "NGIPIK",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042009",
+    "name": "PINGIT",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042010",
+    "name": "KLEPU",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042011",
+    "name": "SOBOREJO",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042012",
+    "name": "NGLOROG",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042013",
+    "name": "PAGERGUNUNG",
+    "districtId": "332304"
+  },
+  {
+    "id": "3323042014",
+    "name": "WONOKERSO",
+    "districtId": "332304"
+  }
+]

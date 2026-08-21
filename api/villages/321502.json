@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3215022001",
+    "name": "CIPTASARI",
+    "districtId": "321502"
+  },
+  {
+    "id": "3215022002",
+    "name": "TAMANMEKAR",
+    "districtId": "321502"
+  },
+  {
+    "id": "3215022003",
+    "name": "TAMANSARI",
+    "districtId": "321502"
+  },
+  {
+    "id": "3215022004",
+    "name": "JATILAKSANA",
+    "districtId": "321502"
+  },
+  {
+    "id": "3215022005",
+    "name": "CINTAASIH",
+    "districtId": "321502"
+  },
+  {
+    "id": "3215022006",
+    "name": "KERTASARI",
+    "districtId": "321502"
+  },
+  {
+    "id": "3215022007",
+    "name": "MULANGSARI",
+    "districtId": "321502"
+  },
+  {
+    "id": "3215022008",
+    "name": "MEDALSARI",
+    "districtId": "321502"
+  }
+]

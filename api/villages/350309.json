@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3503092001",
+    "name": "MASARAN",
+    "districtId": "350309"
+  },
+  {
+    "id": "3503092002",
+    "name": "SENGON",
+    "districtId": "350309"
+  },
+  {
+    "id": "3503092003",
+    "name": "SURENLOR",
+    "districtId": "350309"
+  },
+  {
+    "id": "3503092004",
+    "name": "SUMURUP",
+    "districtId": "350309"
+  },
+  {
+    "id": "3503092005",
+    "name": "SRABAH",
+    "districtId": "350309"
+  },
+  {
+    "id": "3503092006",
+    "name": "DOMPYONG",
+    "districtId": "350309"
+  },
+  {
+    "id": "3503092007",
+    "name": "DEPOK",
+    "districtId": "350309"
+  },
+  {
+    "id": "3503092008",
+    "name": "BOTOPUTIH",
+    "districtId": "350309"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7104021005",
+    "name": "BEO",
+    "districtId": "710402"
+  },
+  {
+    "id": "7104021017",
+    "name": "BEO TIMUR",
+    "districtId": "710402"
+  },
+  {
+    "id": "7104021018",
+    "name": "BEO BARAT",
+    "districtId": "710402"
+  },
+  {
+    "id": "7104022011",
+    "name": "BANTIK",
+    "districtId": "710402"
+  },
+  {
+    "id": "7104022019",
+    "name": "BENGEL",
+    "districtId": "710402"
+  },
+  {
+    "id": "7104022020",
+    "name": "BANTIK LAMA",
+    "districtId": "710402"
+  }
+]

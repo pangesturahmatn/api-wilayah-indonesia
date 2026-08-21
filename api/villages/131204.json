@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1312042001",
+    "name": "KAJAI",
+    "districtId": "131204"
+  },
+  {
+    "id": "1312042002",
+    "name": "TALU",
+    "districtId": "131204"
+  },
+  {
+    "id": "1312042003",
+    "name": "SINURUIK",
+    "districtId": "131204"
+  },
+  {
+    "id": "1312042004",
+    "name": "SIMPANG TIMBO ABU KAJAI",
+    "districtId": "131204"
+  },
+  {
+    "id": "1312042005",
+    "name": "KAJAI SELATAN",
+    "districtId": "131204"
+  },
+  {
+    "id": "1312042006",
+    "name": "SUNGAI JANIAH TALU",
+    "districtId": "131204"
+  },
+  {
+    "id": "1312042007",
+    "name": "TABEK SIRAH TALU",
+    "districtId": "131204"
+  }
+]

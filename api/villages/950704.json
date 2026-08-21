@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9507042001",
+    "name": "GAMELIA",
+    "districtId": "950704"
+  },
+  {
+    "id": "9507042002",
+    "name": "PIRAWUN",
+    "districtId": "950704"
+  },
+  {
+    "id": "9507042003",
+    "name": "WUPI",
+    "districtId": "950704"
+  },
+  {
+    "id": "9507042004",
+    "name": "GAWIWARAK",
+    "districtId": "950704"
+  },
+  {
+    "id": "9507042005",
+    "name": "MEYAGALE",
+    "districtId": "950704"
+  },
+  {
+    "id": "9507042006",
+    "name": "WULAIPAS",
+    "districtId": "950704"
+  },
+  {
+    "id": "9507042007",
+    "name": "GUNAGEWAK",
+    "districtId": "950704"
+  },
+  {
+    "id": "9507042008",
+    "name": "WUNUME",
+    "districtId": "950704"
+  }
+]

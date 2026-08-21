@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9508182001",
+    "name": "DAL",
+    "districtId": "950818"
+  },
+  {
+    "id": "9508182002",
+    "name": "SILAN",
+    "districtId": "950818"
+  },
+  {
+    "id": "9508182003",
+    "name": "GURUMBE",
+    "districtId": "950818"
+  },
+  {
+    "id": "9508182004",
+    "name": "KABONERI",
+    "districtId": "950818"
+  },
+  {
+    "id": "9508182005",
+    "name": "SILANKURU",
+    "districtId": "950818"
+  },
+  {
+    "id": "9508182006",
+    "name": "GRINBUN",
+    "districtId": "950818"
+  }
+]

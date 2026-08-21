@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1407051018",
+    "name": "BAGAN BATU KOTA",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407051019",
+    "name": "BAHTERA MAKMUR KOTA",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052002",
+    "name": "BAGAN BATU",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052003",
+    "name": "BAHTERA MAKMUR",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052007",
+    "name": "PELITA",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052008",
+    "name": "GELORA",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052015",
+    "name": "SUKA MAJU",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052016",
+    "name": "BAGAN MANUNGGAL",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052017",
+    "name": "BAGAN SAPTA PERMAI",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052025",
+    "name": "BAKTI MAKMUR",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052028",
+    "name": "JAYA AGUNG",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052030",
+    "name": "MERANTI MAKMUR",
+    "districtId": "140705"
+  },
+  {
+    "id": "1407052031",
+    "name": "BHAYANGKARA JAYA",
+    "districtId": "140705"
+  }
+]

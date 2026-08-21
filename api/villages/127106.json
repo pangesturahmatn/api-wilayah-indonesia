@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1271061001",
+    "name": "TITIPAPAN",
+    "districtId": "127106"
+  },
+  {
+    "id": "1271061002",
+    "name": "TANJUNG MULIA HILIR",
+    "districtId": "127106"
+  },
+  {
+    "id": "1271061003",
+    "name": "TANJUNG MULYA",
+    "districtId": "127106"
+  },
+  {
+    "id": "1271061004",
+    "name": "KOTA BANGUN",
+    "districtId": "127106"
+  },
+  {
+    "id": "1271061005",
+    "name": "MABAR",
+    "districtId": "127106"
+  },
+  {
+    "id": "1271061006",
+    "name": "MABAR HILIR",
+    "districtId": "127106"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "9301212001",
+    "name": "SABUDON",
+    "districtId": "930121"
+  },
+  {
+    "id": "9301212002",
+    "name": "PADUA",
+    "districtId": "930121"
+  },
+  {
+    "id": "9301212003",
+    "name": "SIGAD",
+    "districtId": "930121"
+  },
+  {
+    "id": "9301212004",
+    "name": "BAMOL I",
+    "districtId": "930121"
+  },
+  {
+    "id": "9301212005",
+    "name": "BAMOL II",
+    "districtId": "930121"
+  }
+]

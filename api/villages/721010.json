@@ -1,0 +1,27 @@
+[
+  {
+    "id": "7210102001",
+    "name": "LAMBARA",
+    "districtId": "721010"
+  },
+  {
+    "id": "7210102002",
+    "name": "SIBALAYA SELATAN",
+    "districtId": "721010"
+  },
+  {
+    "id": "7210102003",
+    "name": "SIBALAYA UTARA",
+    "districtId": "721010"
+  },
+  {
+    "id": "7210102004",
+    "name": "SIBOWI",
+    "districtId": "721010"
+  },
+  {
+    "id": "7210102005",
+    "name": "SIBALAYA BARAT",
+    "districtId": "721010"
+  }
+]

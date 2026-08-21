@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1609182001",
+    "name": "PENINGGIRAN",
+    "districtId": "160918"
+  },
+  {
+    "id": "1609182002",
+    "name": "KURIPAN",
+    "districtId": "160918"
+  },
+  {
+    "id": "1609182003",
+    "name": "SURABAYA",
+    "districtId": "160918"
+  },
+  {
+    "id": "1609182004",
+    "name": "SUKARENA",
+    "districtId": "160918"
+  },
+  {
+    "id": "1609182005",
+    "name": "KARANG PENDETA",
+    "districtId": "160918"
+  },
+  {
+    "id": "1609182006",
+    "name": "KOTA AGUNG",
+    "districtId": "160918"
+  },
+  {
+    "id": "1609182007",
+    "name": "SUKABUMI",
+    "districtId": "160918"
+  },
+  {
+    "id": "1609182008",
+    "name": "KURIPAN II",
+    "districtId": "160918"
+  }
+]

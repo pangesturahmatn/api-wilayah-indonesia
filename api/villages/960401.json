@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9604012001",
+    "name": "FEF",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012002",
+    "name": "WAYO",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012003",
+    "name": "SYUBUN",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012004",
+    "name": "SIKOR",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012005",
+    "name": "IBE",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012006",
+    "name": "SYUNAM",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012007",
+    "name": "BANFOT",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012008",
+    "name": "IWIN",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012009",
+    "name": "ESYUM",
+    "districtId": "960401"
+  },
+  {
+    "id": "9604012010",
+    "name": "IMOR",
+    "districtId": "960401"
+  }
+]

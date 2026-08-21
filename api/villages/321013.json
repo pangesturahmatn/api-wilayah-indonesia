@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3210132001",
+    "name": "HEULEUT",
+    "districtId": "321013"
+  },
+  {
+    "id": "3210132002",
+    "name": "KADIPATEN",
+    "districtId": "321013"
+  },
+  {
+    "id": "3210132003",
+    "name": "BABAKANANYAR",
+    "districtId": "321013"
+  },
+  {
+    "id": "3210132004",
+    "name": "KARANGSAMBUNG",
+    "districtId": "321013"
+  },
+  {
+    "id": "3210132005",
+    "name": "LIANGJULANG",
+    "districtId": "321013"
+  },
+  {
+    "id": "3210132006",
+    "name": "PAGANDON",
+    "districtId": "321013"
+  },
+  {
+    "id": "3210132007",
+    "name": "CIPAKU",
+    "districtId": "321013"
+  }
+]

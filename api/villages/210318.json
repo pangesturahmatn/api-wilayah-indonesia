@@ -1,0 +1,22 @@
+[
+  {
+    "id": "2103182001",
+    "name": "CEMAGA",
+    "districtId": "210318"
+  },
+  {
+    "id": "2103182002",
+    "name": "CEMAGA SELATAN (SETENGAR)",
+    "districtId": "210318"
+  },
+  {
+    "id": "2103182003",
+    "name": "CEMAGA UTARA (SINGGANG BULAN)",
+    "districtId": "210318"
+  },
+  {
+    "id": "2103182004",
+    "name": "CEMAGA TENGAH",
+    "districtId": "210318"
+  }
+]

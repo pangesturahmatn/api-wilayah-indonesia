@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1902011001",
+    "name": "KOTA",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902011002",
+    "name": "PARIT",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902011005",
+    "name": "LESUNG BATANG",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902011006",
+    "name": "PANGKALLALANG",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902011009",
+    "name": "TANJUNGPENDAM",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902011011",
+    "name": "PAAL SATU",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902011016",
+    "name": "KAMPONG DAMAI",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012003",
+    "name": "BULUH TUMBANG",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012004",
+    "name": "PERAWAS",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012007",
+    "name": "DUKONG",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012008",
+    "name": "JURU SEBERANG",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012010",
+    "name": "AIR SAGA",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012012",
+    "name": "AIR MERBAU",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012013",
+    "name": "AIK PELEMPANG JAYA",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012014",
+    "name": "AIK KETEKOK",
+    "districtId": "190201"
+  },
+  {
+    "id": "1902012015",
+    "name": "AIK RAYAK",
+    "districtId": "190201"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1408031001",
+    "name": "MINAS JAYA",
+    "districtId": "140803"
+  },
+  {
+    "id": "1408032002",
+    "name": "MINAS TIMUR",
+    "districtId": "140803"
+  },
+  {
+    "id": "1408032003",
+    "name": "MINAS BARAT",
+    "districtId": "140803"
+  },
+  {
+    "id": "1408032004",
+    "name": "MANDI ANGIN",
+    "districtId": "140803"
+  },
+  {
+    "id": "1408032005",
+    "name": "RANTAU BERTUAH",
+    "districtId": "140803"
+  }
+]

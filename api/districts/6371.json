@@ -1,0 +1,27 @@
+[
+  {
+    "id": "637101",
+    "name": "BANJARMASIN SELATAN",
+    "regencyId": "6371"
+  },
+  {
+    "id": "637102",
+    "name": "BANJARMASIN TIMUR",
+    "regencyId": "6371"
+  },
+  {
+    "id": "637103",
+    "name": "BANJARMASIN BARAT",
+    "regencyId": "6371"
+  },
+  {
+    "id": "637104",
+    "name": "BANJARMASIN UTARA",
+    "regencyId": "6371"
+  },
+  {
+    "id": "637105",
+    "name": "BANJARMASIN TENGAH",
+    "regencyId": "6371"
+  }
+]

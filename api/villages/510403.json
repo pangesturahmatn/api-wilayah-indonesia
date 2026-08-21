@@ -1,0 +1,87 @@
+[
+  {
+    "id": "5104031003",
+    "name": "SAMPLANGAN",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104031005",
+    "name": "ABIANBASE",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104031006",
+    "name": "GIANYAR",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104031007",
+    "name": "BITERA",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104031008",
+    "name": "BENG",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032001",
+    "name": "TULIKUP",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032002",
+    "name": "SIDAN",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032004",
+    "name": "LEBIH",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032009",
+    "name": "BAKBAKAN",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032010",
+    "name": "SIANGAN",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032011",
+    "name": "SUWAT",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032012",
+    "name": "PETAK",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032013",
+    "name": "SERONGGA",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032014",
+    "name": "PETAK KAJA",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032015",
+    "name": "TEMESI",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032016",
+    "name": "SUMITA",
+    "districtId": "510403"
+  },
+  {
+    "id": "5104032017",
+    "name": "TEGAL TUGU",
+    "districtId": "510403"
+  }
+]

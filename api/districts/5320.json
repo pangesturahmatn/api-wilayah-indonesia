@@ -1,0 +1,32 @@
+[
+  {
+    "id": "532001",
+    "name": "SABU BARAT",
+    "regencyId": "5320"
+  },
+  {
+    "id": "532002",
+    "name": "SABU TENGAH",
+    "regencyId": "5320"
+  },
+  {
+    "id": "532003",
+    "name": "SABU TIMUR",
+    "regencyId": "5320"
+  },
+  {
+    "id": "532004",
+    "name": "SABU LIAE",
+    "regencyId": "5320"
+  },
+  {
+    "id": "532005",
+    "name": "HAWU MEHARA",
+    "regencyId": "5320"
+  },
+  {
+    "id": "532006",
+    "name": "RAIJUA",
+    "regencyId": "5320"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1308132001",
+    "name": "MALAMPAH",
+    "districtId": "130813"
+  },
+  {
+    "id": "1308132002",
+    "name": "LADANG PANJANG",
+    "districtId": "130813"
+  },
+  {
+    "id": "1308132003",
+    "name": "BINJAI",
+    "districtId": "130813"
+  },
+  {
+    "id": "1308132004",
+    "name": "MALAMPAH BARAT",
+    "districtId": "130813"
+  },
+  {
+    "id": "1308132005",
+    "name": "LADANG PANJANG BARAT",
+    "districtId": "130813"
+  }
+]

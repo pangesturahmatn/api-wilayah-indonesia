@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7202082001",
+    "name": "HANGIRA",
+    "districtId": "720208"
+  },
+  {
+    "id": "7202082002",
+    "name": "LEMPE",
+    "districtId": "720208"
+  },
+  {
+    "id": "7202082003",
+    "name": "DODA",
+    "districtId": "720208"
+  },
+  {
+    "id": "7202082004",
+    "name": "BARIRI",
+    "districtId": "720208"
+  },
+  {
+    "id": "7202082005",
+    "name": "TORIRE",
+    "districtId": "720208"
+  },
+  {
+    "id": "7202082006",
+    "name": "KATU",
+    "districtId": "720208"
+  },
+  {
+    "id": "7202082007",
+    "name": "ROMPO",
+    "districtId": "720208"
+  },
+  {
+    "id": "7202082008",
+    "name": "BALEURA",
+    "districtId": "720208"
+  }
+]

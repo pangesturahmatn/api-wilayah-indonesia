@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1806172001",
+    "name": "NEGERI KELUMBAYAN",
+    "districtId": "180617"
+  },
+  {
+    "id": "1806172002",
+    "name": "PEKON SUSUK",
+    "districtId": "180617"
+  },
+  {
+    "id": "1806172003",
+    "name": "NAPAL",
+    "districtId": "180617"
+  },
+  {
+    "id": "1806172005",
+    "name": "PEKON UNGGAK",
+    "districtId": "180617"
+  },
+  {
+    "id": "1806172006",
+    "name": "PENYANDINGAN",
+    "districtId": "180617"
+  },
+  {
+    "id": "1806172009",
+    "name": "PAKU",
+    "districtId": "180617"
+  },
+  {
+    "id": "1806172010",
+    "name": "UMBAR",
+    "districtId": "180617"
+  },
+  {
+    "id": "1806172012",
+    "name": "KILUAN NEGERI",
+    "districtId": "180617"
+  }
+]

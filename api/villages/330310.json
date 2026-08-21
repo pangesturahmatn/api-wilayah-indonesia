@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3303102001",
+    "name": "SERANG",
+    "districtId": "330310"
+  },
+  {
+    "id": "3303102002",
+    "name": "KUTABAWA",
+    "districtId": "330310"
+  },
+  {
+    "id": "3303102003",
+    "name": "SIWARAK",
+    "districtId": "330310"
+  },
+  {
+    "id": "3303102004",
+    "name": "TLAHAB LOR",
+    "districtId": "330310"
+  },
+  {
+    "id": "3303102005",
+    "name": "TLAHAB KIDUL",
+    "districtId": "330310"
+  },
+  {
+    "id": "3303102006",
+    "name": "KARANGREJA",
+    "districtId": "330310"
+  },
+  {
+    "id": "3303102007",
+    "name": "GONDANG",
+    "districtId": "330310"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8206062001",
+    "name": "LABI-LABI",
+    "districtId": "820606"
+  },
+  {
+    "id": "8206062002",
+    "name": "IGA",
+    "districtId": "820606"
+  },
+  {
+    "id": "8206062003",
+    "name": "TATAM",
+    "districtId": "820606"
+  },
+  {
+    "id": "8206062004",
+    "name": "MARIMOI",
+    "districtId": "820606"
+  },
+  {
+    "id": "8206062005",
+    "name": "BOLOLO",
+    "districtId": "820606"
+  },
+  {
+    "id": "8206062006",
+    "name": "HILAITETOR",
+    "districtId": "820606"
+  },
+  {
+    "id": "8206062007",
+    "name": "DOWONGI JAYA",
+    "districtId": "820606"
+  },
+  {
+    "id": "8206062008",
+    "name": "MAJIKO TONGONE",
+    "districtId": "820606"
+  }
+]

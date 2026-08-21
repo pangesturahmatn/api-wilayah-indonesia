@@ -1,0 +1,92 @@
+[
+  {
+    "id": "110101",
+    "name": "BAKONGAN",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110102",
+    "name": "KLUET UTARA",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110103",
+    "name": "KLUET SELATAN",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110104",
+    "name": "LABUHANHAJI",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110105",
+    "name": "MEUKEK",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110106",
+    "name": "SAMADUA",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110107",
+    "name": "SAWANG",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110108",
+    "name": "TAPAKTUAN",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110109",
+    "name": "TRUMON",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110110",
+    "name": "PASIE RAJA",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110111",
+    "name": "LABUHANHAJI TIMUR",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110112",
+    "name": "LABUHANHAJI BARAT",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110113",
+    "name": "KLUET TENGAH",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110114",
+    "name": "KLUET TIMUR",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110115",
+    "name": "BAKONGAN TIMUR",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110116",
+    "name": "TRUMON TIMUR",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110117",
+    "name": "KOTA BAHAGIA",
+    "regencyId": "1101"
+  },
+  {
+    "id": "110118",
+    "name": "TRUMON TENGAH",
+    "regencyId": "1101"
+  }
+]

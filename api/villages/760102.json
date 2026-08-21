@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7601021001",
+    "name": "PASANGKAYU",
+    "districtId": "760102"
+  },
+  {
+    "id": "7601021002",
+    "name": "MARTAJAYA",
+    "districtId": "760102"
+  },
+  {
+    "id": "7601022010",
+    "name": "PAKAVA",
+    "districtId": "760102"
+  },
+  {
+    "id": "7601022014",
+    "name": "KARYA BERSAMA",
+    "districtId": "760102"
+  },
+  {
+    "id": "7601022015",
+    "name": "AKO",
+    "districtId": "760102"
+  },
+  {
+    "id": "7601022016",
+    "name": "GUNUNG SARI",
+    "districtId": "760102"
+  }
+]

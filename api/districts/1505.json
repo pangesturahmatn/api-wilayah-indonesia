@@ -1,0 +1,57 @@
+[
+  {
+    "id": "150501",
+    "name": "JAMBI LUAR KOTA",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150502",
+    "name": "SEKERNAN",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150503",
+    "name": "KUMPEH",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150504",
+    "name": "MARO SEBO",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150505",
+    "name": "MESTONG",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150506",
+    "name": "KUMPEH ULU",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150507",
+    "name": "SUNGAI BAHAR",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150508",
+    "name": "SUNGAI GELAM",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150509",
+    "name": "BAHAR UTARA",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150510",
+    "name": "BAHAR SELATAN",
+    "regencyId": "1505"
+  },
+  {
+    "id": "150511",
+    "name": "TAMAN RAJO",
+    "regencyId": "1505"
+  }
+]

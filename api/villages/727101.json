@@ -1,0 +1,27 @@
+[
+  {
+    "id": "7271011004",
+    "name": "BESUSU BARAT",
+    "districtId": "727101"
+  },
+  {
+    "id": "7271011006",
+    "name": "BESUSU TENGAH",
+    "districtId": "727101"
+  },
+  {
+    "id": "7271011007",
+    "name": "BESUSU TIMUR",
+    "districtId": "727101"
+  },
+  {
+    "id": "7271011009",
+    "name": "LOLU SELATAN",
+    "districtId": "727101"
+  },
+  {
+    "id": "7271011010",
+    "name": "LOLU UTARA",
+    "districtId": "727101"
+  }
+]

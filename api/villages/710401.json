@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7104011005",
+    "name": "LIRUNG",
+    "districtId": "710401"
+  },
+  {
+    "id": "7104011011",
+    "name": "LIRUNG SATU",
+    "districtId": "710401"
+  },
+  {
+    "id": "7104011024",
+    "name": "LIRUNG MATANE",
+    "districtId": "710401"
+  },
+  {
+    "id": "7104012006",
+    "name": "SEREH",
+    "districtId": "710401"
+  },
+  {
+    "id": "7104012007",
+    "name": "MUSI",
+    "districtId": "710401"
+  },
+  {
+    "id": "7104012015",
+    "name": "TALOLANG",
+    "districtId": "710401"
+  },
+  {
+    "id": "7104012017",
+    "name": "SEREH I",
+    "districtId": "710401"
+  }
+]

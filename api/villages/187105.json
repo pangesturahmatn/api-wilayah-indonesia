@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1871051002",
+    "name": "KOTA BARU",
+    "districtId": "187105"
+  },
+  {
+    "id": "1871051003",
+    "name": "TANJUNG AGUNG",
+    "districtId": "187105"
+  },
+  {
+    "id": "1871051004",
+    "name": "KEBON JERUK",
+    "districtId": "187105"
+  },
+  {
+    "id": "1871051005",
+    "name": "SAWAH LAMA",
+    "districtId": "187105"
+  },
+  {
+    "id": "1871051006",
+    "name": "SAWAH BREBES",
+    "districtId": "187105"
+  }
+]

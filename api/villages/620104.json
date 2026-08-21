@@ -1,0 +1,57 @@
+[
+  {
+    "id": "6201041002",
+    "name": "PANGKUT",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042001",
+    "name": "NANGA MUA",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042003",
+    "name": "SUKARAMI",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042004",
+    "name": "GANDIS",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042005",
+    "name": "KERABU",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042006",
+    "name": "SAMBI",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042007",
+    "name": "PENYOMBAAN",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042008",
+    "name": "PANDAU",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042009",
+    "name": "RIAM",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042010",
+    "name": "PANAHAN",
+    "districtId": "620104"
+  },
+  {
+    "id": "6201042011",
+    "name": "SUNGAI DAU",
+    "districtId": "620104"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9502152001",
+    "name": "YAPIMAKOT",
+    "districtId": "950215"
+  },
+  {
+    "id": "9502152002",
+    "name": "SERAMKATOP",
+    "districtId": "950215"
+  },
+  {
+    "id": "9502152003",
+    "name": "PARIM",
+    "districtId": "950215"
+  },
+  {
+    "id": "9502152004",
+    "name": "SIMINBUK",
+    "districtId": "950215"
+  },
+  {
+    "id": "9502152005",
+    "name": "MODUSIT",
+    "districtId": "950215"
+  },
+  {
+    "id": "9502152006",
+    "name": "WANBAKON",
+    "districtId": "950215"
+  },
+  {
+    "id": "9502152007",
+    "name": "YAKMOR",
+    "districtId": "950215"
+  },
+  {
+    "id": "9502152008",
+    "name": "OKATEM",
+    "districtId": "950215"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "167201",
+    "name": "PAGAR ALAM UTARA",
+    "regencyId": "1672"
+  },
+  {
+    "id": "167202",
+    "name": "PAGAR ALAM SELATAN",
+    "regencyId": "1672"
+  },
+  {
+    "id": "167203",
+    "name": "DEMPO UTARA",
+    "regencyId": "1672"
+  },
+  {
+    "id": "167204",
+    "name": "DEMPO SELATAN",
+    "regencyId": "1672"
+  },
+  {
+    "id": "167205",
+    "name": "DEMPO TENGAH",
+    "regencyId": "1672"
+  }
+]

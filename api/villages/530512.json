@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5305122001",
+    "name": "MATARU SELATAN",
+    "districtId": "530512"
+  },
+  {
+    "id": "5305122002",
+    "name": "MATARU UTARA",
+    "districtId": "530512"
+  },
+  {
+    "id": "5305122003",
+    "name": "LAKATULI",
+    "districtId": "530512"
+  },
+  {
+    "id": "5305122004",
+    "name": "MATARU TIMUR",
+    "districtId": "530512"
+  },
+  {
+    "id": "5305122005",
+    "name": "KAMAIFUI",
+    "districtId": "530512"
+  },
+  {
+    "id": "5305122006",
+    "name": "MATARU BARAT",
+    "districtId": "530512"
+  },
+  {
+    "id": "5305122007",
+    "name": "TAMAN MATARU",
+    "districtId": "530512"
+  }
+]

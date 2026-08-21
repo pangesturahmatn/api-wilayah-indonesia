@@ -1,0 +1,72 @@
+[
+  {
+    "id": "9503172001",
+    "name": "LOKON",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172002",
+    "name": "LUARIMA",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172003",
+    "name": "WERIMA",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172004",
+    "name": "HANOASUOK",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172005",
+    "name": "WESAGALEP",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172006",
+    "name": "WESAMA",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172007",
+    "name": "WEASI",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172008",
+    "name": "WERIAPUT",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172009",
+    "name": "SUESI",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172010",
+    "name": "NESUWEN",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172011",
+    "name": "ESEMA HUSAGE",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172012",
+    "name": "LIBUK",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172013",
+    "name": "HAGAWEN",
+    "districtId": "950317"
+  },
+  {
+    "id": "9503172014",
+    "name": "HEPIA",
+    "districtId": "950317"
+  }
+]

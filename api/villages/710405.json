@@ -1,0 +1,47 @@
+[
+  {
+    "id": "7104052001",
+    "name": "KAKOROTAN",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052002",
+    "name": "MARAMPIT",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052003",
+    "name": "LALUHE",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052004",
+    "name": "DAMPULIS",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052005",
+    "name": "KARATUNG",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052007",
+    "name": "KARATUNG TENGAH",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052008",
+    "name": "KARATUNG SELATAN",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052009",
+    "name": "DAMPULIS SELATAN",
+    "districtId": "710405"
+  },
+  {
+    "id": "7104052010",
+    "name": "MARAMPIT TIMUR",
+    "districtId": "710405"
+  }
+]

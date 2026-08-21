@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5106021003",
+    "name": "BEBALANG",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106021004",
+    "name": "KAWAN",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106021005",
+    "name": "CEMPAGA",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106021006",
+    "name": "KUBU",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106022001",
+    "name": "BUNUTIN",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106022002",
+    "name": "TAMANBALI",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106022007",
+    "name": "KAYUBIHI",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106022008",
+    "name": "PENGOTAN",
+    "districtId": "510602"
+  },
+  {
+    "id": "5106022009",
+    "name": "LANDIH",
+    "districtId": "510602"
+  }
+]

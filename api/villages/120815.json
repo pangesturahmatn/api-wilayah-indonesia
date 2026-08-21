@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1208151005",
+    "name": "HARANGGAOL",
+    "districtId": "120815"
+  },
+  {
+    "id": "1208152001",
+    "name": "NAGORI PURBA",
+    "districtId": "120815"
+  },
+  {
+    "id": "1208152002",
+    "name": "NAGORI SIHALPE",
+    "districtId": "120815"
+  },
+  {
+    "id": "1208152003",
+    "name": "PURBA HORISAN",
+    "districtId": "120815"
+  },
+  {
+    "id": "1208152004",
+    "name": "PURBA PASIR",
+    "districtId": "120815"
+  }
+]

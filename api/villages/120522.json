@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1205222001",
+    "name": "NAMOTOGAN",
+    "districtId": "120522"
+  },
+  {
+    "id": "1205222002",
+    "name": "KUTA GAJAH",
+    "districtId": "120522"
+  },
+  {
+    "id": "1205222003",
+    "name": "PERKEBUNAN MARIKE",
+    "districtId": "120522"
+  },
+  {
+    "id": "1205222004",
+    "name": "KAPERAS",
+    "districtId": "120522"
+  },
+  {
+    "id": "1205222005",
+    "name": "NAMOTERAS",
+    "districtId": "120522"
+  },
+  {
+    "id": "1205222006",
+    "name": "RAMPAH",
+    "districtId": "120522"
+  },
+  {
+    "id": "1205222007",
+    "name": "SULKAM",
+    "districtId": "120522"
+  },
+  {
+    "id": "1205222008",
+    "name": "KUTAMBARU",
+    "districtId": "120522"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2105061005",
+    "name": "LETUNG",
+    "districtId": "210506"
+  },
+  {
+    "id": "2105062001",
+    "name": "MAMPOK",
+    "districtId": "210506"
+  },
+  {
+    "id": "2105062002",
+    "name": "REWAK",
+    "districtId": "210506"
+  },
+  {
+    "id": "2105062006",
+    "name": "AIR BIRU",
+    "districtId": "210506"
+  },
+  {
+    "id": "2105062008",
+    "name": "BATU BERAPIT",
+    "districtId": "210506"
+  },
+  {
+    "id": "2105062009",
+    "name": "LANDAK",
+    "districtId": "210506"
+  }
+]

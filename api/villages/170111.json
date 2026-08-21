@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1701111003",
+    "name": "TANJUNG MULIA",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701111004",
+    "name": "PASAR MULIA",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701111005",
+    "name": "BELAKANG GEDUNG",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701111006",
+    "name": "GUNUNG MESIR",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701111007",
+    "name": "PADANG SIALANG",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701111008",
+    "name": "KETAPANG BESAR",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701111009",
+    "name": "PASAR BAWAH",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701112001",
+    "name": "BATU KUNING",
+    "districtId": "170111"
+  },
+  {
+    "id": "1701112002",
+    "name": "BATU LAMBANG",
+    "districtId": "170111"
+  }
+]

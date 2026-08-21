@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5205032001",
+    "name": "RASA BOU",
+    "districtId": "520503"
+  },
+  {
+    "id": "5205032002",
+    "name": "DAHA",
+    "districtId": "520503"
+  },
+  {
+    "id": "5205032004",
+    "name": "ADU",
+    "districtId": "520503"
+  },
+  {
+    "id": "5205032005",
+    "name": "CEMPI JAYA",
+    "districtId": "520503"
+  },
+  {
+    "id": "5205032006",
+    "name": "MERADA",
+    "districtId": "520503"
+  },
+  {
+    "id": "5205032007",
+    "name": "JALA",
+    "districtId": "520503"
+  },
+  {
+    "id": "5205032008",
+    "name": "SAWE",
+    "districtId": "520503"
+  }
+]

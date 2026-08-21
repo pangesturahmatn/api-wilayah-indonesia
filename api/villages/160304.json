@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1603042001",
+    "name": "PENANGGIRAN",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042002",
+    "name": "GUNUNG MEGANG LUAR",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042003",
+    "name": "GUNUNG MEGANG DALAM",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042004",
+    "name": "LUBUK MUMPO",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042005",
+    "name": "PERJITO",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042006",
+    "name": "TANJUNG MUNING",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042007",
+    "name": "TANJUNG TERANG",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042016",
+    "name": "BANGUN SARI",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042017",
+    "name": "SUMAJA MAKMUR",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042018",
+    "name": "SIDOMULYO",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042019",
+    "name": "PAJAR INDAH",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042020",
+    "name": "KAYU ARA SAKTI",
+    "districtId": "160304"
+  },
+  {
+    "id": "1603042021",
+    "name": "PANANG JAYA",
+    "districtId": "160304"
+  }
+]

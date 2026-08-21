@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1572011001",
+    "name": "SUNGAI PENUH",
+    "districtId": "157201"
+  },
+  {
+    "id": "1572011003",
+    "name": "PASAR SUNGAI PENUH",
+    "districtId": "157201"
+  },
+  {
+    "id": "1572012004",
+    "name": "PASAR BARU",
+    "districtId": "157201"
+  },
+  {
+    "id": "1572012006",
+    "name": "GEDANG",
+    "districtId": "157201"
+  },
+  {
+    "id": "1572012014",
+    "name": "AMAR SAKTI",
+    "districtId": "157201"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "210201",
+    "name": "MORO",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210202",
+    "name": "KUNDUR",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210203",
+    "name": "KARIMUN",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210204",
+    "name": "MERAL",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210205",
+    "name": "TEBING",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210206",
+    "name": "BURU",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210207",
+    "name": "KUNDUR UTARA",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210208",
+    "name": "KUNDUR BARAT",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210209",
+    "name": "DURAI",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210210",
+    "name": "MERAL BARAT",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210211",
+    "name": "UNGAR",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210212",
+    "name": "BELAT",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210213",
+    "name": "SELAT GELAM",
+    "regencyId": "2102"
+  },
+  {
+    "id": "210214",
+    "name": "SUGIE BESAR",
+    "regencyId": "2102"
+  }
+]

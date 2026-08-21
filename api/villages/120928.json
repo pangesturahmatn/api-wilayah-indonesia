@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1209282001",
+    "name": "SILO BARU",
+    "districtId": "120928"
+  },
+  {
+    "id": "1209282002",
+    "name": "SILO LAMA",
+    "districtId": "120928"
+  },
+  {
+    "id": "1209282003",
+    "name": "SILO BONTO",
+    "districtId": "120928"
+  },
+  {
+    "id": "1209282004",
+    "name": "LUBUK PALAS",
+    "districtId": "120928"
+  },
+  {
+    "id": "1209282005",
+    "name": "BANGUN SARI",
+    "districtId": "120928"
+  }
+]

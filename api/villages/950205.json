@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9502052001",
+    "name": "BATOM",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052002",
+    "name": "OKSIP",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052003",
+    "name": "MONGHAM",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052004",
+    "name": "SABI",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052005",
+    "name": "NEEP",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052006",
+    "name": "MUARA",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052007",
+    "name": "BATOM DUA",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052008",
+    "name": "AKYAKO",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052009",
+    "name": "PETENG",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052010",
+    "name": "BELOMO",
+    "districtId": "950205"
+  },
+  {
+    "id": "9502052011",
+    "name": "ABUKEROM",
+    "districtId": "950205"
+  }
+]

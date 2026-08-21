@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1572061008",
+    "name": "PONDOK TINGGI",
+    "districtId": "157206"
+  },
+  {
+    "id": "1572062001",
+    "name": "SUNGAI JERNIH",
+    "districtId": "157206"
+  },
+  {
+    "id": "1572062002",
+    "name": "AUR DURI",
+    "districtId": "157206"
+  },
+  {
+    "id": "1572062003",
+    "name": "PONDOK AGUNG",
+    "districtId": "157206"
+  },
+  {
+    "id": "1572062004",
+    "name": "PERMANTI",
+    "districtId": "157206"
+  },
+  {
+    "id": "1572062005",
+    "name": "LAWANG AGUNG",
+    "districtId": "157206"
+  },
+  {
+    "id": "1572062006",
+    "name": "KARYA BAKTI",
+    "districtId": "157206"
+  },
+  {
+    "id": "1572062007",
+    "name": "KOTO LEBU",
+    "districtId": "157206"
+  }
+]

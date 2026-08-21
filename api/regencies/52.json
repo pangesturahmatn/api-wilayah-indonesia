@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5201",
+    "name": "KABUPATEN LOMBOK BARAT",
+    "provinceId": "52"
+  },
+  {
+    "id": "5202",
+    "name": "KABUPATEN LOMBOK TENGAH",
+    "provinceId": "52"
+  },
+  {
+    "id": "5203",
+    "name": "KABUPATEN LOMBOK TIMUR",
+    "provinceId": "52"
+  },
+  {
+    "id": "5204",
+    "name": "KABUPATEN SUMBAWA",
+    "provinceId": "52"
+  },
+  {
+    "id": "5205",
+    "name": "KABUPATEN DOMPU",
+    "provinceId": "52"
+  },
+  {
+    "id": "5206",
+    "name": "KABUPATEN BIMA",
+    "provinceId": "52"
+  },
+  {
+    "id": "5207",
+    "name": "KABUPATEN SUMBAWA BARAT",
+    "provinceId": "52"
+  },
+  {
+    "id": "5208",
+    "name": "KABUPATEN LOMBOK UTARA",
+    "provinceId": "52"
+  },
+  {
+    "id": "5271",
+    "name": "KOTA MATARAM",
+    "provinceId": "52"
+  },
+  {
+    "id": "5272",
+    "name": "KOTA BIMA",
+    "provinceId": "52"
+  }
+]

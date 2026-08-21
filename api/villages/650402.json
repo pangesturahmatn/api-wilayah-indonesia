@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6504022001",
+    "name": "SESAYAP",
+    "districtId": "650402"
+  },
+  {
+    "id": "6504022002",
+    "name": "SENGKONG",
+    "districtId": "650402"
+  },
+  {
+    "id": "6504022003",
+    "name": "BEBATU",
+    "districtId": "650402"
+  },
+  {
+    "id": "6504022004",
+    "name": "BANDAN BIKIS",
+    "districtId": "650402"
+  },
+  {
+    "id": "6504022005",
+    "name": "SEPALA DALUNG",
+    "districtId": "650402"
+  },
+  {
+    "id": "6504022006",
+    "name": "SELUDAU",
+    "districtId": "650402"
+  },
+  {
+    "id": "6504022007",
+    "name": "MENJELUTUNG",
+    "districtId": "650402"
+  },
+  {
+    "id": "6504022008",
+    "name": "SESAYAP SELOR",
+    "districtId": "650402"
+  }
+]

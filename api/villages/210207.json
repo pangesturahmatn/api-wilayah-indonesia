@@ -1,0 +1,27 @@
+[
+  {
+    "id": "2102071012",
+    "name": "TANJUNG BERLIAN KOTA",
+    "districtId": "210207"
+  },
+  {
+    "id": "2102072003",
+    "name": "SUNGAI UNGAR UTARA",
+    "districtId": "210207"
+  },
+  {
+    "id": "2102072004",
+    "name": "TELUK RADANG",
+    "districtId": "210207"
+  },
+  {
+    "id": "2102072010",
+    "name": "PERAYUN",
+    "districtId": "210207"
+  },
+  {
+    "id": "2102072013",
+    "name": "TANJUNG BERLIAN BARAT",
+    "districtId": "210207"
+  }
+]

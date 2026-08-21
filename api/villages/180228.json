@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1802282001",
+    "name": "BINA KARYA JAYA",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282002",
+    "name": "BINA KARYA UTAMA",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282003",
+    "name": "BINA KARYA SAKTI",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282004",
+    "name": "JOHARAN",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282005",
+    "name": "RANTAU JAYA BARU",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282006",
+    "name": "RANTAU JAYA ILIR",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282007",
+    "name": "BINA KARYA BARU",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282008",
+    "name": "MERANGGI JAYA",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282009",
+    "name": "MEKAR JAYA",
+    "districtId": "180228"
+  },
+  {
+    "id": "1802282010",
+    "name": "RANTAU JAYA MAKMUR",
+    "districtId": "180228"
+  }
+]

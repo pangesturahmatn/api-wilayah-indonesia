@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5206102001",
+    "name": "NIPA",
+    "districtId": "520610"
+  },
+  {
+    "id": "5206102002",
+    "name": "TOLOWATA",
+    "districtId": "520610"
+  },
+  {
+    "id": "5206102003",
+    "name": "RITE",
+    "districtId": "520610"
+  },
+  {
+    "id": "5206102004",
+    "name": "MAWU",
+    "districtId": "520610"
+  },
+  {
+    "id": "5206102005",
+    "name": "TALAPITI",
+    "districtId": "520610"
+  },
+  {
+    "id": "5206102006",
+    "name": "KOLE",
+    "districtId": "520610"
+  }
+]

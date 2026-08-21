@@ -1,0 +1,27 @@
+[
+  {
+    "id": "7318372001",
+    "name": "RANO",
+    "districtId": "731837"
+  },
+  {
+    "id": "7318372002",
+    "name": "RANO UTARA",
+    "districtId": "731837"
+  },
+  {
+    "id": "7318372003",
+    "name": "RUMANDAN",
+    "districtId": "731837"
+  },
+  {
+    "id": "7318372004",
+    "name": "RANO TENGAH",
+    "districtId": "731837"
+  },
+  {
+    "id": "7318372005",
+    "name": "RANO TIMUR",
+    "districtId": "731837"
+  }
+]

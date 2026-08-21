@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9120082001",
+    "name": "POIWAI",
+    "districtId": "912008"
+  },
+  {
+    "id": "9120082002",
+    "name": "TAMAKURI",
+    "districtId": "912008"
+  },
+  {
+    "id": "9120082003",
+    "name": "BONOI",
+    "districtId": "912008"
+  },
+  {
+    "id": "9120082004",
+    "name": "SORABI",
+    "districtId": "912008"
+  },
+  {
+    "id": "9120082005",
+    "name": "RAPAMEREI",
+    "districtId": "912008"
+  },
+  {
+    "id": "9120082006",
+    "name": "ANASI",
+    "districtId": "912008"
+  }
+]

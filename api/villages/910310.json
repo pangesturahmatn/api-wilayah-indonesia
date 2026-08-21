@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9103102001",
+    "name": "DEMTA",
+    "districtId": "910310"
+  },
+  {
+    "id": "9103102002",
+    "name": "AMBORA",
+    "districtId": "910310"
+  },
+  {
+    "id": "9103102003",
+    "name": "YOUGAPSA",
+    "districtId": "910310"
+  },
+  {
+    "id": "9103102004",
+    "name": "MURIS KECIL",
+    "districtId": "910310"
+  },
+  {
+    "id": "9103102005",
+    "name": "YAKORE",
+    "districtId": "910310"
+  },
+  {
+    "id": "9103102006",
+    "name": "KAMDERA",
+    "districtId": "910310"
+  },
+  {
+    "id": "9103102007",
+    "name": "MUAIF",
+    "districtId": "910310"
+  }
+]

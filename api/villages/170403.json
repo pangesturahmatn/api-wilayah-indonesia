@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1704031010",
+    "name": "SIMPANG TIGA",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032001",
+    "name": "TANJUNG BETUNG",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032003",
+    "name": "PADANG MANIS",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032006",
+    "name": "GURU AGUNG",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032009",
+    "name": "GUNUNG AGUNG",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032021",
+    "name": "BANDU AGUNG",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032027",
+    "name": "TANJUNG BETUNG II",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032028",
+    "name": "COKO ENAU",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032029",
+    "name": "PANCUR NEGARA",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032030",
+    "name": "PERUGAIAN",
+    "districtId": "170403"
+  },
+  {
+    "id": "1704032031",
+    "name": "GURU AGUNG II",
+    "districtId": "170403"
+  }
+]

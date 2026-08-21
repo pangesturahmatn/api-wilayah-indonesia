@@ -1,0 +1,57 @@
+[
+  {
+    "id": "111001",
+    "name": "PULAU BANYAK",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111002",
+    "name": "SIMPANG KANAN",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111004",
+    "name": "SINGKIL",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111006",
+    "name": "GUNUNG MERIAH",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111009",
+    "name": "KOTA BAHARU",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111010",
+    "name": "SINGKIL UTARA",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111011",
+    "name": "DANAU PARIS",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111012",
+    "name": "SURO MAKMUR",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111013",
+    "name": "SINGKOHOR",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111014",
+    "name": "KUALA BARU",
+    "regencyId": "1110"
+  },
+  {
+    "id": "111016",
+    "name": "PULAU BANYAK BARAT",
+    "regencyId": "1110"
+  }
+]

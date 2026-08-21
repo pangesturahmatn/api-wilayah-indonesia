@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3604282001",
+    "name": "PABUARAN",
+    "districtId": "360428"
+  },
+  {
+    "id": "3604282006",
+    "name": "KADUBEUREUM",
+    "districtId": "360428"
+  },
+  {
+    "id": "3604282007",
+    "name": "TANJUNGSARI",
+    "districtId": "360428"
+  },
+  {
+    "id": "3604282009",
+    "name": "PANCANEGARA",
+    "districtId": "360428"
+  },
+  {
+    "id": "3604282010",
+    "name": "SINDANGSARI",
+    "districtId": "360428"
+  },
+  {
+    "id": "3604282012",
+    "name": "SINDANGHEULA",
+    "districtId": "360428"
+  },
+  {
+    "id": "3604282013",
+    "name": "PASANGGRAHAN",
+    "districtId": "360428"
+  },
+  {
+    "id": "3604282015",
+    "name": "TALAGA WARNA",
+    "districtId": "360428"
+  }
+]

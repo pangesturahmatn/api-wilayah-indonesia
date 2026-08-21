@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9171041004",
+    "name": "KOYA BARAT",
+    "districtId": "917104"
+  },
+  {
+    "id": "9171041005",
+    "name": "KOYA TIMUR",
+    "districtId": "917104"
+  },
+  {
+    "id": "9171042001",
+    "name": "SKOUW MABO",
+    "districtId": "917104"
+  },
+  {
+    "id": "9171042002",
+    "name": "SKOUW YAMBE",
+    "districtId": "917104"
+  },
+  {
+    "id": "9171042003",
+    "name": "SKOUW SAE",
+    "districtId": "917104"
+  },
+  {
+    "id": "9171042006",
+    "name": "HOLTEKAMP",
+    "districtId": "917104"
+  },
+  {
+    "id": "9171042007",
+    "name": "KOYA TENGAH",
+    "districtId": "917104"
+  },
+  {
+    "id": "9171042008",
+    "name": "MOSSO",
+    "districtId": "917104"
+  }
+]

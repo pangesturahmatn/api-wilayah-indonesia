@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3402102001",
+    "name": "SELOPAMIORO",
+    "districtId": "340210"
+  },
+  {
+    "id": "3402102002",
+    "name": "SRIHARJO",
+    "districtId": "340210"
+  },
+  {
+    "id": "3402102003",
+    "name": "WUKIRSARI",
+    "districtId": "340210"
+  },
+  {
+    "id": "3402102004",
+    "name": "KEBONAGUNG",
+    "districtId": "340210"
+  },
+  {
+    "id": "3402102005",
+    "name": "KARANGTENGAH",
+    "districtId": "340210"
+  },
+  {
+    "id": "3402102006",
+    "name": "GIRIREJO",
+    "districtId": "340210"
+  },
+  {
+    "id": "3402102007",
+    "name": "KARANGTALUN",
+    "districtId": "340210"
+  },
+  {
+    "id": "3402102008",
+    "name": "IMOGIRI",
+    "districtId": "340210"
+  }
+]

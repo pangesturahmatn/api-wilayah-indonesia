@@ -1,0 +1,52 @@
+[
+  {
+    "id": "820601",
+    "name": "WASILE",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820602",
+    "name": "MABA",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820603",
+    "name": "MABA SELATAN",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820604",
+    "name": "WASILE SELATAN",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820605",
+    "name": "WASILE TENGAH",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820606",
+    "name": "WASILE UTARA",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820607",
+    "name": "WASILE TIMUR",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820608",
+    "name": "MABA TENGAH",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820609",
+    "name": "MABA UTARA",
+    "regencyId": "8206"
+  },
+  {
+    "id": "820610",
+    "name": "KOTA MABA",
+    "regencyId": "8206"
+  }
+]

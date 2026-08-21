@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3601302001",
+    "name": "KADUBELANG",
+    "districtId": "360130"
+  },
+  {
+    "id": "3601302002",
+    "name": "PAREANG",
+    "districtId": "360130"
+  },
+  {
+    "id": "3601302003",
+    "name": "WIRASINGA",
+    "districtId": "360130"
+  },
+  {
+    "id": "3601302004",
+    "name": "RANCABUGEL",
+    "districtId": "360130"
+  },
+  {
+    "id": "3601302005",
+    "name": "KADUJANGKUNG",
+    "districtId": "360130"
+  },
+  {
+    "id": "3601302006",
+    "name": "MEDONG",
+    "districtId": "360130"
+  },
+  {
+    "id": "3601302007",
+    "name": "SUKAMULYA",
+    "districtId": "360130"
+  },
+  {
+    "id": "3601302008",
+    "name": "MEKARJAYA",
+    "districtId": "360130"
+  }
+]

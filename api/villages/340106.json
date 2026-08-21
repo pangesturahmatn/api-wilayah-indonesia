@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3401062001",
+    "name": "DEMANGREJO",
+    "districtId": "340106"
+  },
+  {
+    "id": "3401062002",
+    "name": "SRIKAYANGAN",
+    "districtId": "340106"
+  },
+  {
+    "id": "3401062003",
+    "name": "TUKSONO",
+    "districtId": "340106"
+  },
+  {
+    "id": "3401062004",
+    "name": "SALAMREJO",
+    "districtId": "340106"
+  },
+  {
+    "id": "3401062005",
+    "name": "SUKORENO",
+    "districtId": "340106"
+  },
+  {
+    "id": "3401062006",
+    "name": "KALIAGUNG",
+    "districtId": "340106"
+  },
+  {
+    "id": "3401062007",
+    "name": "SENTOLO",
+    "districtId": "340106"
+  },
+  {
+    "id": "3401062008",
+    "name": "BANGUNCIPTO",
+    "districtId": "340106"
+  }
+]

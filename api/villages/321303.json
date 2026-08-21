@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3213031001",
+    "name": "PARUNG",
+    "districtId": "321303"
+  },
+  {
+    "id": "3213031002",
+    "name": "CIGADUNG",
+    "districtId": "321303"
+  },
+  {
+    "id": "3213031003",
+    "name": "PASIRKAREUMBI",
+    "districtId": "321303"
+  },
+  {
+    "id": "3213031004",
+    "name": "KARANGANYAR",
+    "districtId": "321303"
+  },
+  {
+    "id": "3213031005",
+    "name": "SOKLAT",
+    "districtId": "321303"
+  },
+  {
+    "id": "3213031006",
+    "name": "SUKAMELANG",
+    "districtId": "321303"
+  },
+  {
+    "id": "3213031007",
+    "name": "DANGDEUR",
+    "districtId": "321303"
+  },
+  {
+    "id": "3213031008",
+    "name": "WANAREJA",
+    "districtId": "321303"
+  }
+]

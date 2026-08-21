@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7104071001",
+    "name": "MELONGUANE",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104071009",
+    "name": "MELONGUANE TIMUR",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104071010",
+    "name": "MELONGUANE BARAT",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072002",
+    "name": "MALA",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072003",
+    "name": "KIAMA",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072006",
+    "name": "TARUN",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072007",
+    "name": "SAWANG",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072008",
+    "name": "AMBELA",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072011",
+    "name": "TARUN SELATAN",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072012",
+    "name": "KIAMA BARAT",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072015",
+    "name": "MAREDAREN KIAMA",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072016",
+    "name": "SAWANG UTARA",
+    "districtId": "710407"
+  },
+  {
+    "id": "7104072017",
+    "name": "MALA TIMUR",
+    "districtId": "710407"
+  }
+]

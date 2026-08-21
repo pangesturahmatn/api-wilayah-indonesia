@@ -1,0 +1,52 @@
+[
+  {
+    "id": "111501",
+    "name": "KUALA",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111502",
+    "name": "SEUNAGAN",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111503",
+    "name": "SEUNAGAN TIMUR",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111504",
+    "name": "BEUTONG",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111505",
+    "name": "DARUL MAKMUR",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111506",
+    "name": "SUKA MAKMUE",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111507",
+    "name": "KUALA PESISIR",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111508",
+    "name": "TADU RAYA",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111509",
+    "name": "TRIPA MAKMUR",
+    "regencyId": "1115"
+  },
+  {
+    "id": "111510",
+    "name": "BEUTONG ATEUH BANGGALANG",
+    "regencyId": "1115"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1210081001",
+    "name": "NEGERI LAMA",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210081002",
+    "name": "NEGERI BARU",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082003",
+    "name": "PERKEBUNAN SENNAH",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082004",
+    "name": "PERKEBUNAN NEGERI LAMA",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082005",
+    "name": "PERKEBUNAN BILAH",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082006",
+    "name": "KAMPUNG BILAH",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082007",
+    "name": "NEGERI LAMA SEBERANG",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082008",
+    "name": "SEI TAMPANG",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082009",
+    "name": "SELAT BESAR",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082010",
+    "name": "TANJUNG HALOBAN",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082011",
+    "name": "SIDOMULYO",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082012",
+    "name": "SEI TAROLAT",
+    "districtId": "121008"
+  },
+  {
+    "id": "1210082013",
+    "name": "SEI KASIH",
+    "districtId": "121008"
+  }
+]

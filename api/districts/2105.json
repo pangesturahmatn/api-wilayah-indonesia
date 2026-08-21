@@ -1,0 +1,52 @@
+[
+  {
+    "id": "210501",
+    "name": "SIANTAN",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210502",
+    "name": "PALMATAK",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210503",
+    "name": "SIANTAN TIMUR",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210504",
+    "name": "SIANTAN SELATAN",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210505",
+    "name": "JEMAJA TIMUR",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210506",
+    "name": "JEMAJA",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210507",
+    "name": "SIANTAN TENGAH",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210508",
+    "name": "SIANTAN UTARA",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210509",
+    "name": "JEMAJA BARAT",
+    "regencyId": "2105"
+  },
+  {
+    "id": "210510",
+    "name": "KUTE SIANTAN",
+    "regencyId": "2105"
+  }
+]

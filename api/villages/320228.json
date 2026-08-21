@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3202282001",
+    "name": "CICANTAYAN",
+    "districtId": "320228"
+  },
+  {
+    "id": "3202282002",
+    "name": "LEMBURSAWAH",
+    "districtId": "320228"
+  },
+  {
+    "id": "3202282003",
+    "name": "CIJALINGAN",
+    "districtId": "320228"
+  },
+  {
+    "id": "3202282004",
+    "name": "CISANDE",
+    "districtId": "320228"
+  },
+  {
+    "id": "3202282005",
+    "name": "CIMAHI",
+    "districtId": "320228"
+  },
+  {
+    "id": "3202282006",
+    "name": "HEGARMANAH",
+    "districtId": "320228"
+  },
+  {
+    "id": "3202282007",
+    "name": "SUKADAMAI",
+    "districtId": "320228"
+  },
+  {
+    "id": "3202282008",
+    "name": "CIMANGGIS",
+    "districtId": "320228"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1406011001",
+    "name": "UJUNG BATU",
+    "districtId": "140601"
+  },
+  {
+    "id": "1406012002",
+    "name": "SUKA DAMAI",
+    "districtId": "140601"
+  },
+  {
+    "id": "1406012003",
+    "name": "NGASO",
+    "districtId": "140601"
+  },
+  {
+    "id": "1406012004",
+    "name": "UJUNG BATU TIMUR",
+    "districtId": "140601"
+  },
+  {
+    "id": "1406012005",
+    "name": "PEMATANG TEBIH",
+    "districtId": "140601"
+  }
+]

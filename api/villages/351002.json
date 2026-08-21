@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3510022001",
+    "name": "SUKOREJO",
+    "districtId": "351002"
+  },
+  {
+    "id": "3510022002",
+    "name": "SAMBIREJO",
+    "districtId": "351002"
+  },
+  {
+    "id": "3510022003",
+    "name": "TEMUREJO",
+    "districtId": "351002"
+  },
+  {
+    "id": "3510022004",
+    "name": "BANGOREJO",
+    "districtId": "351002"
+  },
+  {
+    "id": "3510022005",
+    "name": "KEBONDALEM",
+    "districtId": "351002"
+  },
+  {
+    "id": "3510022006",
+    "name": "SAMBIMULYO",
+    "districtId": "351002"
+  },
+  {
+    "id": "3510022007",
+    "name": "RINGINTELU",
+    "districtId": "351002"
+  }
+]

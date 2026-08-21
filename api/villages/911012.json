@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9110122001",
+    "name": "AMSIRA",
+    "districtId": "911012"
+  },
+  {
+    "id": "9110122002",
+    "name": "SIARATESA",
+    "districtId": "911012"
+  },
+  {
+    "id": "9110122003",
+    "name": "MUNUKANIA",
+    "districtId": "911012"
+  },
+  {
+    "id": "9110122004",
+    "name": "KASUKWE",
+    "districtId": "911012"
+  },
+  {
+    "id": "9110122005",
+    "name": "WAPO",
+    "districtId": "911012"
+  },
+  {
+    "id": "9110122008",
+    "name": "ANGKASA DUA",
+    "districtId": "911012"
+  }
+]

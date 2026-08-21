@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1203291002",
+    "name": "HUTARAJA",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203291008",
+    "name": "MUARA MANOMPAS",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203291009",
+    "name": "MUARA AMPOLU",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203292001",
+    "name": "BANDAR HAPINIS",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203292003",
+    "name": "PARDAMEAN",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203292004",
+    "name": "TARAPUNG RAYA",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203292007",
+    "name": "MUARA OPU",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203292010",
+    "name": "SIMARLELAN",
+    "districtId": "120329"
+  },
+  {
+    "id": "1203292011",
+    "name": "MUARA HUTA RAJA",
+    "districtId": "120329"
+  }
+]

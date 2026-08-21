@@ -1,0 +1,232 @@
+[
+  {
+    "id": "1111102001",
+    "name": "JANGKA MESJID",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102002",
+    "name": "JANGKA KEUTAPANG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102003",
+    "name": "JANGKA ALUE U",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102004",
+    "name": "JANGKA ALUE",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102005",
+    "name": "JANGKA ALUE BIE",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102006",
+    "name": "GAMPONG MEULINTEUNG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102007",
+    "name": "PAYA BIENG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102008",
+    "name": "MEUNASAH KRUENG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102009",
+    "name": "BARAT LANYAN",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102010",
+    "name": "LAMKUTA",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102011",
+    "name": "GEUNDOT",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102012",
+    "name": "LUENG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102013",
+    "name": "KAMBUEK",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102014",
+    "name": "RUSEB ARA",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102015",
+    "name": "RUSEB DAYAH",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102016",
+    "name": "BADA BARAT",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102017",
+    "name": "BADA TIMU",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102018",
+    "name": "TANJONGAN",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102019",
+    "name": "TANAH ANOE",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102020",
+    "name": "LHOK BUGENG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102021",
+    "name": "LAMPOH RAYEUK",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102022",
+    "name": "PULO REUDEUP",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102023",
+    "name": "PULO SEUNA",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102024",
+    "name": "LINGGONG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102025",
+    "name": "PULO BLANG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102026",
+    "name": "PULO IBOIH",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102027",
+    "name": "ABEUK JALOH",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102028",
+    "name": "PULO U",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102029",
+    "name": "ALUE BUYA",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102030",
+    "name": "ALUE BUYA PASI",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102031",
+    "name": "PANTE SUKON",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102032",
+    "name": "PANTE PAKU",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102033",
+    "name": "BUGAK BLANG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102034",
+    "name": "BUGAK MESJID",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102035",
+    "name": "BUGAK KRUENG MATEE",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102036",
+    "name": "BUGAK KRUENG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102037",
+    "name": "PANTE RANUB",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102038",
+    "name": "PULO PINEUNG MEUNASAH DUA",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102039",
+    "name": "PUNJOT",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102040",
+    "name": "BUGENG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102041",
+    "name": "ALUE KUTA",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102042",
+    "name": "ALUE BAYEU UTANG",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102043",
+    "name": "ULEE CEU",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102044",
+    "name": "KUALA CERAPE",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102045",
+    "name": "PANTE PEUSANGAN",
+    "districtId": "111110"
+  },
+  {
+    "id": "1111102046",
+    "name": "ALUE BIE PUSONG",
+    "districtId": "111110"
+  }
+]

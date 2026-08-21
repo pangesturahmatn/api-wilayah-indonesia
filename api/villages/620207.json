@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6202072001",
+    "name": "PONDOK DAMAR",
+    "districtId": "620207"
+  },
+  {
+    "id": "6202072002",
+    "name": "BAGENDANG HILIR",
+    "districtId": "620207"
+  },
+  {
+    "id": "6202072003",
+    "name": "BAGENDANG TENGAH",
+    "districtId": "620207"
+  },
+  {
+    "id": "6202072004",
+    "name": "NATAI BARU",
+    "districtId": "620207"
+  },
+  {
+    "id": "6202072005",
+    "name": "BAGENDANG HULU",
+    "districtId": "620207"
+  },
+  {
+    "id": "6202072006",
+    "name": "SUMBER MAKMUR",
+    "districtId": "620207"
+  },
+  {
+    "id": "6202072007",
+    "name": "BAGENDANG PERMAI",
+    "districtId": "620207"
+  }
+]

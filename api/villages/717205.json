@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7172051001",
+    "name": "TANJUNG MERAH",
+    "districtId": "717205"
+  },
+  {
+    "id": "7172051002",
+    "name": "SAGERAT",
+    "districtId": "717205"
+  },
+  {
+    "id": "7172051003",
+    "name": "MANEMBO-NEMBO ATAS",
+    "districtId": "717205"
+  },
+  {
+    "id": "7172051007",
+    "name": "MANEMBO-NEMBO",
+    "districtId": "717205"
+  },
+  {
+    "id": "7172051011",
+    "name": "SAGERAT WERU SATU",
+    "districtId": "717205"
+  },
+  {
+    "id": "7172051012",
+    "name": "SAGERAT WERU DUA",
+    "districtId": "717205"
+  },
+  {
+    "id": "7172051013",
+    "name": "MANEMBO-NEMBO TENGAH",
+    "districtId": "717205"
+  },
+  {
+    "id": "7172051014",
+    "name": "TENDEKI",
+    "districtId": "717205"
+  }
+]

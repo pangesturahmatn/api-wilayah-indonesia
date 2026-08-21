@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1507061006",
+    "name": "RANTAU INDAH",
+    "districtId": "150706"
+  },
+  {
+    "id": "1507062003",
+    "name": "KUALA DENDANG",
+    "districtId": "150706"
+  },
+  {
+    "id": "1507062004",
+    "name": "KOTO KANDIS DENDANG",
+    "districtId": "150706"
+  },
+  {
+    "id": "1507062005",
+    "name": "KOTO KANDIS",
+    "districtId": "150706"
+  },
+  {
+    "id": "1507062007",
+    "name": "SIDO MUKTI",
+    "districtId": "150706"
+  },
+  {
+    "id": "1507062008",
+    "name": "CATUR RAHAYU",
+    "districtId": "150706"
+  },
+  {
+    "id": "1507062009",
+    "name": "JATI MULYO",
+    "districtId": "150706"
+  }
+]

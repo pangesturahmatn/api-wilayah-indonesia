@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1209091001",
+    "name": "BINJAI SERBANGAN",
+    "districtId": "120909"
+  },
+  {
+    "id": "1209092002",
+    "name": "AIR JOMAN",
+    "districtId": "120909"
+  },
+  {
+    "id": "1209092003",
+    "name": "AIR JOMAN BARU",
+    "districtId": "120909"
+  },
+  {
+    "id": "1209092005",
+    "name": "BANJAR",
+    "districtId": "120909"
+  },
+  {
+    "id": "1209092007",
+    "name": "PASAR LEMBU",
+    "districtId": "120909"
+  },
+  {
+    "id": "1209092008",
+    "name": "PUNGGULAN",
+    "districtId": "120909"
+  },
+  {
+    "id": "1209092012",
+    "name": "SUBUR",
+    "districtId": "120909"
+  }
+]

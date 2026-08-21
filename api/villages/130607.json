@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1306072001",
+    "name": "BATU TABA",
+    "districtId": "130607"
+  },
+  {
+    "id": "1306072002",
+    "name": "BIARO GADANG",
+    "districtId": "130607"
+  },
+  {
+    "id": "1306072003",
+    "name": "LAMBAH",
+    "districtId": "130607"
+  },
+  {
+    "id": "1306072004",
+    "name": "PANAMPUANG",
+    "districtId": "130607"
+  },
+  {
+    "id": "1306072005",
+    "name": "AMPANG GADANG",
+    "districtId": "130607"
+  },
+  {
+    "id": "1306072006",
+    "name": "PASIA",
+    "districtId": "130607"
+  },
+  {
+    "id": "1306072008",
+    "name": "BALAI GURAH",
+    "districtId": "130607"
+  }
+]

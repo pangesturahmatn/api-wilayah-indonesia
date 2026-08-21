@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3204262001",
+    "name": "NAGREG",
+    "districtId": "320426"
+  },
+  {
+    "id": "3204262002",
+    "name": "BOJONG",
+    "districtId": "320426"
+  },
+  {
+    "id": "3204262003",
+    "name": "CIARO",
+    "districtId": "320426"
+  },
+  {
+    "id": "3204262004",
+    "name": "CIHERANG",
+    "districtId": "320426"
+  },
+  {
+    "id": "3204262005",
+    "name": "CITAMAN",
+    "districtId": "320426"
+  },
+  {
+    "id": "3204262006",
+    "name": "MANDALAWANGI",
+    "districtId": "320426"
+  },
+  {
+    "id": "3204262007",
+    "name": "NAGREG KENDAN",
+    "districtId": "320426"
+  },
+  {
+    "id": "3204262008",
+    "name": "GANJAR SABAR",
+    "districtId": "320426"
+  }
+]

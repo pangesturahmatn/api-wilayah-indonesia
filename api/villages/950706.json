@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9507062001",
+    "name": "MALAGAI",
+    "districtId": "950706"
+  },
+  {
+    "id": "9507062002",
+    "name": "OKA",
+    "districtId": "950706"
+  },
+  {
+    "id": "9507062003",
+    "name": "BAGI",
+    "districtId": "950706"
+  },
+  {
+    "id": "9507062004",
+    "name": "GANUME",
+    "districtId": "950706"
+  },
+  {
+    "id": "9507062005",
+    "name": "BINILANI",
+    "districtId": "950706"
+  },
+  {
+    "id": "9507062006",
+    "name": "GUMBAN",
+    "districtId": "950706"
+  },
+  {
+    "id": "9507062007",
+    "name": "LOWANOM",
+    "districtId": "950706"
+  },
+  {
+    "id": "9507062008",
+    "name": "NAMBU",
+    "districtId": "950706"
+  }
+]

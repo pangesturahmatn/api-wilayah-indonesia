@@ -1,0 +1,47 @@
+[
+  {
+    "id": "9407032001",
+    "name": "SABISA",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032002",
+    "name": "DUBANDOGA",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032003",
+    "name": "DEBASIGA I",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032004",
+    "name": "DEBASIGA II",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032005",
+    "name": "ISANDOGA",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032006",
+    "name": "MOGALO",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032007",
+    "name": "JAE",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032008",
+    "name": "MBUGULO",
+    "districtId": "940703"
+  },
+  {
+    "id": "9407032009",
+    "name": "HULAGUPA",
+    "districtId": "940703"
+  }
+]

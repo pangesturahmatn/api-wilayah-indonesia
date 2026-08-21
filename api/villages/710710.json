@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7107102001",
+    "name": "TOMBATU DUA",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102002",
+    "name": "TOMBATU DUA UTARA",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102003",
+    "name": "TOMBATU DUA BARAT",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102004",
+    "name": "TOMBATU DUA TENGAH",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102005",
+    "name": "TOMBATU TIGA",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102006",
+    "name": "TOMBATU TIGA TENGAH",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102007",
+    "name": "KUYANGA",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102008",
+    "name": "KUYANGA SATU",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102009",
+    "name": "WINORANGIAN",
+    "districtId": "710710"
+  },
+  {
+    "id": "7107102010",
+    "name": "WINORANGIAN SATU",
+    "districtId": "710710"
+  }
+]

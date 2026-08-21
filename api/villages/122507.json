@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1225072001",
+    "name": "SISOBAWINO II",
+    "districtId": "122507"
+  },
+  {
+    "id": "1225072002",
+    "name": "DURIA",
+    "districtId": "122507"
+  },
+  {
+    "id": "1225072003",
+    "name": "AMBUKHA",
+    "districtId": "122507"
+  },
+  {
+    "id": "1225072004",
+    "name": "HILIMBOWO MAU",
+    "districtId": "122507"
+  },
+  {
+    "id": "1225072005",
+    "name": "HILIMBUASI",
+    "districtId": "122507"
+  },
+  {
+    "id": "1225072006",
+    "name": "LOLOFITU",
+    "districtId": "122507"
+  },
+  {
+    "id": "1225072007",
+    "name": "HILIUSO",
+    "districtId": "122507"
+  },
+  {
+    "id": "1225072008",
+    "name": "WANGO",
+    "districtId": "122507"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "5307012001",
+    "name": "MASABEWA",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012003",
+    "name": "WOLOWIRO",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012004",
+    "name": "MBENGU",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012005",
+    "name": "PAGA",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012008",
+    "name": "LENANDARETA",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012012",
+    "name": "MAULOO",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012013",
+    "name": "WOLOREGA",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012015",
+    "name": "WOLOWONA",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012017",
+    "name": "BEGU",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012018",
+    "name": "KOTANDELU",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012019",
+    "name": "LOWOLABO",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012020",
+    "name": "AEBUBU",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012021",
+    "name": "REGAPU’U",
+    "districtId": "530701"
+  },
+  {
+    "id": "5307012022",
+    "name": "REJO",
+    "districtId": "530701"
+  }
+]

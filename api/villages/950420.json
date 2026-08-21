@@ -1,0 +1,87 @@
+[
+  {
+    "id": "9504202001",
+    "name": "WAMOLO",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202002",
+    "name": "WORAGA",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202003",
+    "name": "KALARIN",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202004",
+    "name": "GUBUK",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202005",
+    "name": "UMAR",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202006",
+    "name": "WOBE",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202007",
+    "name": "GINGGA",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202008",
+    "name": "PUNGGELAK",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202009",
+    "name": "KURIK",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202010",
+    "name": "GUMBINI",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202011",
+    "name": "MURUNERI",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202012",
+    "name": "NANGGA",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202013",
+    "name": "ENGGAWOGO",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202014",
+    "name": "WAMILI",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202015",
+    "name": "OKER",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202016",
+    "name": "WINENGGA",
+    "districtId": "950420"
+  },
+  {
+    "id": "9504202017",
+    "name": "AWORERA",
+    "districtId": "950420"
+  }
+]

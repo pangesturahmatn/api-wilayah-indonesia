@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5207062001",
+    "name": "SENAYAN",
+    "districtId": "520706"
+  },
+  {
+    "id": "5207062002",
+    "name": "MANTAR",
+    "districtId": "520706"
+  },
+  {
+    "id": "5207062003",
+    "name": "KIANTAR",
+    "districtId": "520706"
+  },
+  {
+    "id": "5207062004",
+    "name": "POTO TANO",
+    "districtId": "520706"
+  },
+  {
+    "id": "5207062005",
+    "name": "UPT TAMBAK SARI",
+    "districtId": "520706"
+  },
+  {
+    "id": "5207062006",
+    "name": "KOKARLIAN",
+    "districtId": "520706"
+  },
+  {
+    "id": "5207062007",
+    "name": "TEBO",
+    "districtId": "520706"
+  },
+  {
+    "id": "5207062008",
+    "name": "TUANANGA",
+    "districtId": "520706"
+  }
+]

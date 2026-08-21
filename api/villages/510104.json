@@ -1,0 +1,52 @@
+[
+  {
+    "id": "5101041001",
+    "name": "GILIMANUK",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042002",
+    "name": "MELAYA",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042003",
+    "name": "BELIMBINGSARI",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042004",
+    "name": "EKASARI",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042005",
+    "name": "NUSASARI",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042006",
+    "name": "WARNASARI",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042007",
+    "name": "CANDIKUSUMA",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042008",
+    "name": "TUWED",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042009",
+    "name": "TUKADAYA",
+    "districtId": "510104"
+  },
+  {
+    "id": "5101042010",
+    "name": "MANISTUTU",
+    "districtId": "510104"
+  }
+]

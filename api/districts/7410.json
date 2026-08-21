@@ -1,0 +1,32 @@
+[
+  {
+    "id": "741001",
+    "name": "KULISUSU",
+    "regencyId": "7410"
+  },
+  {
+    "id": "741002",
+    "name": "KAMBOWA",
+    "regencyId": "7410"
+  },
+  {
+    "id": "741003",
+    "name": "BONEGUNU",
+    "regencyId": "7410"
+  },
+  {
+    "id": "741004",
+    "name": "KULISUSU BARAT",
+    "regencyId": "7410"
+  },
+  {
+    "id": "741005",
+    "name": "KULISUSU UTARA",
+    "regencyId": "7410"
+  },
+  {
+    "id": "741006",
+    "name": "WAKORUMBA UTARA",
+    "regencyId": "7410"
+  }
+]

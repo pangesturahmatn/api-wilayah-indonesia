@@ -1,0 +1,37 @@
+[
+  {
+    "id": "5205022001",
+    "name": "KEMPO",
+    "districtId": "520502"
+  },
+  {
+    "id": "5205022003",
+    "name": "SORO",
+    "districtId": "520502"
+  },
+  {
+    "id": "5205022004",
+    "name": "KONTE",
+    "districtId": "520502"
+  },
+  {
+    "id": "5205022005",
+    "name": "TOLO KALO",
+    "districtId": "520502"
+  },
+  {
+    "id": "5205022006",
+    "name": "SONGGAJA",
+    "districtId": "520502"
+  },
+  {
+    "id": "5205022007",
+    "name": "DORO KOBO",
+    "districtId": "520502"
+  },
+  {
+    "id": "5205022008",
+    "name": "SORO BARAT",
+    "districtId": "520502"
+  }
+]

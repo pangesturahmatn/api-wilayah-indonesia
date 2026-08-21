@@ -1,0 +1,57 @@
+[
+  {
+    "id": "8101132001",
+    "name": "ABORU",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132002",
+    "name": "WASSU",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132003",
+    "name": "OMA",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132004",
+    "name": "HARUKU",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132005",
+    "name": "SAMETH",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132006",
+    "name": "ROHOMONI",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132007",
+    "name": "KABAUW",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132008",
+    "name": "KAILOLO",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132009",
+    "name": "PELAUW",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132010",
+    "name": "KARIU",
+    "districtId": "810113"
+  },
+  {
+    "id": "8101132011",
+    "name": "HULALIU",
+    "districtId": "810113"
+  }
+]

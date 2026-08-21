@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7203212001",
+    "name": "PALINTUMA",
+    "districtId": "720321"
+  },
+  {
+    "id": "7203212002",
+    "name": "GIMPUBIA",
+    "districtId": "720321"
+  },
+  {
+    "id": "7203212004",
+    "name": "BAMBAKANINI",
+    "districtId": "720321"
+  },
+  {
+    "id": "7203212005",
+    "name": "BAMBAKAENU",
+    "districtId": "720321"
+  },
+  {
+    "id": "7203212006",
+    "name": "TOMODO",
+    "districtId": "720321"
+  },
+  {
+    "id": "7203212007",
+    "name": "KANAGALONGGA",
+    "districtId": "720321"
+  },
+  {
+    "id": "7203212008",
+    "name": "KARAVIA",
+    "districtId": "720321"
+  },
+  {
+    "id": "7203212009",
+    "name": "TAVANGGELI",
+    "districtId": "720321"
+  }
+]

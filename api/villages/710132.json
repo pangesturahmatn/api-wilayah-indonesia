@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7101322001",
+    "name": "BILALANG III",
+    "districtId": "710132"
+  },
+  {
+    "id": "7101322002",
+    "name": "BILALANG IV",
+    "districtId": "710132"
+  },
+  {
+    "id": "7101322003",
+    "name": "TUDU AOG",
+    "districtId": "710132"
+  },
+  {
+    "id": "7101322004",
+    "name": "TUDU AOG BARU",
+    "districtId": "710132"
+  },
+  {
+    "id": "7101322006",
+    "name": "BILALANG III UTARA",
+    "districtId": "710132"
+  },
+  {
+    "id": "7101322007",
+    "name": "BILALANG BARU",
+    "districtId": "710132"
+  },
+  {
+    "id": "7101322008",
+    "name": "APADO",
+    "districtId": "710132"
+  }
+]

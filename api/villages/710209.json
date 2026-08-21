@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7102092004",
+    "name": "WOLAANG",
+    "districtId": "710209"
+  },
+  {
+    "id": "7102092005",
+    "name": "TEEP",
+    "districtId": "710209"
+  },
+  {
+    "id": "7102092006",
+    "name": "KARONDORAN",
+    "districtId": "710209"
+  },
+  {
+    "id": "7102092007",
+    "name": "WALEURE",
+    "districtId": "710209"
+  },
+  {
+    "id": "7102092008",
+    "name": "AMONGENA I",
+    "districtId": "710209"
+  },
+  {
+    "id": "7102092009",
+    "name": "AMONGENA II",
+    "districtId": "710209"
+  },
+  {
+    "id": "7102092010",
+    "name": "SUMARAYAR",
+    "districtId": "710209"
+  },
+  {
+    "id": "7102092018",
+    "name": "AMONGENA III",
+    "districtId": "710209"
+  }
+]

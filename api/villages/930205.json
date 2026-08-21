@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9302052001",
+    "name": "GETENTIRI",
+    "districtId": "930205"
+  },
+  {
+    "id": "9302052002",
+    "name": "ANGGAI",
+    "districtId": "930205"
+  },
+  {
+    "id": "9302052003",
+    "name": "BUTIPTIRI",
+    "districtId": "930205"
+  },
+  {
+    "id": "9302052004",
+    "name": "ASIKI",
+    "districtId": "930205"
+  },
+  {
+    "id": "9302052005",
+    "name": "KAPOGU",
+    "districtId": "930205"
+  },
+  {
+    "id": "9302052006",
+    "name": "MIRI",
+    "districtId": "930205"
+  }
+]

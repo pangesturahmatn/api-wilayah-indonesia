@@ -1,0 +1,52 @@
+[
+  {
+    "id": "210104",
+    "name": "GUNUNG KIJANG",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210106",
+    "name": "BINTAN TIMUR",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210107",
+    "name": "BINTAN UTARA",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210108",
+    "name": "TELUK BINTAN",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210109",
+    "name": "TAMBELAN",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210110",
+    "name": "TELUK SEBONG",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210112",
+    "name": "TOAPAYA",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210113",
+    "name": "MANTANG",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210114",
+    "name": "BINTAN PESISIR",
+    "regencyId": "2101"
+  },
+  {
+    "id": "210115",
+    "name": "SERI KUALA LOBAM",
+    "regencyId": "2101"
+  }
+]

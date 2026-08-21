@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1410011001",
+    "name": "SELATPANJANG KOTA",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410011002",
+    "name": "SELATPANJANG BARAT",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410011003",
+    "name": "SELATPANJANG SELATAN",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410011004",
+    "name": "SELATPANJANG TIMUR",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410012005",
+    "name": "BANGLAS",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410012006",
+    "name": "ALAH AIR",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410012007",
+    "name": "ALAH AIR TIMUR",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410012008",
+    "name": "SESAP",
+    "districtId": "141001"
+  },
+  {
+    "id": "1410012016",
+    "name": "BANGLAS BARAT",
+    "districtId": "141001"
+  }
+]

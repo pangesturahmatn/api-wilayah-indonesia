@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3404142001",
+    "name": "BANYUREJO",
+    "districtId": "340414"
+  },
+  {
+    "id": "3404142002",
+    "name": "TAMBAKREJO",
+    "districtId": "340414"
+  },
+  {
+    "id": "3404142003",
+    "name": "SUMBERREJO",
+    "districtId": "340414"
+  },
+  {
+    "id": "3404142004",
+    "name": "PONDOKREJO",
+    "districtId": "340414"
+  },
+  {
+    "id": "3404142005",
+    "name": "MOROREJO",
+    "districtId": "340414"
+  },
+  {
+    "id": "3404142006",
+    "name": "MARGOREJO",
+    "districtId": "340414"
+  },
+  {
+    "id": "3404142007",
+    "name": "LUMBUNGREJO",
+    "districtId": "340414"
+  },
+  {
+    "id": "3404142008",
+    "name": "MERDIKOREJO",
+    "districtId": "340414"
+  }
+]

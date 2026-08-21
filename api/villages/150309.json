@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1503091001",
+    "name": "SUNGAI BENTENG",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092002",
+    "name": "BUKIT TIGO",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092003",
+    "name": "SUNGAI GEDANG",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092004",
+    "name": "PAYO LEBAR",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092005",
+    "name": "BUKIT MURAU",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092006",
+    "name": "PERDAMAIAN",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092007",
+    "name": "PASAR SINGKUT",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092008",
+    "name": "SILIWANGI",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092009",
+    "name": "SIMPANG NIBUNG",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092010",
+    "name": "BUKIT TALANG MAS",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092011",
+    "name": "BUKIT BUMI RAYA",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092012",
+    "name": "ARGO SARI",
+    "districtId": "150309"
+  },
+  {
+    "id": "1503092013",
+    "name": "SENDANG SARI",
+    "districtId": "150309"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1803112001",
+    "name": "GUNUNG BESAR",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112002",
+    "name": "KINCIRAN",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112003",
+    "name": "NEGLA SARI",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112004",
+    "name": "KEDATON",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112005",
+    "name": "SRI BANDUNG",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112006",
+    "name": "SUBIK",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112007",
+    "name": "GUNUNG SADAR",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112008",
+    "name": "GUNUNG GIJUL",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112016",
+    "name": "PEKURUN BARAT",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112017",
+    "name": "PEKURUN SELATAN",
+    "districtId": "180311"
+  },
+  {
+    "id": "1803112018",
+    "name": "PEKURUN UTARA",
+    "districtId": "180311"
+  }
+]

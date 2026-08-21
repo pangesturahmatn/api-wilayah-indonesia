@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7174011005",
+    "name": "BIGA",
+    "districtId": "717401"
+  },
+  {
+    "id": "7174011006",
+    "name": "UPAI",
+    "districtId": "717401"
+  },
+  {
+    "id": "7174011007",
+    "name": "GENGGULANG",
+    "districtId": "717401"
+  },
+  {
+    "id": "7174012001",
+    "name": "BILALANG SATU",
+    "districtId": "717401"
+  },
+  {
+    "id": "7174012002",
+    "name": "BILALANG DUA",
+    "districtId": "717401"
+  },
+  {
+    "id": "7174012003",
+    "name": "PONTODON",
+    "districtId": "717401"
+  },
+  {
+    "id": "7174012004",
+    "name": "SIA",
+    "districtId": "717401"
+  },
+  {
+    "id": "7174012008",
+    "name": "PONTODON TIMUR",
+    "districtId": "717401"
+  }
+]

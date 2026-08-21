@@ -1,0 +1,27 @@
+[
+  {
+    "id": "9203011001",
+    "name": "FAK FAK SELATAN",
+    "districtId": "920301"
+  },
+  {
+    "id": "9203011002",
+    "name": "FAK FAK UTARA",
+    "districtId": "920301"
+  },
+  {
+    "id": "9203012007",
+    "name": "GEWERPE",
+    "districtId": "920301"
+  },
+  {
+    "id": "9203012011",
+    "name": "LUSI PERI",
+    "districtId": "920301"
+  },
+  {
+    "id": "9203012012",
+    "name": "WRIKAPAL",
+    "districtId": "920301"
+  }
+]

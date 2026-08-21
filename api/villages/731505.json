@@ -1,0 +1,57 @@
+[
+  {
+    "id": "7315051001",
+    "name": "BENTENG",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315051002",
+    "name": "TEPPO",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315051003",
+    "name": "TONYAMANG",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315051004",
+    "name": "MACCIRINNA",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315052005",
+    "name": "LEPPANGANG",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315052006",
+    "name": "MALIMPUNG",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315052007",
+    "name": "MATTIRO ADE",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315052008",
+    "name": "SIPATUO",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315052009",
+    "name": "PADANG LOANG",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315052010",
+    "name": "PINCARA",
+    "districtId": "731505"
+  },
+  {
+    "id": "7315052011",
+    "name": "MASOLO",
+    "districtId": "731505"
+  }
+]

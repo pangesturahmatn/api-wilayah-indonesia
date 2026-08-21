@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9301162001",
+    "name": "PO-EPE",
+    "districtId": "930116"
+  },
+  {
+    "id": "9301162002",
+    "name": "YAWIMU",
+    "districtId": "930116"
+  },
+  {
+    "id": "9301162003",
+    "name": "TAGA EPE",
+    "districtId": "930116"
+  },
+  {
+    "id": "9301162004",
+    "name": "NAKIAS",
+    "districtId": "930116"
+  },
+  {
+    "id": "9301162005",
+    "name": "SALAM EPE",
+    "districtId": "930116"
+  },
+  {
+    "id": "9301162006",
+    "name": "YOMOP",
+    "districtId": "930116"
+  }
+]

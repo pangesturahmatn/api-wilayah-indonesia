@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9502092001",
+    "name": "PEPERA",
+    "districtId": "950209"
+  },
+  {
+    "id": "9502092002",
+    "name": "OKBON",
+    "districtId": "950209"
+  },
+  {
+    "id": "9502092003",
+    "name": "YUN MUKU",
+    "districtId": "950209"
+  },
+  {
+    "id": "9502092004",
+    "name": "DENOM",
+    "districtId": "950209"
+  },
+  {
+    "id": "9502092005",
+    "name": "BON YAKWOL",
+    "districtId": "950209"
+  },
+  {
+    "id": "9502092006",
+    "name": "OK TELABE",
+    "districtId": "950209"
+  },
+  {
+    "id": "9502092007",
+    "name": "WOK BAKON",
+    "districtId": "950209"
+  }
+]

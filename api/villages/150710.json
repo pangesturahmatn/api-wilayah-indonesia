@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1507101010",
+    "name": "PANDAN JAYA",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102001",
+    "name": "LAGAN ULU",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102002",
+    "name": "LAGAN TENGAH",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102004",
+    "name": "PANDAN MAKMUR",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102005",
+    "name": "PANDAN LAGAN",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102006",
+    "name": "SUKA MAJU",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102007",
+    "name": "KOTA BARU",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102008",
+    "name": "RANTAU KARYA",
+    "districtId": "150710"
+  },
+  {
+    "id": "1507102009",
+    "name": "PANDAN SEJAHTERA",
+    "districtId": "150710"
+  }
+]

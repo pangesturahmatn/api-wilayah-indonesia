@@ -1,0 +1,52 @@
+[
+  {
+    "id": "7102211001",
+    "name": "TALIKURAN",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102211002",
+    "name": "TALIKURAN UTARA",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102211003",
+    "name": "TALIKURAN BARAT",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102211004",
+    "name": "UNER",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102212005",
+    "name": "KIAWA SATU",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102212006",
+    "name": "KIAWA SATU UTARA",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102212007",
+    "name": "KIAWA SATU BARAT",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102212008",
+    "name": "KIAWA DUA",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102212009",
+    "name": "KIAWA DUA TIMUR",
+    "districtId": "710221"
+  },
+  {
+    "id": "7102212010",
+    "name": "KIAWA DUA BARAT",
+    "districtId": "710221"
+  }
+]

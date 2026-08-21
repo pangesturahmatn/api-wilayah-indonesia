@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1801222001",
+    "name": "BANGUN SARI",
+    "districtId": "180122"
+  },
+  {
+    "id": "1801222002",
+    "name": "PURWODADI DALAM",
+    "districtId": "180122"
+  },
+  {
+    "id": "1801222003",
+    "name": "SIDOMUKTI",
+    "districtId": "180122"
+  },
+  {
+    "id": "1801222004",
+    "name": "WAWASAN",
+    "districtId": "180122"
+  },
+  {
+    "id": "1801222005",
+    "name": "MULYOSARI",
+    "districtId": "180122"
+  },
+  {
+    "id": "1801222006",
+    "name": "WONODADI",
+    "districtId": "180122"
+  },
+  {
+    "id": "1801222007",
+    "name": "KERTOSARI",
+    "districtId": "180122"
+  },
+  {
+    "id": "1801222008",
+    "name": "MALANGSARI",
+    "districtId": "180122"
+  }
+]

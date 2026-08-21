@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1209232001",
+    "name": "TANJUNG ALAM",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232002",
+    "name": "PERKEBUNAN SEI DADAP I/II",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232003",
+    "name": "PERKEBUNAN SEI DADAP III/IV",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232004",
+    "name": "SEI KAMAH I",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232005",
+    "name": "SEI KAMAH II",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232006",
+    "name": "BAHUNG SIBATU-BATU",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232007",
+    "name": "SEI ALIM HASAK",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232008",
+    "name": "TANJUNG ASRI",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232009",
+    "name": "SEI KAMAH BARU",
+    "districtId": "120923"
+  },
+  {
+    "id": "1209232010",
+    "name": "PASIRAN",
+    "districtId": "120923"
+  }
+]

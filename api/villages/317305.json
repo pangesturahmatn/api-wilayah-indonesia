@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3173051001",
+    "name": "KEBON JERUK",
+    "districtId": "317305"
+  },
+  {
+    "id": "3173051002",
+    "name": "SUKABUMI UTARA",
+    "districtId": "317305"
+  },
+  {
+    "id": "3173051003",
+    "name": "SUKABUMI SELATAN",
+    "districtId": "317305"
+  },
+  {
+    "id": "3173051004",
+    "name": "KELAPA DUA",
+    "districtId": "317305"
+  },
+  {
+    "id": "3173051005",
+    "name": "DURI KEPA",
+    "districtId": "317305"
+  },
+  {
+    "id": "3173051006",
+    "name": "KEDOYA UTARA",
+    "districtId": "317305"
+  },
+  {
+    "id": "3173051007",
+    "name": "KEDOYA SELATAN",
+    "districtId": "317305"
+  }
+]

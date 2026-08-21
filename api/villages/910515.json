@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9105151001",
+    "name": "ANATOREI",
+    "districtId": "910515"
+  },
+  {
+    "id": "9105152001",
+    "name": "KETU API",
+    "districtId": "910515"
+  },
+  {
+    "id": "9105152002",
+    "name": "MARIADERI",
+    "districtId": "910515"
+  },
+  {
+    "id": "9105152003",
+    "name": "YAPAN",
+    "districtId": "910515"
+  },
+  {
+    "id": "9105152004",
+    "name": "MANTEMBU",
+    "districtId": "910515"
+  },
+  {
+    "id": "9105152005",
+    "name": "FAMBOAMAN",
+    "districtId": "910515"
+  },
+  {
+    "id": "9105152006",
+    "name": "KANDOWARIRA",
+    "districtId": "910515"
+  },
+  {
+    "id": "9105152007",
+    "name": "WARARI",
+    "districtId": "910515"
+  }
+]
